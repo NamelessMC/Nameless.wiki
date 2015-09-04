@@ -38,4 +38,4 @@ Planned available addons (these will need to be downloaded separately):
 # Downloads & Support
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
-* [Download (v0.4.0)](https://github.com/samerton/NamelessMC) 
+* [Download (latest pre-release)](https://github.com/NamelessMC/Nameless/) 
