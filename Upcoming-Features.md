@@ -19,5 +19,6 @@ Planned for 1.1:
 * Blog/news system (#14)
 * Continuous private messages (#15)
 * Minecraft account association (#28)
+* Allow users to view their own staff applications
 
 This page is still a work in progress, items on here are not final and may be changed.
