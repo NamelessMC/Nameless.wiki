@@ -39,7 +39,9 @@ Your webserver is not configured to allow .htaccess files
 
 **Fix:**
 
-Varies depending on the server configuration, however here is a guide for [Ubuntu and Apache](https://help.ubuntu.com/community/EnablingUseOfApacheHtaccessFiles)
+Varies depending on the server configuration, however the following SSH commands should do it for Ubuntu:
+sudo a2enmod rewrite
+service apache2 restart
 
 ### Error 2
 **Error:**
