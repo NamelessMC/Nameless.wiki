@@ -1,9 +1,6 @@
 The following list contains features planned for an upcoming release.
 
 Planned for 1.0:
-* Forum search system (#17)
-* Online user list
-* Gravatar
 * Basic API for use with the upcoming Nameless plugin
 * Member/staff list
 * Minecraft server statistics integration
