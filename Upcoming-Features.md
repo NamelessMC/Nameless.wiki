@@ -7,6 +7,7 @@ Planned for 1.0:
 Planned any time between 1.0 and 1.1:
 * Minecraft server statistics integration
 * Server status module
+* Hover over alerts/PMs in navbar to view them in a dropdown
 
 Planned for 1.1:
 * Forum categories (#25) (#26)
@@ -19,5 +20,10 @@ Planned for 1.1:
 * Allow users to view their own staff applications
 * Custom profile fields
 * Configurable HTML profile field
+
+The Future:
+* "Followers" system
+* Watch threads
+* Allow formatting of usernames per group
 
 This page is still a work in progress, items on here are not final and may be changed.
