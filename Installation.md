@@ -1,6 +1,6 @@
 **To install NamelessMC, make sure you have these things:**
 
-* A web server running PHP 5.3+, with PDO, mcrypt, GD and cURL modules installed
+* A web server running PHP 5.3+, with PDO, MySQLnd, mcrypt, GD and cURL modules installed
 * A MySQL database 
 
 If you wish to use NamelessMC to it's full extent, you can also install these optional things:
