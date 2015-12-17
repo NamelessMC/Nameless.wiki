@@ -8,6 +8,7 @@ Planned any time between 1.0 and 1.1:
 * Minecraft server statistics integration
 * Server status module
 * Hover over alerts/PMs in navbar to view them in a dropdown
+* Alerts for staff application updates
 
 Planned for 1.1:
 * Forum categories (#25) (#26)
