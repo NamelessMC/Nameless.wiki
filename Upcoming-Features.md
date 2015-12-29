@@ -2,7 +2,6 @@ The following list contains features planned for an upcoming release.
 
 Planned for 1.0:
 * Basic API for use with the upcoming Nameless plugin
-* Member/staff list
 
 Planned any time between 1.0 and 1.1:
 * Minecraft server statistics integration
