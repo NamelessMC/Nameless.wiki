@@ -25,5 +25,6 @@ The Future:
 * "Followers" system
 * Watch threads
 * Allow formatting of usernames per group
+* Forum polls
 
 This page is still a work in progress, items on here are not final and may be changed.
