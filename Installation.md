@@ -35,15 +35,11 @@ https://www.youtube.com/watch?v=s4R_4jWerLU
 
 **Meaning:**
 
-Your webserver is not configured to allow .htaccess files
+Your Apache webserver is not configured to allow .htaccess files
 
 **Fix:**
 
-Varies depending on the server configuration, however the following SSH commands should do it for Ubuntu:
-
-sudo a2enmod rewrite
-
-service apache2 restart
+Varies depending on the server configuration, however [here](http://askubuntu.com/a/48363) is a guide for Ubuntu.
 
 ### Error 2
 **Error:**
