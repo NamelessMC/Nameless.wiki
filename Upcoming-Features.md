@@ -4,8 +4,6 @@ The following list contains features planned for an upcoming release.
 Planned any time between 1.0 and 1.1:
 * Basic API for use with the upcoming Nameless plugin
 * Minecraft server statistics integration
-* Hover over alerts/PMs in navbar to view them in a dropdown
-* Alerts for staff application updates
 
 Planned for 1.1:
 * Forum categories (#25) (#26)
