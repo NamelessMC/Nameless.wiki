@@ -6,10 +6,8 @@ Planned any time between 1.0 and 1.1:
 * Minecraft server statistics integration
 
 Planned for 1.1:
-* Forum categories (#25) (#26)
 * Moderator log (#3)
 * Better permissions (#3)
-* Disable built-in pages (#13)
 * Blog/news system (#14)
 * Continuous private messages (#15)
 * Minecraft account association (#28)
