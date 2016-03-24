@@ -6,7 +6,7 @@ Here you can find a list of frequently asked questions and their answers.
 ***
 
 
-> I'm getting a 404 Not Found error whilst trying to install NamelessMC
+### I'm getting a 404 Not Found error whilst trying to install NamelessMC
 
 One possibility is that you've installed NamelessMC within a subdirectory. A requirement for the package to function is that the files are installed directly into your root directory, or you use a subdomain to point to the subdirectory.
 
