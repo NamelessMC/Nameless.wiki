@@ -17,3 +17,6 @@ Usually this occurs if you are running Ubuntu, in which case following all steps
 
 ***
 
+### Where can I download the NamelessMC plugin?
+
+The NamelessMC plugin is still a work in progress, and unfortunately there's no estimated completion date as of yet. Once it's ready, there will certainly be an announcement in our [Spigot thread](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/).
