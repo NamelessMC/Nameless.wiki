@@ -19,5 +19,6 @@ The Future:
 * Watch threads
 * Allow formatting of usernames per group
 * Forum polls
+* Ability to block users
 
 This page is still a work in progress, items on here are not final and may be changed.
