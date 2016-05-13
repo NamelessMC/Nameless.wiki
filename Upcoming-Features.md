@@ -9,7 +9,6 @@ Planned for 1.1:
 * Moderator log (#3)
 * Better permissions (#3)
 * Blog/news system (#14)
-* Continuous private messages (#15)
 * Minecraft account association (#28)
 * Allow users to view their own staff applications
 * Custom profile fields
