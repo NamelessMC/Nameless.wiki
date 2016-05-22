@@ -14,6 +14,8 @@ If this is not the case, you will need to modify your server configuration to en
 
 Usually this occurs if you are running Ubuntu, in which case following all steps within [this guide](http://askubuntu.com/a/48363) should help you out.
 
+Finally, ensure a file named ".htaccess" exists in your web server's root directory containing [these rules](https://raw.githubusercontent.com/NamelessMC/Nameless/master/.htaccess).
+
 
 ***
 
