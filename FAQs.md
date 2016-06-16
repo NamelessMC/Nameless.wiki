@@ -34,3 +34,13 @@ The first is to install sendmail (for example, **sudo apt-get install sendmail**
 The second is to configure Nameless to use either an SMTP server or Gmail. If you want to use SMTP, try the steps in [this post](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-67#post-1017639), and if you want to use Gmail try [these steps](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-70#post-1036444) instead. After completing either of these, you need to head into the AdminCP -> Core -> Email and disable the "Use PHP mail() function?".
 
 Finally, you can disable email verification altogether by disabling "Enable email account verification?" in the AdminCP -> Core -> Email tab, although this isn't recommended as it could effectively mean users can register with any email address.
+
+***
+
+### I'm getting a white screen after installing NamelessMC
+
+This is usually caused by the **cache** folder within the web root (and its subdirectories) not being writable. You will need to modify the permissions recursively of the folder so the process running PHP can write to it.
+
+An _example_ command for Apache on Ubuntu is
+
+`sudo chown -R www-data:www-data /var/www/html/cache`
