@@ -9,7 +9,7 @@ All calls to the Nameless API require an API key, which can be obtained in the A
 ## Using the API
 In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
 
-`example_site.com/api/API_KEY/action`
+`example_site.com/api/v1/API_KEY/action`
 
 where `API_KEY` is the API key used, and `action` is the specified action.
 
