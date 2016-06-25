@@ -1,0 +1,56 @@
+## Introduction
+The Nameless API was added in version 1.0.11, and its current features are:
+* User registration
+* Obtaining information about a user
+* Setting a user's group
+
+All calls to the Nameless API require an API key, which can be obtained in the AdminCP -> Minecraft tab, by clicking on "Settings" alongside the "Use Nameless Minecraft plugin" option.
+
+## Using the API
+In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
+
+`example_site.com/api/API_KEY/action`
+
+where `API_KEY` is the API key used, and `action` is the specified action.
+
+The available actions are as follows:
+* `register` - registers a user
+* `get` - retrieves information about a user
+* `setGroup` - sets a user's group
+
+## Actions
+Data to be passed through to an action must be present in a POST request.
+
+### `register`
+The `register` action will register a specified user. The required POST parameters are as follows:
+* `username` - the Minecraft username of the user
+* `uuid` - the Minecraft UUID of the user (must be unique)
+* `email` - the email address of the user (must be unique)
+
+If there is an issue with the POST request, the API will display an error containing information about the issue.
+Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
+
+### `get`
+The `get` action will retrieve information about a specified user. The required POST parameters are as follows:
+
+**Either** 
+- `username` - the Minecraft username of the user
+- `uuid` - the Minecraft UUID of the user
+
+You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
+- `username` - the Minecraft username of the user
+- `displayname` - the custom displayname of the user on the website
+- `uuid` - the Minecraft UUID of the user
+- `group_id` - the numeric group ID of the user
+- `registered` - UNIX timestamp of when the user registered
+- `banned` - whether the user is banned from the website or not (either 1 or 0)
+- `validated` - whether the user has validated their account on the website or not (either 1 or 0)
+- `reputation` - the user's site reputation
+
+### `setGroup`
+The `setGroup` action will set a specified user's group on the website. The required POST parameters are as follows:
+- `username` - the Minecraft username of the user
+- `uuid` - the Minecraft UUID of the user
+- `group_id` - the website group ID of the group to change the user to
+
+It is not necessary for both the `username` and `uuid` fields to be present, and it is recommended that only the `uuid` field is used as Minecraft usernames can change, and the site may not have updated the username yet.
