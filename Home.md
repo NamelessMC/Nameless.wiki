@@ -52,12 +52,22 @@ Upcoming addons (these will need to be downloaded separately):
 * @j0ach1mmall3
 * @dwilson390
 * @Root3287
+* @HexaCubist
 * @TheMeq
+* @partydragen
+* @IonLogic
+* @nfell2009
+* @computerwizjared
+* @mentimjojo
+* @jesseke55
+* @MistriHD
 * @fetch404
 * @MrHodge
 * @oliverdunk
 * @talkahe
 * @IMmmKI
+* @ConnorLinfoot
+* @RobinMCNetwork
 
 **[NamelessMC Website](http://namelessmc.github.io/)**
 * @Samerton
