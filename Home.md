@@ -63,7 +63,7 @@ Upcoming addons (these will need to be downloaded separately):
 * @Samerton
 * @SystemUpdate
 
-**NamelessMC Plugin (coming soon)
+**NamelessMC Plugin** (coming soon)
 * @SystemUpdate
 
 **NamelessMC Translations**
