@@ -20,5 +20,6 @@ The Future:
 * Forum polls
 * Ability to block users
 * Forum RSS feeds
+* Newsletters/mass mailing
 
 This page is still a work in progress, items on here are not final and may be changed.
