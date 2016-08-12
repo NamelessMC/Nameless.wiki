@@ -14,7 +14,7 @@ Planned for 1.1:
 * Configurable HTML profile field
 
 The Future:
-* "Followers" system
+* "Followers" system (Already added)
 * Watch threads
 * Allow formatting of usernames per group
 * Forum polls
