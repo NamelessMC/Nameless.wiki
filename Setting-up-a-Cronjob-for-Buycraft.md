@@ -17,6 +17,6 @@ What? You don't know how to setup a Cron job? Well just sit right there in that 
 
 * You're just going to replace the url with your own url that you kept for safe keeping in that notepad document.. what do you mean it ran away! You were supposed to keep that thing safe, now it's out running around.. probably ate the neighbors dog by now..
 
-* in any case, just press ctrl + x and when it asks you if you want to actually save and your just not trying to play games with it. Press Y
+* in any case, just press ctrl + x and when it asks you if you want to actually save and your not just trying to play games with it. Press Y
 
 There you go, all done. Nothing else to it. It should auto sync every 5 minutes now. Enjoy!
