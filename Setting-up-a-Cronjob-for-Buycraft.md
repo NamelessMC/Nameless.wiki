@@ -8,15 +8,10 @@ What? You don't know how to setup a Cron job? Well just sit right there in that 
 4. We're going to need to login to putty now, we'll need the root account.
 5. go to /etc/
 6. now use your favorite linux text editor. I use nano, because it's cooler, and I'm a big kid. 
-
-    nano crontab
+`nano crontab`
 7. You're going to create a new line at the bottom of cron tab and you'll enter something similar to this
-
-    */5 * * * * wget -O - http://savagecraft.net/addons/Donate/sync.php?key=blahblahblahblahcoffeeblahblah >/dev/null 2>&1
-
+`*/5 * * * * wget -O - http://savagecraft.net/addons/Donate/sync.php?key=blahblahblahblahcoffeeblahblah >/dev/null 2>&1`
 You're just going to replace the url with your own url that you kept for safe keeping in that notepad document.. what do you mean it ran away! You were supposed to keep that thing safe, now it's out running around.. probably ate the neighbors dog by now..
-
 8. in any case, just press ctrl + x and when it asks you if you want to actually save and your just not trying to play games with it. Press Y
-
 
 There you go, all done. Nothing else to it. It should auto sync every 5 minutes now. Enjoy!
