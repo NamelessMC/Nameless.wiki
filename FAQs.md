@@ -12,7 +12,7 @@ One possibility is that you've installed NamelessMC within a subdirectory. A req
 
 If this is not the case, you will need to modify your server configuration to enable the use of .htaccess files and also Apache's mod_rewrite module.
 
-Usually this occurs if you are running Ubuntu, in which case following all steps within [this guide](http://askubuntu.com/a/48363) should help you out.
+Usually this occurs if you are running Ubuntu, in which case following all steps within [this guide](http://askubuntu.com/a/48363) should help you out. If it still doesn't work after following the guide, try changing the line **AllowOverride FileInfo** (as in the guide) to **AllowOverride All**, and restart Apache.
 
 Finally, ensure a file named ".htaccess" exists in your web server's root directory containing [these rules](https://raw.githubusercontent.com/NamelessMC/Nameless/master/.htaccess).
 
