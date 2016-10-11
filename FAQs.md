@@ -23,6 +23,8 @@ Finally, ensure a file named ".htaccess" exists in your web server's root direct
 
 The NamelessMC plugin is still a work in progress, and unfortunately there's no estimated completion date as of yet. Once it's ready, there will certainly be an announcement in our [Spigot thread](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/).
 
+As temporally can you use this unofficial [Namelessmc Registration Plugin](https://www.spigotmc.org/resources/23337/).
+
 ***
 
 ### Nameless won't send emails to users
