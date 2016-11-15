@@ -13,6 +13,7 @@ Planned for 1.1:
 * Configurable HTML profile field
 
 The Future:
+* Obtain private message information through the API
 * "Followers" system (Already added)
 * Watch threads
 * Allow formatting of usernames per group
