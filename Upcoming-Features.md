@@ -20,5 +20,6 @@ The Future:
 * Newsletters/mass mailing
 * Infractions revamp, including moderating server bans from the website, and also search for users and categorise infractions.
 * Hide topics from public view without deleting
+* Redirect forums
 
 This page is still a work in progress, items on here are not final and may be changed.
