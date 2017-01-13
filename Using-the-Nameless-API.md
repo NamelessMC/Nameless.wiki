@@ -65,3 +65,16 @@ The `createReport` action will create a report about a given player. The require
 - `content` - the reason for the report's creation
 
 The method will return an error if the user creating the report has not yet registered on the website.
+
+### `getNotifications`
+The `getNotifications` action will return the number of unread private messages and alerts a user has. The required POST parameters are as follows:
+- `uuid` - either the Minecraft UUID or username of the user
+
+The method will return an error if the user does not exist on the website, otherwise it will return an object containing the number of unread private messages and alerts.
+
+### `updateUsername`
+The `updateUsername` action will update a user's Minecraft username on the website. The required POST parameters are as follows:
+- `id` - either the Minecraft UUID or current website username (not the updated username) of the user
+- `new_username` - new username for the website user
+
+The method will return an error if the user does not exist on the website.
