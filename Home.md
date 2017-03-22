@@ -78,7 +78,7 @@ Upcoming addons (these will need to be downloaded separately):
 * @talkahe
 * @IMmmKI
 * @ConnorLinfoot
-* @RobinMCNetwork
+* @Derkades
 * @PugaBear
 * @Tim-NL
 * @godleydemon
