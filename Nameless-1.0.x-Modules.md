@@ -1,6 +1,6 @@
 # List of all modules made for Nameless 1.0.x
 <ul>
-<li>[Fe - Shows a list of richest players on your server.](https://github.com/Derkades/NamelessFe)</li>
+<li><a href="https://github.com/Derkades/NamelessFe">Fe - Shows a list of richest players on your server.</a></li>
 </ul
 
 ***
