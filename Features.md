@@ -1,8 +1,8 @@
-# NamelessMC - version 1.0
+# Version 1.0.15
 
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
 
-Version 1.0 coming soon. Features:
+Version 1.0.15 features:
 
 - Template and theme system
 - Languages
@@ -11,31 +11,32 @@ Version 1.0 coming soon. Features:
 - Forum topic labels (not yet permission based, working on that)
 - Subforums
 - Alerts system, including popup notifications upon user tagging or a new staff application
-- Small additions including page loading time and the ability to enable/disable error reporting from the AdminCP
-- New email system
-- API and plugin support
+- Email configuration
+- API
 - Ability to disable UUID linking, allowing support for offline mode servers
-- Completion of custom page system
+- Custom page system
 - Server statistics integration
 - Staff and member lists
+- Minecraft status
+- reCAPTCHA option
+- Voice server viewer
+- Two factor authentication
+- Minecraft account verification
+- Announcements
 
 Included addons:
 - Donate
-- Infractions
+- Member list
 - Voting
+- Infractions
 
-Included "core modules":
+Core modules:
 - Google Analytics
 - Social media
 - Registration
 - Voice server status
 
-Planned available addons (these will need to be downloaded separately): 
+Upcoming addons (these will need to be downloaded separately): 
 - PermissionsEX control panel
 - Stats
 - Tickets
-
-# Downloads & Support
-* [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
-* [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
-* [Download (latest pre-release)](https://github.com/NamelessMC/Nameless/) 
