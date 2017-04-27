@@ -14,7 +14,6 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 **Donation stores:**
 * [BuyCraft](https://www.buycraft.net/)
 * [Minecraft Market](https://www.minecraftmarket.com/)
-* [MCStock](https://mcstock.net/)
 
 # Installation Guide:
 
@@ -23,9 +22,9 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 3. Simply follow the installation.
 4. Done! Enjoy using NamelessMC.
 
-# Youtube Video (credit to Root3287)
+# Video tutorial
 
-https://www.youtube.com/watch?v=s4R_4jWerLU
+https://www.youtube.com/watch?v=aTcZ8MbBixs
 
 # Common Problems:
 
