@@ -2,4 +2,5 @@
 
 * [Nameless-Infraction](https://github.com/samerton/Nameless-Infractions)
 * [Web Server Stats](https://github.com/samerton/Nameless-Web-Server-Stats)
-* [Memberlist](https://github.com/partydragen/Members)
+* [Members List](https://github.com/partydragen/Members)
+* [Vote](https://github.com/partydragen/Vote-Module/)
