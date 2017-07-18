@@ -48,66 +48,90 @@ Upcoming addons (these will need to be downloaded separately):
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
 * [Download](https://github.com/NamelessMC/Nameless/releases) 
+* [Plugin Download](https://ci.namelessmc.com/jenkins/job/Nameless-Plugin/)
 
-# Full Staff List:
+# Full Staff list:
 **Project**
-
 * @Samerton
-* @Fellings1
+* @Awtra
 * @partydragen
-* @SystemUpdate
 
 # Full contributor list:
 **Main repository**
-* @Samerton
-* @j0ach1mmall3
-* @dwilson390
-* @Root3287
-* @HexaCubist
-* @TheMeq
+* @samerton
+* @Awtra
 * @partydragen
-* @IonLogic
-* @nfell2009
-* @computerwizjared
-* @mentimjojo
-* @jesseke55
-* @MistriHD
-* @fetch404
-* @MrHodge
-* @oliverdunk
-* @talkahe
-* @IMmmKI
-* @ConnorLinfoot
-* @Derkades
 * @PugaBear
-* @Tim-NL
+* @Root3287
+* @jesseke55
+* @Derkades
 * @godleydemon
 * @yshf9
-* @Saphiria
 * @dasilvaj4
+* @Ariuw
+* @nfell2009
+* @paloke
+* @nerdtron123
+* @aycgit
+* @BukkitTNT
+* @IonLogic
+* @CreaModZ
+* @LPkkjHD
+* @dgateles
+* @Tim-NL
+* @Azoraqua
+* @talkahe
+* @mentimjojo
+* @McLive
+* @melerpe
+* @IsS127 
+* @ConnorLinFoot
+* @lockerecca
+* @tombomb
+* @MrHodge
+* @MistriHD
+* @manuelgu
+* @SystemUpdate
+* @computerwizjared
+* @TheMeq
+* @IMmmKI
+* @Headhunterzpw
+* @rodymol123
+* @nick-2017
+* @Cl1608Ho
+* @Fiiily
+* @OscarWoHA
 
 **[NamelessMC Website](http://namelessmc.github.io/)**
 * @Samerton
+* @Root3287
 * @SystemUpdate
-* @Fellings1
+* @nick-2017
 
 **[NamelessMC Plugin](https://github.com/NamelessMC/Nameless-Plugin)**
-* @SystemUpdate
+* @IsS127
+* @Lmmb74
+* @samerton
+* @Fellings1
+* @partydragen
+* @Envici
+* @rojo8399
 
 **NamelessMC Translations**
 * English: @Samerton, @Fellings1
 * German: @LPkkjHD, @manuelgu, @BukkitTNT, philipp0002, @McLive, @Cl1608Ho and @monjo44
 * Spanish: @paloke, @lockerecca, @talkahe, @mrlost, Dexkum and @Ariuw
 * Czech: SnooWiK
-* Norsk: @partydragen
+* Norsk: @partydragen and @OscarWoHA
 * Slovak: @Marki35
 * French: @CreaModZ
-* Dutch:  Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @RobinMCNetwork and smessie
+* Dutch: Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @Derkades, smessie and @TheSander562
 * Finnish: -kakara-
 * Portuguese: @dgateles, @dasilvaj4
 
 ## Discord
 [<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/r7Eq4jw)
+The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by **Jellz** and [**BrightSkyz**](https://brightskyz.xyz)! Huge thanks to them!
 
-## IRC
-\#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)
+<!--## IRC
+\#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)-->
