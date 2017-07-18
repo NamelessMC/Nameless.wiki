@@ -19,6 +19,8 @@ The available actions are as follows:
 * `get` - retrieves information about a user
 * `setGroup` - sets a user's group
 * `createReport` - creates a report about a given user
+* `getNotifications` - Get number of unreaded alerts and messages a user has
+* `updateUsername` - update a players username
 
 ## Actions
 Data to be passed through to an action must be present in a POST request.
