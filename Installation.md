@@ -44,6 +44,19 @@ Varies depending on the server configuration, however [here](http://askubuntu.co
 
 ### Error 2
 **Error:**
+`SQLSTATE[HY000] [2002] No such file or directory`
+
+**Meaning:**
+
+Your web server can't use the /tmp/mysql.sock file, as it doesn't exist or no permissions.
+
+**Fix:**
+
+`ln -s /var/lib/mysql/mysql.sock /tmp/mysql.sock`
+If that doesn't work, try giving your web server access to that file.
+
+### Error 3
+**Error:**
 `No connection could be made because the target machine actively refused it.`
 
 **Meaning:**
@@ -53,8 +66,6 @@ Your MySQL information is incorrect, the MySQL database is on a different server
 **Fix:**
 
 Look at your MySQL information and fix the information if there is an information error. Else try to query this in
-
-`GRANT ALL ON *.* to user@'%' IDENTIFIED BY 'password';`
 
 `GRANT ALL ON *.* to user@localhost IDENTIFIED BY 'password';`
 
