@@ -6,16 +6,27 @@ Here you can find a list of frequently asked questions and their answers.
 ***
 
 
-### I'm getting a 404 Not Found error whilst trying to install NamelessMC
+### I'm getting a 404 Not Found error whilst trying to install NamelessMC on Apache
 
 One possibility is that you've installed NamelessMC within a subdirectory. A requirement for the package to function is that the files are installed directly into your root directory, or you use a subdomain to point to the subdirectory.
 
 If this is not the case, you will need to modify your server configuration to enable the use of .htaccess files and also Apache's mod_rewrite module.
 
-Usually this occurs if you are running Ubuntu, in which case following all steps within [this guide](http://askubuntu.com/a/48363) should help you out. If it still doesn't work after following the guide, try changing the line **AllowOverride FileInfo** (as in the guide) to **AllowOverride All**, and restart Apache.
+Usually this occurs if you are running Apache on Ubuntu/Debian, in which case the following should resolve your issue:
+- Edit **/etc/apache2/sites-available/000-default.conf** (or whichever conf file corresponds to your Nameless installation)
+- Find the line `AllowOverride None` and replace it with `AllowOverride All`
+- Save and exit the file
+- Type `sudo a2enmod rewrite` to enable Apache's rewrite module
+- Type `sudo service apache2 restart` to restart Apache
 
 Finally, ensure a file named ".htaccess" exists in your web server's root directory containing [these rules](https://raw.githubusercontent.com/NamelessMC/Nameless/master/.htaccess).
 
+
+***
+
+### I'm getting a 404 Not Found error whilst trying to install NamelessMC on nginx
+
+You need to make sure your nginx configuration file matches the [example configuration file](https://github.com/NamelessMC/Nameless/blob/master/nginx-non-ssl.example) provided by Nameless.
 
 ***
 
