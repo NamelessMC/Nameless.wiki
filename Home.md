@@ -102,7 +102,7 @@ Upcoming addons (these will need to be downloaded separately):
 * @Fiiily
 * @OscarWoHA
 
-**[NamelessMC Website](http://namelessmc.github.io/)**
+**[NamelessMC Website](https://namelessmc.com/)**
 * @Samerton
 * @Root3287
 * @SystemUpdate
