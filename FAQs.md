@@ -14,7 +14,12 @@ If this is not the case, you will need to modify your server configuration to en
 
 Usually this occurs if you are running Apache on Ubuntu/Debian, in which case the following should resolve your issue:
 - Edit **/etc/apache2/sites-available/000-default.conf** (or whichever conf file corresponds to your Nameless installation)
-- Find the line `AllowOverride None` and replace it with `AllowOverride All`
+- Before the bottom `</VirtualHost>`, add (but **replace** /var/www/html with the directory Nameless is installed in):
+```
+<Directory /var/www/html>
+    AllowOverride All
+</Directory>
+```
 - Save and exit the file
 - Type `sudo a2enmod rewrite` to enable Apache's rewrite module
 - Type `sudo service apache2 restart` to restart Apache
