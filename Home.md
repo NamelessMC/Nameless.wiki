@@ -37,7 +37,7 @@ Core modules:
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
 * [Download](https://github.com/NamelessMC/Nameless/releases) 
-* [Plugin Download](https://www.spigotmc.org/resources/official-namelessplugin.42698/)
+* [Plugin Download](https://plugin.namelessmc.com/)
 
 # Full Management list:
 **Project**
