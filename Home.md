@@ -1,10 +1,4 @@
-# NamelessMC - version 1.0.16
-
-NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
-
-NamelessMC version 2.0 pre-release two is available [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr2). Please note it is **not** intended for use on a public site, due to potential bugs and features yet to be implemented. You can view a live demo of v2 on [our website](https://namelessmc.com).
-
-Version 1.0.16 features:
+Version 1.0.17 features:
 
 - Template and theme system
 - Languages
@@ -38,23 +32,19 @@ Core modules:
 - Registration
 - Voice server status
 
-Upcoming addons (these will need to be downloaded separately): 
-- PermissionsEX control panel
-- Stats
-- Tickets
-
-# Downloads & Support
+## Downloads & Support
 * [Changelog](https://github.com/NamelessMC/Nameless/blob/master/changelog.txt)
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
 * [Download](https://github.com/NamelessMC/Nameless/releases) 
-* [Plugin Download](https://ci.namelessmc.com/jenkins/job/Nameless-Plugin/)
+* [Plugin Download](https://www.spigotmc.org/resources/official-namelessplugin.42698/)
 
-# Full Staff list:
+# Full Management list:
 **Project**
 * @Samerton
 * @Awtra
 * @partydragen
+* @IsS127
 
 # Full contributor list:
 **Main repository**
@@ -102,36 +92,34 @@ Upcoming addons (these will need to be downloaded separately):
 * @Fiiily
 * @OscarWoHA
 
-**[NamelessMC Website](https://namelessmc.com/)**
+**[NamelessMC Website](https://namelessmc.com)**
 * @Samerton
-* @Root3287
-* @SystemUpdate
-* @nick-2017
+* @IsS127
 
 **[NamelessMC Plugin](https://github.com/NamelessMC/Nameless-Plugin)**
 * @IsS127
 * @Lmmb74
 * @samerton
-* @Fellings1
+* @Awtra
 * @partydragen
 * @Envici
 * @rojo8399
 
 **NamelessMC Translations**
-* English: @Samerton, @Fellings1
-* German: @LPkkjHD, @manuelgu, @BukkitTNT, philipp0002, @McLive, @Cl1608Ho and @monjo44
-* Spanish: @paloke, @lockerecca, @talkahe, @mrlost, Dexkum and @Ariuw
-* Czech: SnooWiK
-* Norsk: @partydragen and @OscarWoHA
-* Slovak: @Marki35
-* French: @CreaModZ
-* Dutch: Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @Derkades, smessie and @TheSander562
-* Finnish: -kakara-
-* Portuguese: @dgateles, @dasilvaj4
+* Chinese: @BirkhoffLee
+* Czech: @SnooWiK, @Root3287, @godleydemon, @yshf9
+* Dutch: Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @yshf9, @GodleyDemon, @Tim-NL, @Derkades, smessie, @DoraKlikOpDora, @TheSander562
+* EnglishUK: @Samerton, @Awtra
+* Finnish: -kakara-, @Root3287, @godleydemon, @yshf9
+* French: @Pandalyser, CreaModZ, Aviortheking, @Noiknez, @yshf9, @Root3287
+* German: @LPkkjHD, @nerdtron123, @manuelgu, @BukkitTNT, philipp0002, @McLive, @Cl1608Ho, @monjo44, @Root3287, @godleydemon, @yshf9
+* Japanese: SimplyRin
+* Norsk: @partydragen, @Root3287, @godleydemon, @OscarWoHA, @tlystad24
+* Portugues: @dgateles, @dasilvaj4, @Root3287, @godleydemon
+* Slovak: Marki35, @Root3287, @godleydemon, MrMiijoSK
+* Spanish: @paloke, @mrlost, @Legomix13, Dexkum, @SrBas97, @Root3287, @Ariuw, @godleydemon
 
 ## Discord
 [<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/HYVMgN2)
-The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by **Jellz** and [**BrightSkyz**](https://brightskyz.xyz)! Huge thanks to them!
 
-<!--## IRC
-\#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)-->
+The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by **Jellz** and [**BrightSkyz**](https://brightskyz.xyz).
