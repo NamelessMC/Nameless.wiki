@@ -1,4 +1,4 @@
-Version 1.0.17 features:
+# NamelessMC - version 1.0.17
 
 - Template and theme system
 - Languages
