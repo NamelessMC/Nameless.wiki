@@ -1,0 +1,93 @@
+## Using the API
+In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
+
+`example_site.com/api/v2/API_KEY/action`
+
+where `API_KEY` is the API key used, and `action` is the specified action.
+
+## Actions
+
+### `register` POST
+The `register` action will register a specified user. The required POST parameters are as follows:
+* `username` - the Minecraft username of the user
+* `uuid` - the Minecraft UUID of the user (with or without dashes?) (must be unique) 
+* `email` - the email address of the user (must be unique)
+
+If there is an issue with the POST request, the API will display an error containing information about the issue.
+Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
+
+### `userinfo` GET
+The `userinfo` action will retrieve information about a specified user. The required GET parameters are as follows:
+
+**Either** 
+- `username` - the Minecraft username of the user
+- `uuid` - the Minecraft UUID of the user (with or without dashes?)
+
+You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
+- `username` - the Minecraft username of the user
+- `displayname` - the custom displayname of the user on the website
+- `uuid` - the Minecraft UUID of the user (with or without dashes?)
+- `group_id` - the numeric group ID of the user
+- `registered` - UNIX timestamp of when the user registered
+- `banned` - whether the user is banned from the website or not (either true or false)
+- `validated` - whether the user has validated their account on the website or not (either true or false)
+- `reputation` - the user's site reputation
+
+### `setGroup` POST
+The `setGroup` action will set a specified user's group on the website. The required POST parameters are as follows:
+- `uuid` - the Minecraft UUID of the user
+- `group_id` - the website group ID of the group to change the user to
+
+### `createReport` POST
+The `createReport` action will create a report about a given player. The required POST parameters are as follows:
+- `reporter_uuid` - the Minecraft UUID of the user creating the report
+- `reported_uuid` - the Minecraft UUID of the user being reported
+- `content` - the reason for the report's creation
+
+The method will return an error if the user creating the report has not yet registered on the website.
+
+### `getNotifications` GET
+The `getNotifications` action will return the number of unread private messages and alerts a user has. The required GET parameters are as follows:
+- `uuid` - The Minecraft UUID of the user
+OR
+- `username` - Username of the user
+
+The method will return an error if the user does not exist on the website, otherwise it will return an object containing the number of unread private messages and alerts.
+
+### `serverInfo` POST
+The `serverInfo` action is used by the plugin to send server information to the website. The required POST parameters are as follows:
+- `info` - Json string with server information.
+
+This JSON string will look something like this:
+```
+"max-memory" : 954728448,
+"free-memory" : 344910960,
+"allocated-memory" : 515899392,
+"tps" : 20,
+"players" : {
+  "09948878fe2044e3a07242c39869dd1f" : {
+    "ip" : "127.0.0.1",
+    "name" : "Derkades",
+    "rank" : "Admin",
+    "balance" : 200,
+    "location" : {
+      "world" : "world",
+      "x" : -80,
+      "y" : 64,
+      "z" : -116
+     }
+   }
+  "2f778755502c4fb7ae96493d6429e8f3" : {
+    "ip" : "127.0.0.1",
+    "name" : "Samerton",
+    "rank" : "Developer",
+    "balance" : 56,47,
+    "location" : {
+      "world" : "world",
+      "x" : -541,
+      "y" : 82,
+      "z" : 851
+     }
+   }
+}
+```
