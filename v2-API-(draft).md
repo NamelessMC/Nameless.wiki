@@ -15,6 +15,7 @@ Any suggestions?
 
 ### `getAnnouncements` GET
 Returns active announcements in json. No parameters required.
+```
 {
   1 {
     "content" : "This is an example announcement",
@@ -27,7 +28,7 @@ Returns active announcements in json. No parameters required.
     "permissions" : {"Guests", "Standard", "Moderator"}
   }
 }
-
+```
 ### `register` POST
 The `register` action will register a specified user. The required POST parameters are as follows:
 * `username` - the Minecraft username of the user
