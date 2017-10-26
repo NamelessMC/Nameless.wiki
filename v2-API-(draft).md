@@ -14,7 +14,7 @@ No parameters required. Returns in json format:
 Any suggestions?
 
 ### `getAnnouncements` GET
-Returns active announcements in json. No parameters required.
+Returns all announcements in json. No parameters required. You can optionally add a UUID parameter so that only announcements the player should see will be returned
 ```
 {
   1 {
