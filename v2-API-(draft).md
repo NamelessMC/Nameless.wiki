@@ -6,6 +6,27 @@ In order to use the API, the API key must be verified. This is done by passing t
 where `API_KEY` is the API key used, and `action` is the specified action.
 
 ## Actions
+### `info` GET
+No parameters required. Returns in json format:
+* `version` - NamelessMC version, e.g. `2.0-pre2`
+* `update_available` - Whether there is an update available, true or false.
+* `modules` - A list of enabled modules
+Any suggestions?
+
+### `getAnnouncements` GET
+Returns active announcements in json. No parameters required.
+{
+  1 {
+    "content" : "This is an example announcement",
+    "location" : {"Home", "Forums"},
+    "permissions" : {"Guests", "Standard", "Moderator"}
+  }
+  2 {
+    "content" : "This message will be displayed on join by the plugin",
+    "location" : {"Plugin", "Vote"},
+    "permissions" : {"Guests", "Standard", "Moderator"}
+  }
+}
 
 ### `register` POST
 The `register` action will register a specified user. The required POST parameters are as follows:
