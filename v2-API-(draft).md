@@ -51,7 +51,7 @@ The `userinfo` action will retrieve information about a specified user. The requ
 You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
-- `uuid` - the Minecraft UUID of the user (with or without dashes)
+- `uuid` - the Minecraft UUID of the user (without dashes)
 - `group_id` - the numeric group ID of the user
 - `registered` - UNIX timestamp of when the user registered
 - `banned` - whether the user is banned from the website or not (either true or false)
