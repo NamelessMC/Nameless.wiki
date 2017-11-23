@@ -72,12 +72,24 @@ The `createReport` action will create a report about a given player. The require
 The method will return an error if the user creating the report has not yet registered on the website.
 
 ### `getNotifications` GET
-The `getNotifications` action will return the number of unread private messages and alerts a user has. The required GET parameters are as follows:
+The `getNotifications` action will return a list of alerts a user has. The required GET parameters are as follows:
 - `uuid` - The Minecraft UUID of the user
 OR
 - `username` - Username of the user
 
-The method will return an error if the user does not exist on the website, otherwise it will return an object containing the number of unread private messages and alerts.
+The method will return an error if the user does not exist on the website, otherwise it will return a json list with alerts.
+```
+{
+    {
+        "message" : "Samerton has liked your post",
+        "url" : "https://ublisk.derkades.xyz/forum/view_topic/?tid=5?post_id=813
+    },
+    {
+        "message" : "Derkades has left a comment on your profile"
+        "url" : "https://example.com/profile/Derkades/354"
+    }
+}
+```
 
 ### `serverInfo` POST
 The `serverInfo` action is used by the plugin to send server information to the website. The required POST parameters are as follows:
