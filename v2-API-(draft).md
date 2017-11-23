@@ -13,6 +13,7 @@ No parameters required. Returns in json format:
 * `version` - NamelessMC version, e.g. `2.0-pre3`
 * `update_available` - Whether there is an update available, true or false.
 * `modules` - A list of enabled modules
+
 Any suggestions?
 
 ### `getAnnouncements` GET
