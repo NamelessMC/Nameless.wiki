@@ -5,10 +5,12 @@ In order to use the API, the API key must be verified. This is done by passing t
 
 where `API_KEY` is the API key used, and `action` is the specified action.
 
+All UUIDs returned by the api are without dashes. The api accepts uuids both with and without dashes as parameters.
+
 ## Actions
 ### `info` GET
 No parameters required. Returns in json format:
-* `version` - NamelessMC version, e.g. `2.0-pre2`
+* `version` - NamelessMC version, e.g. `2.0-pre3`
 * `update_available` - Whether there is an update available, true or false.
 * `modules` - A list of enabled modules
 Any suggestions?
@@ -32,7 +34,7 @@ Returns all announcements in json. No parameters required. You can optionally ad
 ### `register` POST
 The `register` action will register a specified user. The required POST parameters are as follows:
 * `username` - the Minecraft username of the user
-* `uuid` - the Minecraft UUID of the user (with or without dashes?) (must be unique) 
+* `uuid` - the Minecraft UUID of the user (with or without dashes) (must be unique) 
 * `email` - the email address of the user (must be unique)
 
 If there is an issue with the POST request, the API will display an error containing information about the issue.
@@ -43,12 +45,12 @@ The `userinfo` action will retrieve information about a specified user. The requ
 
 **Either** 
 - `username` - the Minecraft username of the user
-- `uuid` - the Minecraft UUID of the user (with or without dashes?)
+- `uuid` - the Minecraft UUID of the user (with or without dashes)
 
 You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
-- `uuid` - the Minecraft UUID of the user (with or without dashes?)
+- `uuid` - the Minecraft UUID of the user (with or without dashes)
 - `group_id` - the numeric group ID of the user
 - `registered` - UNIX timestamp of when the user registered
 - `banned` - whether the user is banned from the website or not (either true or false)
