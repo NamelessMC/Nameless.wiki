@@ -41,8 +41,8 @@ The `register` action will register a specified user. The required POST paramete
 If there is an issue with the POST request, the API will display an error containing information about the issue.
 Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
 
-### `userinfo` GET
-The `userinfo` action will retrieve information about a specified user. The required GET parameters are as follows:
+### `userInfo` GET
+The `userInfo` action will retrieve information about a specified user. The required GET parameters are as follows:
 
 **Either** 
 - `username` - the Minecraft username of the user
