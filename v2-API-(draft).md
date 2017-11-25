@@ -83,7 +83,7 @@ The method will return an error if the user does not exist on the website, other
 {
     {
         "message" : "Samerton has liked your post",
-        "url" : "https://ublisk.derkades.xyz/forum/view_topic/?tid=5?post_id=813
+        "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
     },
     {
         "message" : "Partydragen has left a comment on your profile"
