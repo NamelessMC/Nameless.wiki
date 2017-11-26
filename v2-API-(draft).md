@@ -79,9 +79,11 @@ The `getNotifications` action will return a list of alerts a user has. The requi
 The method will return an error if the user does not exist on the website, otherwise it will return a json list with alerts.
 
 Available types:
-- `message` - Private message
-- `like` - Someone has liked a post
+- `message` - A new private message for the user
+- `like` - Someone has liked a post by the user
 - `profile-comment` - Someone has left a comment on the user's profile
+- `comment-reply` - Someone has replied to a comment on a profile
+- `thread-reply` - Someone has posted in a thread the user is watching
 - `follow` - Someone has followed the user
 ```
 {
