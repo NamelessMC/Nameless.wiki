@@ -77,15 +77,28 @@ The `getNotifications` action will return a list of alerts a user has. The requi
 - `uuid` - The Minecraft UUID of the user
 
 The method will return an error if the user does not exist on the website, otherwise it will return a json list with alerts.
+
+Available types:
+- `message` - Private message
+- `like` - Someone has liked a post
+- `profile-comment` - Someone has left a comment on the user's profile
+- `follow` - Someone has followed the user
 ```
 {
     {
         "message" : "Samerton has liked your post",
         "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
+        "type" : "like",
     },
     {
         "message" : "Partydragen has left a comment on your profile"
         "url" : "https://example.com/profile/Derkades/354"
+        "type" : "comment"
+    }
+    {
+        "message" : "Very important"
+        "url" : "https://example.com/something"
+        "type" : "message"
     }
 }
 ```
