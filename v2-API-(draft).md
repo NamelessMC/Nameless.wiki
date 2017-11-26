@@ -49,6 +49,7 @@ The `userInfo` action will retrieve information about a specified user. The requ
 - `uuid` - the Minecraft UUID of the user (with or without dashes)
 
 You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
+- `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
 - `uuid` - the Minecraft UUID of the user (without dashes)
