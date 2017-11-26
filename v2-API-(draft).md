@@ -95,7 +95,7 @@ Available types:
     {
         "message" : "Partydragen has left a comment on your profile"
         "url" : "https://example.com/profile/Derkades/354"
-        "type" : "comment"
+        "type" : "profile-comment"
     }
     {
         "message" : "Very important"
