@@ -1,4 +1,8 @@
-# NamelessMC - version 1.0.17
+## Version 1.0.19
+
+NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
+
+Version 1.0.19 features:
 
 - Template and theme system
 - Languages
@@ -21,6 +25,8 @@
 - Announcements
 
 Included addons:
+- Ban appeal
+- Bug report
 - Donate
 - Member list
 - Voting
@@ -31,12 +37,13 @@ Core modules:
 - Social media
 - Registration
 - Voice server status
+- Staff Applications
 
 ## Downloads & Support
 * [Changelog](https://github.com/NamelessMC/Nameless/blob/master/changelog.txt)
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
-* [Download](https://github.com/NamelessMC/Nameless/releases) 
+* [Download](https://github.com/NamelessMC/Nameless/releases)
 * [Plugin Download](https://plugin.namelessmc.com/)
 
 # Full Management list:
@@ -74,7 +81,7 @@ Core modules:
 * @mentimjojo
 * @McLive
 * @melerpe
-* @IsS127 
+* @IsS127
 * @ConnorLinFoot
 * @lockerecca
 * @tombomb
@@ -98,6 +105,7 @@ Core modules:
 
 **[NamelessMC Plugin](https://github.com/NamelessMC/Nameless-Plugin)**
 * @IsS127
+* @Derkades
 * @Lmmb74
 * @samerton
 * @Awtra
@@ -123,3 +131,6 @@ Core modules:
 [<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/HYVMgN2)
 
 The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by **Jellz** and [**BrightSkyz**](https://brightskyz.xyz).
+
+<!--## IRC
+\#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)-->
