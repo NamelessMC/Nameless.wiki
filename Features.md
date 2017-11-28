@@ -1,10 +1,10 @@
-# NamelessMC - version 1.0.16
+## Version 1.0.19
 
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
 
 NamelessMC version 2.0 pre-release three is available [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr3). Please note it is **not** intended for use on a public site, due to potential bugs and features yet to be implemented. You can view a live demo of v2 on [our website](https://namelessmc.com)
 
-Version 1.0.17 features:
+Version 1.0.19 features:
 
 - Template and theme system
 - Languages
@@ -27,6 +27,8 @@ Version 1.0.17 features:
 - Announcements
 
 Included addons:
+- Ban appeal
+- Bug report
 - Donate
 - Member list
 - Voting
@@ -37,8 +39,4 @@ Core modules:
 - Social media
 - Registration
 - Voice server status
-
-Upcoming addons (these will need to be downloaded separately): 
-- PermissionsEX control panel
-- Stats
-- Tickets
+- Staff Applications
