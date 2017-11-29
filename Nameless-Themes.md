@@ -9,5 +9,6 @@
 * [BloodyTrip](https://namelessmc.com/forum/view_topic/?tid=409)
 
 # For NamelessMC 2.0
-* [Nextyle](https://www.spigotmc.org/resources/nextyle-namelessmc-theme.38514/) (outdated)
-* [Boostrap Material Design](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
+* [Nextyle for pr1](https://www.spigotmc.org/resources/nextyle-namelessmc-theme.38514/)
+* [Nextyle for pr3](https://namelessmc.com/resources/resource/9-nextyle-updated/)
+* [Boostrap Material Design for pr3](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
