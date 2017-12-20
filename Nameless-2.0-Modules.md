@@ -5,3 +5,4 @@
 * [Vote](https://github.com/partydragen/Vote-Module/)
 * [VotingPlugin](https://github.com/samerton/Nameless-VotingPlugin)
 * [Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
+* [FileManager](https://namelessmc.com/resources/resource/10-namelessmc-filemanager-module/)
