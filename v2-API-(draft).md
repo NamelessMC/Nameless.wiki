@@ -142,3 +142,4 @@ This JSON string will look something like this:
    }
 }
 ```
+If the server does not have an economy or permissions plugin installed, balance or rank may be null.
