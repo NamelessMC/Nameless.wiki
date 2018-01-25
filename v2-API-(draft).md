@@ -143,3 +143,7 @@ This JSON string will look something like this:
 }
 ```
 If the server does not have an economy or permissions plugin installed, balance or rank may be null.
+
+## Future Additions
+### `createTopic` POST
+The `createTopic` action is used to create a new topic on the website, in a specified forum.
