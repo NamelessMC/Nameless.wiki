@@ -5,13 +5,18 @@ In order to use the API, the API key must be verified. This is done by passing t
 
 where `API_KEY` is the API key used, and `action` is the specified action.
 
-All UUIDs returned by the api are without dashes. The api accepts uuids both with and without dashes as parameters.
+All UUIDs returned by the API are without dashes. The API accepts UUIDs both with and without dashes as parameters.
+
+The API will also return whether there was an error or not, with the `error` field (either true or false). If true, there will also be a `message` field containing the error message.
 
 ## Actions
 ### `info` GET
 No parameters required. Returns in json format:
-* `version` - NamelessMC version, e.g. `2.0-pre3`
-* `update_available` - Whether there is an update available, true or false.
+* `version` - NamelessMC version, e.g. `2.0.0-pr3`
+* `version_update` - array:
+    * update - whether there is an update available, true or false
+    * version - the version for the available update ("none" if no update available)
+    * urgent - whether the update is urgent (ie a security fix), true or false (false if no update available)
 * `modules` - A list of enabled modules
 
 Any suggestions?
