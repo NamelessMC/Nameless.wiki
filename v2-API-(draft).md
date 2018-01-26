@@ -25,12 +25,12 @@ Any suggestions?
 Returns all announcements in json. No parameters required. You can optionally add a UUID parameter so that only announcements the player should see will be returned
 ```
 {
-  1 {
+  {
     "content" : "This is an example announcement",
     "location" : {"Home", "Forums"},
     "permissions" : {"Guests", "Standard", "Moderator"}
-  }
-  2 {
+  },
+  {
     "content" : "This message will be displayed on join by the plugin",
     "location" : {"Plugin", "Vote"},
     "permissions" : {"Guests", "Standard", "Moderator"}
