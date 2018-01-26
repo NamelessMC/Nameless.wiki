@@ -12,12 +12,12 @@ The API will also return whether there was an error or not, with the `error` fie
 ## Actions
 ### `info` GET
 No parameters required. Returns in json format:
-* `version` - NamelessMC version, e.g. `2.0.0-pr3`
+* `version` - string: NamelessMC version, e.g. `2.0.0-pr3`
 * `version_update` - array:
     * update - whether there is an update available, true or false
     * version - the version for the available update ("none" if no update available)
     * urgent - whether the update is urgent (ie a security fix), true or false (false if no update available)
-* `modules` - A list of enabled modules
+* `modules` - array: list of enabled modules
 
 Any suggestions?
 
