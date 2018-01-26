@@ -27,12 +27,12 @@ Returns all announcements in json. No parameters required. You can optionally ad
 {
   {
     "content" : "This is an example announcement",
-    "location" : {"Home", "Forums"},
+    "display" : {"Home", "Forums"},
     "permissions" : {"Guests", "Standard", "Moderator"}
   },
   {
     "content" : "This message will be displayed on join by the plugin",
-    "location" : {"Plugin", "Vote"},
+    "display" : {"Plugin", "Vote"},
     "permissions" : {"Guests", "Standard", "Moderator"}
   }
 }
