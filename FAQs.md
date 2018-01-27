@@ -57,6 +57,6 @@ Finally, you can disable email verification altogether by disabling "Enable emai
 
 This is usually caused by the **cache** folder within the web root (and its subdirectories) not being writable. You will need to modify the permissions recursively of the folder so the process running PHP can write to it.
 
-An _example_ command for Apache on Ubuntu is
+An _example_ command for Apache and nginx on Ubuntu is
 
 `sudo chown -R www-data:www-data /var/www/html/cache`
