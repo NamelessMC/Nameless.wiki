@@ -21,8 +21,8 @@ No parameters required. Returns in json format:
 
 Any suggestions?
 
-### `getAnnouncements` GET
-Returns all announcements in json. No parameters required. You can optionally add a UUID parameter so that only announcements the player should see will be returned
+### `getAnnouncements/<uuid>` GET
+Returns all announcements in json. No parameters required. You can optionally add a UUID parameter (`<uuid>`) so that only announcements the player should see will be returned
 ```
 {
   {
@@ -74,7 +74,7 @@ The `createReport` action will create a report about a given player. The require
 
 The method will return an error if the user creating the report has not yet registered on the website.
 
-### `getNotifications` GET
+### `getNotifications/<uuid>` GET
 The `getNotifications` action will return a list of alerts a user has. The required GET parameters are as follows:
 - `uuid` - The Minecraft UUID of the user
 
@@ -197,6 +197,10 @@ Whenever an error is returned, a code and a message will be returned. The messag
 22 - User already has an open report regarding the reported player
 
 23 - Unable to create report
+
+24 - Unable to update username
+
+25 - Unable to update server info
 
 ## Future Additions
 ### `createTopic` POST
