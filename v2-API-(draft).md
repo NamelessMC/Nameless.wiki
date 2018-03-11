@@ -21,8 +21,8 @@ No parameters required. Returns in json format:
 
 Any suggestions?
 
-### `getAnnouncements/<uuid>` GET
-Returns all announcements in json. No parameters required. You can optionally add a UUID parameter (`<uuid>`) so that only announcements the player should see will be returned
+### `getAnnouncements` GET
+Returns all announcements in json. No parameters required. You can optionally add a UUID GET parameter so that only announcements the player should see will be returned
 ```
 {
   {
@@ -45,6 +45,23 @@ The `register` action will register a specified user. The required POST paramete
 
 If there is an issue with the POST request, the API will display an error containing information about the issue.
 Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
+
+The register method response, if email verification is **disabled**, is as follows:
+```
+{
+  "message": "Please click on the following link to complete registration:",
+  "link": "http://example.com/complete_signup/?c=CODE",
+  "error": false
+}
+```
+
+The register method response, if email verification is **enabled**, is as follows:
+```
+{
+  "message": "Please check your emails to complete registration.",
+  "error": false
+}
+```
 
 ### `userInfo` GET
 The `userInfo` action will retrieve information about a specified user. The GET parameter is either the `username` or `UUID` (UUIDs are preferred in case a username has changed).
