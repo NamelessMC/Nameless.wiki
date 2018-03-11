@@ -149,6 +149,25 @@ This JSON string will look something like this:
 ```
 If the server does not have an economy or permissions plugin installed, balance or rank may be null.
 
+## Error Codes
+Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
+
+0 - Unknown error
+1 - Invalid API key
+2 - Invalid language file
+3 - Invalid API method
+4 - No unique site ID available
+5 - Unable to check for updates
+6 - Invalid POST contents
+7 - Invalid email address
+8 - Invalid username
+9 - Invalid UUID
+10 - Email already exists
+11 - Username already exists
+12 - UUID already exists
+13 - Unable to create account
+14 - Unable to send registration email, please contact an admin to activate your account
+
 ## Future Additions
 ### `createTopic` POST
 The `createTopic` action is used to create a new topic on the website, in a specified forum.
