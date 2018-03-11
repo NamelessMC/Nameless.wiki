@@ -165,6 +165,11 @@ This JSON string will look something like this:
 ```
 If the server does not have an economy or permissions plugin installed, balance or rank may be null.
 
+### `updateUsername` POST
+The `updateUsername` action will update the website username of a user with a given UUID. The required POST parameters are as follows:
+- `uuid` - UUID of user, with or without dashes
+- `username` - new username for user
+
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
