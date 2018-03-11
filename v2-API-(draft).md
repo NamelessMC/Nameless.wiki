@@ -118,6 +118,7 @@ This JSON string will look something like this:
 "free-memory" : 344910960,
 "allocated-memory" : 515899392,
 "tps" : 20,
+"server-id" : 3,
 "players" : {
   "09948878fe2044e3a07242c39869dd1f" : {
     "ip" : "127.0.0.1",
