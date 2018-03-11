@@ -70,7 +70,7 @@ The `createReport` action will create a report about a given player. The require
 - `reporter_uuid` - the Minecraft UUID of the user creating the report
 - `reported_username` - the Minecraft username of the user being reported
 - `reported_uuid` - the Minecraft UUID of the user being reported
-- `content` - the reason for the report's creation
+- `content` - the reason for the report's creation (max 255 characters)
 
 The method will return an error if the user creating the report has not yet registered on the website.
 
@@ -82,28 +82,29 @@ The method will return an error if the user does not exist on the website, other
 
 Available types:
 - `message` - A new private message for the user
-- `like` - Someone has liked a post by the user
-- `profile-comment` - Someone has left a comment on the user's profile
-- `comment-reply` - Someone has replied to a comment on a profile
-- `thread-reply` - Someone has posted in a thread the user is watching
-- `follow` - Someone has followed the user
+- `like` - Someone has liked a post by the user (coming soon)
+- `profile_post` - Someone has left a comment on the user's profile
+- `profile_post_reply` - Someone has replied to a comment on a profile
+- `thread-reply` - Someone has posted in a thread the user is watching (coming soon)
+- `follow` - Someone has followed the user (coming soon)
 ```
 {
-    {
+    "0": {
         "message" : "Samerton has liked your post",
         "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
         "type" : "like",
     },
-    {
+    "1": {
         "message" : "Partydragen has left a comment on your profile"
         "url" : "https://example.com/profile/Derkades/354"
         "type" : "profile-comment"
     }
-    {
+    "2": {
         "message" : "Very important"
         "url" : "https://example.com/something"
         "type" : "message"
-    }
+    },
+    "error": false
 }
 ```
 
@@ -186,6 +187,16 @@ Whenever an error is returned, a code and a message will be returned. The messag
 17 - Unable to find group
 
 18 - Unable to update user's group
+
+19 - Report content is greater than 255 characters
+
+20 - User creating report does not have a website account
+
+21 - User creating report has been banned from website
+
+22 - User already has an open report regarding the reported player
+
+23 - Unable to create report
 
 ## Future Additions
 ### `createTopic` POST
