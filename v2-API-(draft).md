@@ -46,8 +46,8 @@ The `register` action will register a specified user. The required POST paramete
 If there is an issue with the POST request, the API will display an error containing information about the issue.
 Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
 
-### `userInfo/<user>` GET
-The `userInfo` action will retrieve information about a specified user. `<user>` is either the username or UUID (UUIDs are preferred in case a username has changed).
+### `userInfo` GET
+The `userInfo` action will retrieve information about a specified user. The GET parameter is either the `username` or `UUID` (UUIDs are preferred in case a username has changed).
 
 The output is a JSON object containing:
 - `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
@@ -74,7 +74,7 @@ The `createReport` action will create a report about a given player. The require
 
 The method will return an error if the user creating the report has not yet registered on the website.
 
-### `getNotifications/<uuid>` GET
+### `getNotifications` GET
 The `getNotifications` action will return a list of alerts a user has. The required GET parameters are as follows:
 - `uuid` - The Minecraft UUID of the user
 
