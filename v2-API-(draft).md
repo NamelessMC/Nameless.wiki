@@ -205,6 +205,8 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 26 - Invalid GET contents
 
+27 - Invalid server ID
+
 ## Future Additions
 ### `createTopic` POST
 The `createTopic` action is used to create a new topic on the website, in a specified forum.
