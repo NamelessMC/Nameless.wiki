@@ -202,6 +202,8 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 25 - Unable to update server info
 
+26 - Invalid GET contents
+
 ## Future Additions
 ### `createTopic` POST
 The `createTopic` action is used to create a new topic on the website, in a specified forum.
