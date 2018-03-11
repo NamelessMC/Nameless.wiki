@@ -68,6 +68,7 @@ The `setGroup` action will set a specified user's group on the website. The requ
 ### `createReport` POST
 The `createReport` action will create a report about a given player. The required POST parameters are as follows:
 - `reporter_uuid` - the Minecraft UUID of the user creating the report
+- `reported_username` - the Minecraft username of the user being reported
 - `reported_uuid` - the Minecraft UUID of the user being reported
 - `content` - the reason for the report's creation
 
@@ -179,6 +180,12 @@ Whenever an error is returned, a code and a message will be returned. The messag
 14 - Unable to send registration email, please contact an admin to activate your account
 
 15 - cURL error
+
+16 - Unable to find user
+
+17 - Unable to find group
+
+18 - Unable to update user's group
 
 ## Future Additions
 ### `createTopic` POST
