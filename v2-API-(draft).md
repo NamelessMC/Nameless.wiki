@@ -46,14 +46,10 @@ The `register` action will register a specified user. The required POST paramete
 If there is an issue with the POST request, the API will display an error containing information about the issue.
 Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
 
-### `userInfo` GET
-The `userInfo` action will retrieve information about a specified user. The required GET parameters are as follows:
+### `userInfo/<user>` GET
+The `userInfo` action will retrieve information about a specified user. `<user>` is either the username or UUID (UUIDs are preferred in case a username has changed).
 
-**Either** 
-- `username` - the Minecraft username of the user
-- `uuid` - the Minecraft UUID of the user (with or without dashes)
-
-You can obtain the information using the username or the UUID, and only one is necessary. The output is a JSON object containing:
+The output is a JSON object containing:
 - `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
@@ -153,19 +149,33 @@ If the server does not have an economy or permissions plugin installed, balance 
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
 0 - Unknown error
+
 1 - Invalid API key
+
 2 - Invalid language file
+
 3 - Invalid API method
+
 4 - No unique site ID available
+
 5 - Unable to check for updates
+
 6 - Invalid POST contents
+
 7 - Invalid email address
+
 8 - Invalid username
+
 9 - Invalid UUID
+
 10 - Email already exists
+
 11 - Username already exists
+
 12 - UUID already exists
+
 13 - Unable to create account
+
 14 - Unable to send registration email, please contact an admin to activate your account
 
 ## Future Additions
