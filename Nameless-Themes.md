@@ -8,6 +8,9 @@
 * [SkyTrip](https://namelessmc.com/forum/view_topic/?tid=406)
 * [BloodyTrip](https://namelessmc.com/forum/view_topic/?tid=409)
 
+# For NamelessMC 1.0.19
+* [SNAP](https://namelessmc.com/resources/resource/12-snap/)
+
 # For NamelessMC 2.0
 * [Nextyle for pr1](https://www.spigotmc.org/resources/nextyle-namelessmc-theme.38514/)
 * [Nextyle for pr3](https://namelessmc.com/resources/resource/9-nextyle-updated/)
