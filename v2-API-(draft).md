@@ -173,6 +173,12 @@ The `updateUsername` action will update the website username of a user with a gi
 - `uuid` - UUID of user, with or without dashes
 - `username` - new username for user
 
+### `validateUser` POST
+The `validateUser` action will validate a user's website account. The required POST parameters are as follows:
+- `uuid` - UUID of user, with or without dashes
+- `code` - code to validate user with
+The method will return an error if the user could not be validated.
+
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
@@ -231,6 +237,8 @@ Whenever an error is returned, a code and a message will be returned. The messag
 26 - Invalid GET contents
 
 27 - Invalid server ID
+
+28 - Invalid code
 
 ## Future Additions
 ### `createTopic` POST
