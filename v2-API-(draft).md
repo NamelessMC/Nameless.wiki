@@ -177,6 +177,7 @@ The `updateUsername` action will update the website username of a user with a gi
 The `validateUser` action will validate a user's website account. The required POST parameters are as follows:
 - `uuid` - UUID of user, with or without dashes
 - `code` - code to validate user with
+
 The method will return an error if the user could not be validated.
 
 ## Error Codes
