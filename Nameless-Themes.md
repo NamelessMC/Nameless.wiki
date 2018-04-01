@@ -12,5 +12,5 @@
 * [SNAP](https://namelessmc.com/resources/resource/12-snap/)
 
 # For NamelessMC 2.0-pr3
-* [Nextyle for pr3](https://namelessmc.com/resources/resource/9-nextyle-updated/)
-* [Boostrap Material Design for pr3](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
+* [Nextyle](https://namelessmc.com/resources/resource/9-nextyle-updated/)
+* [Boostrap Material Design](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
