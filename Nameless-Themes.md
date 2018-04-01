@@ -11,7 +11,6 @@
 # For NamelessMC 1.0.19
 * [SNAP](https://namelessmc.com/resources/resource/12-snap/)
 
-# For NamelessMC 2.0
-* [Nextyle for pr1](https://www.spigotmc.org/resources/nextyle-namelessmc-theme.38514/)
+# For NamelessMC 2.0-pr3
 * [Nextyle for pr3](https://namelessmc.com/resources/resource/9-nextyle-updated/)
 * [Boostrap Material Design for pr3](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
