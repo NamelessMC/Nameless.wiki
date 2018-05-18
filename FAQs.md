@@ -31,7 +31,13 @@ Finally, ensure a file named ".htaccess" exists in your web server's root direct
 
 ### I'm getting a 404 Not Found error whilst trying to install NamelessMC on nginx
 
-You need to make sure your nginx configuration file matches the [example configuration file](https://github.com/NamelessMC/Nameless/blob/master/nginx-non-ssl.example) provided by Nameless.
+You need to make sure your nginx configuration file matches the [example configuration file](https://github.com/NamelessMC/Nameless/blob/master/nginx-non-ssl.example) provided by Nameless, specifically the
+```
+	location / {
+		try_files $uri $uri/ /index.php?$args;
+	}
+```
+block.
 
 ***
 
