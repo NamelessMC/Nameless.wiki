@@ -178,7 +178,7 @@ The `validateUser` action will validate a user's website account. The required P
 - `uuid` - UUID of user, with or without dashes
 - `code` - code to validate user with
 
-### `log` POST
+### `log` POST - Temporarily removed
 The `log` action will log a user's activity. The required POST parameters are as follows:
 - `action` Action of the user.
 - `uuid` - UUID of user, with or without dashes
