@@ -130,7 +130,7 @@ Core modules:
 ## Discord
 [<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/HYVMgN2)
 
-The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by **Jellz** and [**BrightSkyz**](https://brightskyz.xyz).
+The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by [**BrightSkyz**](https://brightskyz.xyz).
 
 <!--## IRC
 \#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)-->
