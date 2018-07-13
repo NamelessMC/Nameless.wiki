@@ -8,9 +8,12 @@
 * [SkyTrip](https://namelessmc.com/forum/view_topic/?tid=406)
 * [BloodyTrip](https://namelessmc.com/forum/view_topic/?tid=409)
 
-# For NamelessMC 1.0.19
+# For NamelessMC 1.0.21
 * [SNAP](https://namelessmc.com/resources/resource/12-snap/)
+* [TRIIHARD](https://namelessmc.com/resources/resource/14---triihard--/)
 
-# For NamelessMC 2.0-pr3
+# For NamelessMC 2.0-pr4
 * [Nextyle](https://namelessmc.com/resources/resource/9-nextyle-updated/)
-* [Boostrap Material Design](https://github.com/samerton/Nameless-Bootstrap-Material-Design)
+* [Bootstrap 3](https://namelessmc.com/resources/resource/11-nameless-bootstrap-3/)
+* [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
+* [TSUKI](https://namelessmc.com/resources/resource/13-tsuki/)
