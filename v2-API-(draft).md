@@ -67,7 +67,7 @@ The register method response, if email verification is **enabled**, is as follow
 ```
 
 ### `userInfo` GET
-The `userInfo` action will retrieve information about a specified user. The GET parameter is either the `username` or `UUID` (UUIDs are preferred in case a username has changed).
+The `userInfo` action will retrieve information about a specified user. One parameter: `uuid`.
 
 The output is a JSON object containing:
 - `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
