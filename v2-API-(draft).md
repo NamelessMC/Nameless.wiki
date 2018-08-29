@@ -239,7 +239,7 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 27 - Invalid server ID
 
-28 - Invalid code
+28 - Invalid validation code
 
 ## Future Additions
 ### `createTopic` POST
