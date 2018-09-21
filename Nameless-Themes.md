@@ -11,6 +11,7 @@
 # For NamelessMC 1.0.21
 * [SNAP](https://namelessmc.com/resources/resource/12-snap/)
 * [TRIIHARD](https://namelessmc.com/resources/resource/14---triihard--/)
+* [Elixir] (https://namelessmc.com/forum/topic/562-template-elixir-template--namelessmc-v1021) - premium
 
 # For NamelessMC 2.0-pr4
 * [Bootstrap 3](https://namelessmc.com/resources/resource/11-nameless-bootstrap-3/)
