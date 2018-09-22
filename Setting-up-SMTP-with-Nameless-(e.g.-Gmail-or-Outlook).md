@@ -15,7 +15,7 @@ The fields below this option need filling out depending on whether you wish to u
 - The name field should be your website name (though you can put anything here)
 - The host is `smtp-mail.outlook.com` (port: 587, encryption: STARTTLS)
 
-## SMTP
+## Other SMTP servers
 - The username is the email address from your SMTP server
 - The password is the password associated with your SMTP email address
 - The name field is your site name, or whatever name you want to be displayed in the "From" field in the email
