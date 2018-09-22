@@ -109,21 +109,23 @@ Available types:
 - `follow` - Someone has followed the user (coming soon)
 ```
 {
-    "0": {
-        "message" : "Samerton has liked your post",
-        "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
-        "type" : "like",
-    },
-    "1": {
-        "message" : "Partydragen has left a comment on your profile"
-        "url" : "https://example.com/profile/Derkades/354"
-        "type" : "profile-comment"
-    }
-    "2": {
-        "message" : "Very important"
-        "url" : "https://example.com/something"
-        "type" : "message"
-    },
+    "notifications": [
+        "0": {
+            "message" : "Samerton has liked your post",
+            "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
+            "type" : "like",
+        },
+        "1": {
+            "message" : "Partydragen has left a comment on your profile"
+            "url" : "https://example.com/profile/Derkades/354"
+            "type" : "profile-comment"
+        }
+        "2": {
+            "message" : "Very important"
+            "url" : "https://example.com/something"
+            "type" : "message"
+        }
+    ],
     "error": false
 }
 ```
