@@ -98,7 +98,7 @@ The method will return an error if the user creating the report has not yet regi
 The `getNotifications` action will return a list of alerts a user has. The required GET parameters are as follows:
 - `uuid` - The Minecraft UUID of the user
 
-The method will return error 26 if the user does not exist on the website, otherwise it will return a json list with alerts.
+The method will return error 16 if the user does not exist on the website, otherwise it will return a json list with alerts.
 
 Available types:
 - `message` - A new private message for the user
