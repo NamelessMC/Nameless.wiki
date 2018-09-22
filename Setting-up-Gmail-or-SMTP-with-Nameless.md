@@ -9,6 +9,12 @@ The fields below this option need filling out depending on whether you wish to u
 - The name field is your site name
 - The host is smtp.gmail.com
 
+## Outlook / hotmail / live
+- The username is your email address (e.g. dave@outlook.com or kevin@hotmail.fr)
+- The password is your email account password
+- The name field should be your website name (though you can put anything here)
+- The host is `smtp-mail.outlook.com` (port: 587, encryption: STARTTLS)
+
 ## SMTP
 - The username is the email address from your SMTP server
 - The password is the password associated with your SMTP email address
