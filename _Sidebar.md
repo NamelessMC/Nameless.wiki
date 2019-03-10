@@ -1,4 +1,4 @@
-![NamelessMC](https://avatars3.githubusercontent.com/u/13620403=250x)
+<img src="https://avatars3.githubusercontent.com/u/13620403" width=50%>
 ## Pages
 * [Home](https://github.com/NamelessMC/Nameless/wiki)
 * [FAQs](https://github.com/NamelessMC/Nameless/wiki/FAQs)
