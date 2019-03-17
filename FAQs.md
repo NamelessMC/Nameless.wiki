@@ -13,8 +13,8 @@ One possibility is that you've installed NamelessMC within a subdirectory. A req
 If this is not the case, you will need to modify your server configuration to enable the use of .htaccess files and also Apache's mod_rewrite module.
 
 Usually this occurs if you are running Apache on Ubuntu/Debian, in which case the following should resolve your issue:
-- Edit **/etc/apache2/sites-available/000-default.conf** (or whichever conf file corresponds to your Nameless installation)
-- Before the bottom `</VirtualHost>`, add (but **replace** /var/www/html with the directory Nameless is installed in):
+- Edit `/etc/apache2/sites-available/000-default.conf` (or whichever conf file corresponds to your Nameless installation)
+- Before the bottom `</VirtualHost>`, add (but **replace** `/var/www/html` with the directory Nameless is installed in):
 ```
 <Directory /var/www/html>
     AllowOverride All
@@ -24,7 +24,7 @@ Usually this occurs if you are running Apache on Ubuntu/Debian, in which case th
 - Type `sudo a2enmod rewrite` to enable Apache's rewrite module
 - Type `sudo service apache2 restart` to restart Apache
 
-Finally, ensure a file named ".htaccess" exists in your web server's root directory containing [these rules](https://raw.githubusercontent.com/NamelessMC/Nameless/master/.htaccess).
+Finally, ensure a file named `.htaccess` exists in your web server's root directory containing [these rules](https://raw.githubusercontent.com/NamelessMC/Nameless/master/.htaccess).
 
 
 ***
@@ -43,25 +43,25 @@ block.
 
 ### Where can I download the NamelessMC plugin?
 
-The NamelessMC plugin is still a work in progress, but there is a pre release to download. If there is any bugs report them [here](https://github.com/NamelessMC/Nameless-Plugin/issues). The plugin currently supports spigot and bungeecord, NOT Bukkit. Download [here](https://www.spigotmc.org/resources/official-namelessplugin.42698/)
+The NamelessMC plugin is still a work in progress, but there is a pre release to download. If there is any bugs report them [here](https://github.com/NamelessMC/Nameless-Plugin/issues). The plugin currently supports Spigot and BungeeCord, NOT Bukkit. Download [here](https://www.spigotmc.org/resources/official-namelessplugin.42698/)
 
 ***
 
-### Nameless won't send emails to users
+### NamelessMC won't send emails to users
 
 Nameless will try to use PHP's mail function by default, however if this doesn't work there are a few alternatives available.
 
-The first is to install sendmail (for example, **sudo apt-get install sendmail** and then **sudo sendmailconfig** on Ubuntu), and then configure PHP to use this (see the "Configuring PHP mail() function" section of [this page](http://developernote.com/2012/07/how-i-configured-sendmail-for-php-on-ubuntu-server-12-04/), Ubuntu). 
+The first is to install sendmail (for example, `sudo apt-get install sendmail` and then `sudo sendmailconfig` on Ubuntu), and then configure PHP to use this (see the "Configuring PHP mail() function" section of [this page](http://developernote.com/2012/07/how-i-configured-sendmail-for-php-on-ubuntu-server-12-04/), Ubuntu). 
 
-The second is to configure Nameless to use either an SMTP server or Gmail. If you want to use SMTP, try the steps in [this post](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-67#post-1017639), and if you want to use Gmail try [these steps](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-70#post-1036444) instead. After completing either of these, you need to head into the AdminCP -> Core -> Email and disable the "Use PHP mail() function?".
+The second is to configure NamelessMC to use either an SMTP server or Gmail. If you want to use SMTP, try the steps in [this post](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-67#post-1017639), and if you want to use Gmail try [these steps](https://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/page-70#post-1036444) instead. After completing either of these, you need to head into the `AdminCP -> Core -> Email` and disable the `Use PHP mail() function?`.
 
-Finally, you can disable email verification altogether by disabling "Enable email account verification?" in the AdminCP -> Core -> Email tab, although this isn't recommended as it could effectively mean users can register with any email address.
+Finally, you can disable email verification altogether by disabling `Enable email account verification?` in the `AdminCP -> Core -> Email tab`, although this isn't recommended as it could effectively mean users can register with any email address.
 
 ***
 
 ### I'm getting a white screen after installing NamelessMC
 
-This is usually caused by the **cache** folder within the web root (and its subdirectories) not being writable. You will need to modify the permissions recursively of the folder so the process running PHP can write to it.
+This is usually caused by the `cache` folder within the web root (and its subdirectories) not being writable. You will need to modify the permissions recursively of the folder so the process running PHP can write to it.
 
 An _example_ command for Apache and nginx on Ubuntu is
 
