@@ -1,6 +1,6 @@
 Gmail or SMTP can be set up with Nameless if the default email configuration doesn't work.
 
-In order to do this, head into the AdminCP -> Core -> Email tab, and disable the "Use PHP mail() function" option.
+In order to do this, head into the `AdminCP -> Core -> Email` tab, and disable the `Use PHP mail() function` option.
 The fields below this option need filling out depending on whether you wish to use Gmail or SMTP.
 
 ## Gmail
@@ -9,7 +9,7 @@ The fields below this option need filling out depending on whether you wish to u
 - The name field is your site name
 - The host is smtp.gmail.com
 
-## Outlook / hotmail / live
+## Outlook / Hotmail / Live
 - The username is your email address (e.g. dave@outlook.com or kevin@hotmail.fr)
 - The password is your email account password
 - The name field should be your website name (though you can put anything here)
@@ -22,4 +22,4 @@ The fields below this option need filling out depending on whether you wish to u
 - The host is the hostname of your SMTP server, such as your SMTP server's IP address
 
 
-There are additional fields within **core/email.php**, including the SMTP server port, however these require manual configuration.
+There are additional fields within `core/email.php`, including the SMTP server port, however these require manual configuration.
