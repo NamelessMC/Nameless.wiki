@@ -14,12 +14,12 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 * [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/)
 
 **Donation stores:**
-* [BuyCraft](https://www.buycraft.net/)
-* [Minecraft Market](https://www.minecraftmarket.com/)
+* [Tebex](https://www.tebex.io/)
+* [CraftingStore](https://www.craftingstore.net/)
 
 # Installation Guide:
 
-1. Download NamelessMC from [here](https://github.com/NamelessMC/Nameless/releases) and upload it to your web server. Please note, this must be installed in the root as this is a standalone package. (make sure the web server has write access by changing file ownership to apache:apache, www-data:www-data, or www:www depending on your operating system and web server software)
+1. Download NamelessMC from [here](https://github.com/NamelessMC/Nameless/releases) and upload it to your web server. Please note, this must be installed in the root as this is a standalone package. (make sure the web server has write access by changing file ownership to `apache:apache`, `www-data:www-data`, or `www:www` depending on your operating system and web server software)
 2. Load the index page in your web browser, you will be redirected to the installer.
 3. Simply follow the installation.
 4. Done! Enjoy using NamelessMC.
@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=aTcZ8MbBixs
 
 **Meaning:**
 
-Your Apache webserver is not configured to allow .htaccess files
+Your Apache webserver is not configured to allow `.htaccess` files
 
 **Fix:**
 
@@ -48,7 +48,7 @@ Varies depending on the server configuration, however [here](http://askubuntu.co
 
 **Meaning:**
 
-Your web server can't use the /tmp/mysql.sock file, as it doesn't exist or no permissions.
+Your web server can't use the `/tmp/mysql.sock` file, as it doesn't exist or has no permissions.
 
 **Fix:**
 
