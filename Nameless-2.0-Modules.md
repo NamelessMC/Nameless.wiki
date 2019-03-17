@@ -6,3 +6,6 @@
 * [VotingPlugin](https://github.com/samerton/Nameless-VotingPlugin)
 * [Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
 * [FileManager](https://namelessmc.com/resources/resource/10-namelessmc-filemanager-module/)
+
+***
+_Disclaimer: We can't guarantee the safety of these third-party modules. This shouldn't make you scared, it'll probably be fine, this is here just to avoid people taking legal action because an addon broke their website_
