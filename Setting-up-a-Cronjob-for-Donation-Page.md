@@ -1,4 +1,4 @@
-So you've got Buycraft or CraftingStore all set up and ready to go. You've already synced it once and it's appearing on your website all nice and pretty. But you don't want to have to keep coming back every so often and clicking that darndable reset button? Well.. why not use Cron like it suggested?
+So you've got your Tebex or CraftingStore store all set up and ready to go. You've already synced it once and it's appearing on your website all nice and pretty. But you don't want to have to keep coming back every so often and clicking that darndable reset button? Well.. why not use Cron like it suggested?
 
 What? You don't know how to set up a Cron job? Well just sit right there in that chair, pull up a cup of coffee and I'll guide you through the process.
 
