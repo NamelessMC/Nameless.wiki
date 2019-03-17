@@ -6,7 +6,7 @@
 * [Nameless 1.0.x Modules](https://github.com/NamelessMC/Nameless/wiki/Nameless-1.0.x-Modules)
 * [Nameless 2.0 Modules](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Modules)
 * [Nameless Themes](https://github.com/NamelessMC/Nameless/wiki/Nameless-Themes)
-* [Setting up a Cronjob for Buycraft](https://github.com/NamelessMC/Nameless/wiki/Setting-up-a-Cronjob-for-Buycraft)
+* [Setting up a Cronjob for Donation Page](https://github.com/NamelessMC/Nameless/wiki/Setting-up-a-Cronjob-for-Donation-Page)
 * [Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))
 * [Upcoming Features](https://github.com/NamelessMC/Nameless/wiki/Upcoming-Features)
 * [Using NamelessMC on Arch Linux with nginx](https://github.com/NamelessMC/Nameless/wiki/Using-NamelessMC-on-Arch-Linux-with-nginx)
