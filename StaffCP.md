@@ -1,0 +1,1 @@
+This page includes information relating to features located in the admin control-panel (known as StaffCP & AdminCP)
