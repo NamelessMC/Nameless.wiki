@@ -20,3 +20,7 @@
 * [Onrain](https://www.spigotmc.org/resources/nameless-v2-onrain-theme.60670/)
 * [TSUKI](https://namelessmc.com/resources/resource/13-tsuki/)
 * [Vengance](https://namelessmc.com/resources/resource/16-vengance--halfmaterial-theme/)
+
+# For NamelessMC 2.0-pr6
+* [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
+* [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
