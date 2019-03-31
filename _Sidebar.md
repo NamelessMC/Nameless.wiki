@@ -11,4 +11,4 @@
 * [Upcoming Features](https://github.com/NamelessMC/Nameless/wiki/Upcoming-Features)
 * [Using NamelessMC on Arch Linux with nginx](https://github.com/NamelessMC/Nameless/wiki/Using-NamelessMC-on-Arch-Linux-with-nginx)
 * [Using the Nameless API](https://github.com/NamelessMC/Nameless/wiki/Using-the-Nameless-API)
-* [v2 API (draft)](https://github.com/NamelessMC/Nameless/wiki/v2-API-(draft))
+* [v2 API (draft)](https://github.com/NamelessMC/Nameless/wiki/v2-API)
