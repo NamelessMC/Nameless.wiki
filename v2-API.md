@@ -153,6 +153,9 @@ This JSON string will look something like this:
       "y" : 64,
       "z" : -116
      }
+     "placeholders" : {
+       "player_level" : "13"
+     }
    }
   "2f778755502c4fb7ae96493d6429e8f3" : {
     "ip" : "127.0.0.1",
@@ -165,10 +168,13 @@ This JSON string will look something like this:
       "y" : 82,
       "z" : 851
      }
+     "placeholders" : {
+       "player_level" : "13"
+     }
    }
 }
 ```
-If the server does not have an economy or permissions plugin installed, balance or rank may be null.
+If the server does not have an economy or permissions plugin installed, balance or rank may be null. Placeholders are from PlaceholderAPI. The placeholders that the plugin sends are configurable. Keep in mind that the requests by the plugin, while they are sent every 10 seconds by default, may be sent more or less frequently.
 
 ### `updateUsername` POST
 The `updateUsername` action will update the website username of a user with a given UUID. The required POST parameters are as follows:
