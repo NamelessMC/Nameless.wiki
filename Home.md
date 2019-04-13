@@ -1,59 +1,29 @@
-## Version 1.0.19
-
-NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
-
-Version 1.0.19 features:
-
-- Template and theme system
-- Languages
-- Addon system
-- New "core modules"
-- Forum topic labels (not yet permission based, working on that)
-- Subforums
-- Alerts system, including popup notifications upon user tagging or a new staff application
-- Email configuration
-- API
-- Ability to disable UUID linking, allowing support for offline mode servers
-- Custom page system
-- Server statistics integration
-- Staff and member lists
-- Minecraft status
-- reCAPTCHA option
-- Voice server viewer
-- Two factor authentication
-- Minecraft account verification
-- Announcements
-
-Included addons:
-- Ban appeal
-- Bug report
-- Donate
-- Member list
-- Voting
-- Infractions
-
-Core modules:
-- Google Analytics
-- Social media
-- Registration
-- Voice server status
-- Staff Applications
+NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features. 
 
 ## Downloads & Support
 * [Changelog](https://github.com/NamelessMC/Nameless/blob/master/changelog.txt)
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
-* [Download](https://github.com/NamelessMC/Nameless/releases)
+* [Download](https://namelessmc.com/download/)
 * [Plugin Download](https://plugin.namelessmc.com/)
 
-# Full Management list:
+# Management Staff:
 **Project**
 * @Samerton
 * @Awtra
 * @partydragen
 * @IsS127
 
-# Full contributor list:
+# Support Staff:
+**Discord & Support**
+* @Samerton
+* @Hyfalls
+* @Justas
+* @Partydragen
+* @Xemah
+* @NPCtom
+
+# Full Contributor list:
 **Main repository**
 * @samerton
 * @Awtra
