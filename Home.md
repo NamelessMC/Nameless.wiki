@@ -98,9 +98,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * Spanish: @paloke, @mrlost, @Legomix13, Dexkum, @SrBas97, @Root3287, @Ariuw, @godleydemon
 
 ## Discord
-[<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/HYVMgN2)
-
-The official [NamelessMC Discord bot](https://github.com/dannygtech/NamelessBOT) was made by [**BrightSkyz**](https://brightskyz.xyz).
+[<img src="https://discordapp.com/api/guilds/246705793066467328/widget.png?style=shield">](https://discord.gg/HYVMgN2) The official [NamelessMC Discord bot](https://github.com/NamelessMC/NamelessBot) was made by BrightSkyz.
 
 <!--## IRC
 \#NamelessMC on [irc.spi.gt](http://irc.spi.gt/iris/?channels=namelessmc)-->
