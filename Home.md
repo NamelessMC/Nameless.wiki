@@ -1,13 +1,13 @@
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features. 
 
-## Downloads & Support
+# Downloads & Support
 * [Changelog](https://github.com/NamelessMC/Nameless/blob/master/changelog.txt)
 * [Issue Tracker](https://github.com/NamelessMC/Nameless/issues)
 * [Support](http://www.spigotmc.org/threads/nameless-minecraft-website-software.34810/)
 * [Download](https://namelessmc.com/download/)
 * [Plugin Download](https://plugin.namelessmc.com/)
 
-# Management Staff:
+## Management Staff:
 **Project**
 * @Samerton
 * @Awtra
@@ -23,7 +23,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @Xemah
 * @NPCtom
 
-# Full Contributor list:
+## Full Contributor list:
 **Main repository**
 * @samerton
 * @Awtra
