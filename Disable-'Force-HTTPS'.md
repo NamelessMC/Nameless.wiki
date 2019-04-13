@@ -1,0 +1,1 @@
+You can disable this feature in StaffCP or by deleting 033f3da34ae9ec9661072ab0897ddf7ed642de3f.cache file in the Cache folder.
