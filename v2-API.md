@@ -189,6 +189,28 @@ The `validateUser` action will validate a user's website account. The required P
 - `uuid` - UUID of user, with or without dashes
 - `code` - code to validate user with
 
+### `listUsers` GET
+The `listUsers` action provides a list of registered users. No parameters required. Example response:
+```json
+{
+    "users": [
+        {
+            "username": "Samerton",
+            "uuid": "2f778755502c4fb7ae96493d6429e8f3",
+            "banned": 0,
+            "active": 1
+        },
+        {
+            "username": "Notch",
+            "uuid": "069a79f444e94726a5befca90e38aaf5",
+            "banned": 0,
+            "active": 1
+        },
+    ],
+    "error": false
+}
+```
+
 The method will return an error if the user could not be validated.
 
 ## Error Codes
