@@ -26,19 +26,22 @@ Any suggestions?
 
 ### `getAnnouncements` GET
 Returns all announcements in json. No parameters required. You can optionally add a UUID GET parameter so that only announcements the player should see will be returned
-```
-[
-  {
-    "content" : "This is an example announcement",
-    "display" : ["Home", "Forums"],
-    "permissions" : ["Guests", "Standard", "Moderator"]
-  },
-  {
-    "content" : "This message will be displayed on join by the plugin",
-    "display" : ["Plugin", "Vote"],
-    "permissions" : ["Guests", "Standard", "Moderator"]
-  }
-]
+```json
+{
+  "announcements" : [
+    {
+      "content" : "This is an example announcement",
+      "display" : ["Home", "Forums"],
+      "permissions" : ["Guests", "Standard", "Moderator"]
+    },
+    {
+      "content" : "This message will be displayed on join by the plugin",
+      "display" : ["Plugin", "Vote"],
+      "permissions" : ["Guests", "Standard", "Moderator"]
+    }
+  ],
+  "error": false
+}
 ```
 ### `register` POST
 The `register` action will register a specified user. The required POST parameters are as follows:
