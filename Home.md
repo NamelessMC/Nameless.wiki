@@ -14,7 +14,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @partydragen
 * @IsS127
 
-# Support Staff:
+## Support Staff:
 **Discord & Support**
 * @Samerton
 * @Hyfalls
@@ -23,7 +23,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @Xemah
 * @Sapphire
 
-# Discord Staff
+## Discord Staff
 **Moderators**
 * @BrightSkyz
 * @SirHyperNova
