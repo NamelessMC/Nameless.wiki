@@ -8,7 +8,6 @@
 * [FileManager](https://namelessmc.com/resources/resource/10-namelessmc-filemanager-module/) (v2.0pre3 only)
 * [Friends](https://namelessmc.com/resources/resource/42-friends-module/)
 * [Forms](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr6/)
-* [Disweb Integration](https://namelessmc.com/resources/resource/45-disweb-integration/)
 
 
 ***
