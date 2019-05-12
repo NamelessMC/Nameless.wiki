@@ -23,6 +23,12 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @Xemah
 * @Sapphire
 
+# Discord Staff
+**Moderators**
+* @BrightSkyz
+* @SirHyperNova
+* @ThatTonybo
+
 ## Full Contributor list:
 **Main repository**
 * @samerton
