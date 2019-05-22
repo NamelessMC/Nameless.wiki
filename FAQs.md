@@ -71,7 +71,32 @@ An _example_ command for Apache and nginx on Ubuntu is
 
 ### How can I set a favicon?
 
-Setting a favicon is very simple!
-1. Make sure the favicon is named > favicon.ico (Notice the .ico format - for example don't rename a .png to a .ico)
-2. Upload the favicon to the /core/assets directory.
-3. If you cannot see the newly added favicon, all you have to do is clear the browser cache by viewing your site and pressing "Ctrl + F5" on Windows, or "Cmd + Shift + R" on MacOS.
+Setting a favicon is very simple! Keep in mind the process is different on **both** versions of Namelesss!
+
+**NamelessMC V1**
+- Make sure the favicon is named `favicon.ico` (Notice the .ico format - for example don't rename a .png to a .ico)
+- Upload the favicon to the /core/assets directory.
+- If you cannot see the newly added favicon, all you have to do is clear the browser cache by viewing your site and pressing `Ctrl + F5` on Windows, or `Cmd + Shift + R` on MacOS.
+
+**NamelessMC V2**
+- Make sure the favicon is named `favicon.ico` (Notice the .ico format - for example don't rename a .png to a .ico)
+- Upload the favicon to the root directory (public_html, htdocs, or /var/www/html).
+- If you cannot see the newly added favicon, all you have to do is clear the browser cache by viewing your site and pressing `Ctrl + F5` on Windows, or `Cmd + Shift + R` on MacOS.
+
+***
+
+### How can I upgrade to NamelessMC V2?
+
+Keep in mind, NamelessMC V2 is **not** for public sites. If you want to upgrade from v1, follow the instructions below. You will not be able to downgrade after you finished upgrading to the new version of Nameless so be sure to backup your site!
+
+**1 -** Backup your current v1 files and your database.
+
+**2 -** Remove all the v1 files from your web server.
+
+**3 -** Upload all the v2 files from the Github using the links provided below.
+
+**4 -** Run through the installer and make sure you select that this is an upgrade from v1 when installing.
+
+Latest Pre-Release (v2 - pre6) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.0.0-pr6.zip)!
+
+Latest Development Code (Use at your own risk!) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.zip)!
