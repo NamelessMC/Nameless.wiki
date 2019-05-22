@@ -66,3 +66,12 @@ This is usually caused by the `cache` folder within the web root (and its subdir
 An _example_ command for Apache and nginx on Ubuntu is
 
 `sudo chown -R www-data:www-data /var/www/html/cache`
+
+***
+
+### How can I set a favicon?
+
+Setting a favicon is very simple!
+1. Make sure the favicon is named > favicon.ico (Notice the .ico format - for example don't rename a .png to a .ico)
+2. Upload the favicon to the /core/assets directory.
+3. If you cannot see the newly added favicon, all you have to do is clear the browser cache by viewing your site and pressing "Ctrl + F5" on Windows, or "Cmd + Shift + R" on MacOS.
