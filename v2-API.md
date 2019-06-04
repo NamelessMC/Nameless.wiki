@@ -110,6 +110,7 @@ Available types:
 - `profile_post_reply` - Someone has replied to a comment on a profile
 - `thread-reply` - Someone has posted in a thread the user is watching (coming soon)
 - `follow` - Someone has followed the user (coming soon)
+- Please note that modules may add their own notification types, so your application should be able to handle unknown notification types.
 ```
 {
     "notifications": [
