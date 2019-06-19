@@ -8,6 +8,7 @@ The fields below this option need filling out depending on whether you wish to u
 - The password is your Gmail account password
 - The name field is your site name
 - The host is smtp.gmail.com
+- Enable the Less secure through this link. https://myaccount.google.com/lesssecureapps?pli=1
 
 ## Outlook / Hotmail / Live
 - The username is your email address (e.g. dave@outlook.com or kevin@hotmail.fr)
