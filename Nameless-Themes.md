@@ -1,13 +1,13 @@
 # For NamelessMC 2.0-pr6
+* [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
 * [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/)
 * [Monarch](https://namelessmc.com/resources/resource/44-monarch/)
 * [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
+* [Nextyle](https://namelessmc.com/resources/resource/9-nextyle-updated/)
 * [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
 
 # For NamelessMC 2.0-pr4
 * [Bootstrap 3](https://namelessmc.com/resources/resource/11-nameless-bootstrap-3/)
-* [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
-* [Nextyle](https://namelessmc.com/resources/resource/9-nextyle-updated/)
 * [Onrain](https://www.spigotmc.org/resources/nameless-v2-onrain-theme.60670/)
 
 # For NamelessMC 1.0.16
