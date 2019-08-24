@@ -1,4 +1,5 @@
 # For NamelessMC 2.0-pr6
+* [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/)
 * [Monarch](https://namelessmc.com/resources/resource/44-monarch/)
 * [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
 * [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
