@@ -8,6 +8,7 @@
 * [Nameless Themes](https://github.com/NamelessMC/Nameless/wiki/Nameless-Themes)
 * [Plugin Troubleshooting](https://github.com/NamelessMC/Nameless/wiki/Plugin-is-not-working)
 * [Setting up a Cronjob for Donation Page](https://github.com/NamelessMC/Nameless/wiki/Setting-up-a-Cronjob-for-Donation-Page)
+* [Setting up Friendly URLs, Force WWW or Force HTTPS](https://github.com/NamelessMC/Nameless/wiki/.htaccess-Files-(Force-HTTPS,-Friendly-URLs,-Force-WWW))
 * [Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))
 * [Upcoming Features](https://github.com/NamelessMC/Nameless/wiki/Upcoming-Features)
 * [Using NamelessMC on Arch Linux with nginx](https://github.com/NamelessMC/Nameless/wiki/Using-NamelessMC-on-Arch-Linux-with-nginx)
