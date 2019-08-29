@@ -2,7 +2,7 @@
 
 NamelessMC is a free, easy to use & powerful website software for your Minecraft server, which includes a large range of features.
 
-NamelessMC version 2.0 pre-release three is available [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr3). Please note it is **not** intended for use on a public site, due to potential bugs and features yet to be implemented. You can view a live demo of v2 on [our website](https://namelessmc.com)
+NamelessMC version 2.0 pre-release six is available [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr6). Please note it is **not** intended for use on a public site, due to potential bugs and features yet to be implemented. You can view a live demo of v2 on [our website](https://namelessmc.com)
 
 Version 1.0.19 features:
 
