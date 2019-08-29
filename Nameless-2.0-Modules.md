@@ -2,6 +2,7 @@
 
 * [Web Server Stats](https://namelessmc.com/resources/resource/1-web-server-statistics/)
 * [VotingPlugin](https://namelessmc.com/resources/resource/2-namelessmc-voting-plugin-integration/)
+* [Tebex Integration](https://namelessmc.com/resources/resource/54-tebex-integration/)
 * [Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
 * [Members List](https://namelessmc.com/resources/resource/6-members-list-for-v20-pr6/)
 * [Vote](https://namelessmc.com/resources/resource/7-vote-module-for-v200-pr6/)
