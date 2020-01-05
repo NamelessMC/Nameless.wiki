@@ -104,6 +104,6 @@ Keep in mind, NamelessMC V2 is **not** for public sites. If you want to upgrade 
 
 **4 -** Run through the installer and make sure you select that this is an upgrade from v1 when installing.
 
-Latest Pre-Release (v2 - pre6) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.0.0-pr6.zip)!
+Latest Pre-Release (v2 - pre7) - Click [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr7)!
 
 Latest Development Code (Use at your own risk!) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.zip)!
