@@ -1,4 +1,4 @@
-* For the v2 plugin, you must be using the latest version of NamelessMC **v2** (currently v2-pre6)
+* For the v2 plugin, you must be using the latest version of NamelessMC **v2** (currently v2-pre7)
 * Make sure the api is enabled in the control panel
 * Make sure that legacy api is disabled
 * The API url should be in this format: `http(s)://yoursite.com/index.php?route=/api/v2/API_KEY`. NamelessMC versions older than v2-pre7 provide the api url in this format `http(s)://yoursite.com/v2/API_KEY` which does not always work.
