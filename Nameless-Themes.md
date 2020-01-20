@@ -6,7 +6,7 @@
 # For NamelessMC 2.0-pr6
 * [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
 * [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/)
-* TechniTheme (https://namelessmc.com/resources/resource/64-technitheme--custom-modules--customisable-themes/)
+* [TechniTheme](https://namelessmc.com/resources/resource/64-technitheme--custom-modules--customisable-themes/)
 * [Monarch](https://namelessmc.com/resources/resource/44-monarch/)
 * [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
 * [Nextyle](https://namelessmc.com/resources/resource/9-nextyle-updated/)
