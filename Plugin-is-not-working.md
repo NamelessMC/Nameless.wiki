@@ -1,3 +1,5 @@
+`MalformedJsonException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, etc.
+
 * For the v2 plugin, you must be using the latest version of NamelessMC **v2** (currently v2-pre7)
 * Make sure the api is enabled in the control panel
 * Make sure that legacy api is disabled
