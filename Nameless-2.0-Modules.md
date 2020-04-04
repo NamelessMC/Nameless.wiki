@@ -18,7 +18,7 @@
 * [CPS Module](https://namelessmc.com/resources/resource/31-cps-module-v200-pre6/)
 * [NamelessMC Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
 
-# For NamelessMC 2.0-pr6
+# For NamelessMC 2.0-pr5
 
 * [Example Module](https://namelessmc.com/resources/resource/29-example-module/)
 
