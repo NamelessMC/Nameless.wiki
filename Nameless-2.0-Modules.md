@@ -20,7 +20,7 @@
 
 # For NamelessMC 2.0-pr6
 
-* [NamelessMC Websend](https://namelessmc.com/resources/resource/29-example-module/)
+* [Example Module](https://namelessmc.com/resources/resource/29-example-module/)
 
 # For NamelessMC 2.0-pr3
 
