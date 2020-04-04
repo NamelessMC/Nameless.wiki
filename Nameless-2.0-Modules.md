@@ -2,8 +2,6 @@
 
 # For NamelessMC 2.0-pr7
 
-**Free**
-
 * [Forms Module](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr7/)
 * [NamelessMC Voting Plugin Integration](https://namelessmc.com/resources/resource/2-namelessmc-voting-plugin-integration/)
 * [Members List](https://namelessmc.com/resources/resource/6-members-list-for-v200-pr7/)
@@ -12,8 +10,7 @@
 * [Friends Module](https://namelessmc.com/resources/resource/42-friends-module/)
 * [Infractions Module](https://namelessmc.com/resources/resource/70-nameless-infractions-module/)
 * [Tebex Integration](https://namelessmc.com/resources/resource/54-tebex-integration/)
-  **Payment**
-* [CHATBOX](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/)
+* [CHATBOX](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/) **Payment**
 
 # For NamelessMC 2.0-pr6
 
