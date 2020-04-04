@@ -1,17 +1,37 @@
-# List of all modules made for Nameless 2.0
+# List of all modules made for NamelessMC V2
 
-* [Web Server Stats](https://namelessmc.com/resources/resource/1-web-server-statistics/)
-* [VotingPlugin](https://namelessmc.com/resources/resource/2-namelessmc-voting-plugin-integration/)
+# For NamelessMC 2.0-pr7
+
+**Free**
+
+* [Forms Module](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr7/)
+* [NamelessMC Voting Plugin Integration](https://namelessmc.com/resources/resource/2-namelessmc-voting-plugin-integration/)
+* [Members List](https://namelessmc.com/resources/resource/6-members-list-for-v200-pr7/)
+* [Vote Module](https://namelessmc.com/resources/resource/7-vote-module-for-v200-pr7/)
+* [Staff Module](https://namelessmc.com/resources/resource/65-staff-module/)
+* [Friends Module](https://namelessmc.com/resources/resource/42-friends-module/)
+* [Infractions Module](https://namelessmc.com/resources/resource/70-nameless-infractions-module/)
 * [Tebex Integration](https://namelessmc.com/resources/resource/54-tebex-integration/)
-* [Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
-* [Members List](https://namelessmc.com/resources/resource/6-members-list-for-v20-pr6/)
-* [Vote](https://namelessmc.com/resources/resource/7-vote-module-for-v200-pr6/)
-* [FileManager](https://namelessmc.com/resources/resource/10-namelessmc-filemanager-module/) (v2.0pre3 only)
-* [Friends](https://namelessmc.com/resources/resource/42-friends-module/)
-* [Forms](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr6/)
+  **Payment**
+* [CHATBOX](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/)
 
+# For NamelessMC 2.0-pr6
+
+* [NamelessMC Websend](https://namelessmc.com/resources/resource/15-namelessmc-websend/)
+* [CPS Module](https://namelessmc.com/resources/resource/31-cps-module-v200-pre6/)
+* [NamelessMC Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
+
+# For NamelessMC 2.0-pr6
+
+* [NamelessMC Websend](https://namelessmc.com/resources/resource/29-example-module/)
+
+# For NamelessMC 2.0-pr3
+
+* [FileManager Module](https://namelessmc.com/resources/resource/10-namelessmc-filemanager-module/)
+* [Example Module](https://namelessmc.com/resources/resource/8-example-module-for-v2/)
 
 ***
+
 _Disclaimer: We can't guarantee the safety of these third-party modules. This shouldn't make you scared, it'll probably be fine, this is here just to avoid people taking legal action because an add-on broke their website_
 
-For more NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-modules/?p=1) section.
+For more NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-v2-modules/) section.
