@@ -1,11 +1,7 @@
 # For NamelessMC 2.0-pr7
 * [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/)
-* [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
 * [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
-* [TechniTheme](https://namelessmc.com/resources/resource/64-technitheme--custom-modules--customisable-themes/)
-* [Aether](https://namelessmc.com/resources/resource/83-aether-template--cheap-modern-and-high-quality/)
-* [Aless](https://namelessmc.com/resources/resource/62-aless-wonderful-theme--customizable--9/)
-* [Eless](https://namelessmc.com/resources/resource/76-eless-factastic-theme--light--dark-theme--custom-module/)
+* [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
 
 # For NamelessMC 2.0-pr6
 * [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
