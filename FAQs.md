@@ -73,7 +73,7 @@ An _example_ command for Apache and nginx on Ubuntu is
 
 **Error:** Your core/config.php is not writable. Please check your file permissions.
 
-**Solution:** Check the file permissions on the ``core/config.php`` file and make sure it is set to ``775``. If you don't know how to change the file permissions or having other difficulties, click [here](https://www.youtube.com/watch?v=Rqr98H1-o94&feature=youtu.be) for a helpful video.
+**Solution:** Check the file permissions on the ``core/config.php`` file and make sure it is set to ``777``. If you don't know how to change the file permissions or having other difficulties, click [here](https://www.youtube.com/watch?v=Rqr98H1-o94&feature=youtu.be) for a helpful video.
 
 ***
 ### How can I set a favicon?
