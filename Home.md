@@ -11,13 +11,13 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 **Project**
 * @Samerton
 * @Awtra
-* @partydragen
-* @IsS127
+* @Partydragen
+* @Hyfalls (Github: @IsS127)
 
 ## Support Staff:
 **Discord & Support**
 * @Samerton
-* @Hyfalls
+* @Hyfalls (Github: @IsS127)
 * @Justas
 * @Partydragen
 * @Aberdeener
