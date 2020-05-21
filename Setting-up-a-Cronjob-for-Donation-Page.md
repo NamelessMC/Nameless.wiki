@@ -3,7 +3,7 @@ So you've got your Tebex or CraftingStore store all set up and ready to go. You'
 What? You don't know how to set up a Cron job? Well just sit right there in that chair, pull up a cup of coffee and I'll guide you through the process.
 
 *Written using Ubuntu 18.04.4 LTS. The process will be similar across Linux distros.*
-- Go to http://example.com/admin/addons and click on settings next to donate.
+- Go to http://example.com/panel/core/modules/ and click on settings next to donate.
 
 - Click on `Synchronize Donor Store`.
 
