@@ -19,10 +19,15 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 # Installation Guide:
 
-1. Download NamelessMC from [here](https://github.com/NamelessMC/Nameless/releases) and upload it to your web server. Please note, this must be installed in the root as this is a standalone package. (make sure the web server has write access by changing file ownership to `apache:apache`, `www-data:www-data`, or `www:www` depending on your operating system and web server software)
-2. Load the index page in your web browser, you will be redirected to the installer.
-3. Simply follow the installation.
-4. Done! Enjoy using NamelessMC.
+1. *With Nameless Installer:* Download `easy-install.php` from [here](https://github.com/NamelessMC/Nameless-Installer/releases). Upload it to your server. Follow the easy steps to skip needing to upload and setting permissions for all of the files!
+   - Once the extraction is complete, you will be forwarded to the installer.
+
+1. *Without Nameless Installer:* Download NamelessMC from [here](https://github.com/NamelessMC/Nameless/releases) and upload it to your web server. Please note, this must be installed in the root as this is a standalone package. (make sure the web server has write access by changing file ownership to `apache:apache`, `www-data:www-data`, or `www:www` depending on your operating system and web server software)
+   - Load the index page in your web browser, you will be redirected to the installer.
+
+2. Simply follow the installation.
+
+3. Done! Enjoy using NamelessMC.
 
 # Video tutorial
 
