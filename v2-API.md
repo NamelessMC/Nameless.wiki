@@ -9,6 +9,9 @@ All UUIDs returned by the API are without dashes. The API accepts UUIDs both wit
 
 The API will also return whether there was an error or not, with the `error` field (either true or false). If true, there will also be a `message` field containing the error message.
 
+Here is an example of the API being used on `setGroup`. Please note that the parameters are in the body.
+![Example webhook](https://lucent.host/iCOZC1.png)
+
 ## Ideas for future actions
 * Action to post an announcement
 
