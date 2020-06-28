@@ -6,16 +6,11 @@
 If you wish to use NamelessMC to it's full extent, you can also install these optional things:
 
 **Infractions plugins:**
-* [BungeeAdminTools](http://www.spigotmc.org/resources/bungee-admin-tools.444/)
-* [Ban Management](http://dev.bukkit.org/bukkit-plugins/ban-management/)
-* [MaxBans](http://dev.bukkit.org/bukkit-plugins/maxbans/)
 * [LiteBans](https://www.spigotmc.org/resources/litebans.3715/)
-* [BungeeUtilisals](https://www.spigotmc.org/resources/bungeeutilisals.7865/)
 * [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/)
 
 **Donation stores:**
 * [Tebex](https://www.tebex.io/)
-* [CraftingStore](https://www.craftingstore.net/)
 
 # Installation Guide:
 
