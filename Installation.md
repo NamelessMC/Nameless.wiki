@@ -24,10 +24,25 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 3. Done! Enjoy using NamelessMC.
 
-# Video tutorial
+# Video Tutorials
+**v1**
 
-English: https://www.youtube.com/watch?v=aTcZ8MbBixs (v1.0.15 only)
-Spanish: https://www.youtube.com/watch?v=UlJTeYFHzA8 (v2-pre7)
+English: 
+
+https://www.youtube.com/watch?v=aTcZ8MbBixs (v1.0.15 only)
+
+
+**v2**
+
+English:
+
+https://www.youtube.com/watch?v=vWQM48a1qQ4 (v2-pre6 / v2-pre7)
+
+https://www.youtube.com/watch?v=Lu2Bt9AKujo (v2-pre7 in depth)
+
+Spanish:
+
+https://www.youtube.com/watch?v=UlJTeYFHzA8 (v2-pre7)
 
 # Common Problems:
 
