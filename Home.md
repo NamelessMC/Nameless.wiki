@@ -22,11 +22,12 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @Partydragen
 * @Aberdeener
 * @SkippTekk
+* @KentuckyFriedData
+* @Juan
 
 ## Discord Staff
 **Moderators**
 * @BrightSkyz
-* @SirHyperNova
 * @Xemah
 * @CPK
 
