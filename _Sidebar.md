@@ -10,5 +10,5 @@
 * [Setting up Friendly URLs, Force WWW or Force HTTPS](https://github.com/NamelessMC/Nameless/wiki/.htaccess-Files-(Force-HTTPS,-Friendly-URLs,-Force-WWW))
 * [Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))
 * [Using NamelessMC on Arch Linux with nginx](https://github.com/NamelessMC/Nameless/wiki/Using-NamelessMC-on-Arch-Linux-with-nginx)
-* [Using the Nameless API](https://github.com/NamelessMC/Nameless/wiki/Using-the-Nameless-API)
+* [v1 API](https://github.com/NamelessMC/Nameless/wiki/Using-the-Nameless-API)
 * [v2 API](https://github.com/NamelessMC/Nameless/wiki/v2-API)
