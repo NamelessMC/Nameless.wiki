@@ -92,7 +92,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 
 **NamelessMC Translations**
 * Chinese: @BirkhoffLee
-* Czech: @SnooWiK, @Root3287, @godleydemon, @yshf9, @LucarioJapans
+* Czech: @SnooWiK, @Root3287, @godleydemon, @yshf9, @LucarioJapans, @Fjuro
 * Dutch: Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @yshf9, @GodleyDemon, @Tim-NL, @Derkades, smessie, @DoraKlikOpDora, @TheSander562
 * EnglishUK: @Samerton, @Awtra
 * Finnish: -kakara-, @Root3287, @godleydemon, @yshf9
