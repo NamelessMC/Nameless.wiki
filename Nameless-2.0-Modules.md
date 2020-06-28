@@ -10,7 +10,9 @@
 * [Friends Module](https://namelessmc.com/resources/resource/42-friends-module/)
 * [Infractions Module](https://namelessmc.com/resources/resource/70-nameless-infractions-module/)
 * [Tebex Integration](https://namelessmc.com/resources/resource/54-tebex-integration/)
-* [CHATBOX](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/) **Payment**
+* [CHATBOX](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/) **$2.50**
+* [Economy Module](https://namelessmc.com/resources/resource/87-economy-module--created-from-minetutor-/) **$10.00**
+* [Particle JS](https://namelessmc.com/resources/resource/67-particles-js/)
 
 # For NamelessMC 2.0-pr6
 
