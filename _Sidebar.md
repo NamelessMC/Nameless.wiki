@@ -4,7 +4,7 @@
 * [Installation](https://github.com/NamelessMC/Nameless/wiki/Installation)
 * [Nameless 1.0.x Modules](https://github.com/NamelessMC/Nameless/wiki/Nameless-1.0.x-Modules)
 * [Nameless 2.0 Modules](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Modules)
-* [Nameless Templates](https://github.com/NamelessMC/Nameless/wiki/Nameless-Themes)
+* [Nameless Templates](https://github.com/NamelessMC/Nameless/wiki/Nameless-Templates)
 * [Plugin Troubleshooting](https://github.com/NamelessMC/Nameless/wiki/Plugin-is-not-working)
 * [Setting up a Cronjob for Donation Page](https://github.com/NamelessMC/Nameless/wiki/Setting-up-a-Cronjob-for-Donation-Page)
 * [Setting up Friendly URLs, Force WWW or Force HTTPS](https://github.com/NamelessMC/Nameless/wiki/.htaccess-Files-(Force-HTTPS,-Friendly-URLs,-Force-WWW))
