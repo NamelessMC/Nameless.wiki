@@ -1,11 +1,19 @@
 # For NamelessMC 2.0-pr7
-* [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/)
-* [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/)
+* [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/) 
+* [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/) 
 * [MineBox](https://namelessmc.com/resources/resource/30-new-minebox-premium-template/)
 * [TechniTheme](https://namelessmc.com/resources/resource/64-technitheme--custom-modules--customisable-themes/)
 * [Aether](https://namelessmc.com/resources/resource/83-aether-template--cheap-modern-and-high-quality/)
 * [Aless](https://namelessmc.com/resources/resource/62-aless-wonderful-theme--customizable--9/)
 * [Eless](https://namelessmc.com/resources/resource/76-eless-factastic-theme--light--dark-theme--custom-module/)
+* [NightLife](https://namelessmc.com/resources/resource/92-dark-theme-nightlife--modern--responsive--75-flash-sale/)
+* [Mooz](https://namelessmc.com/resources/resource/89-mooz-template--responsive-design--free-template/)
+* [Zirconia](https://namelessmc.com/resources/resource/90-zirconia-template--premium--modern--unique--responsive/)
+* [Anarchy](https://namelessmc.com/resources/resource/61-anarchy-themetemplate-professional-theme/)
+* [Skyfall](https://namelessmc.com/resources/resource/103-new-skyfall-theme-for-namelessmc-80-options/)
+* [MCmarket | UltimateWh](https://namelessmc.com/resources/resource/107-new-mcmarket--ultimatewh--for-companies--/)
+
+
 
 # For NamelessMC 2.0-pr6
 * [Bootstrap Material Design](https://namelessmc.com/resources/resource/4-nameless-material-design/)
