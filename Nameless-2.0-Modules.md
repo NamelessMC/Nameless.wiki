@@ -31,6 +31,6 @@
 
 ***
 
-_Disclaimer: We can't guarantee the safety of these third-party modules. This shouldn't make you scared, it'll probably be fine, this is here just to avoid people taking legal action because an add-on broke their website_
+_Disclaimer: We can't guarantee the safety of these third-party modules. This shouldn't make you scared, it'll probably be fine, this is here just to avoid people taking legal action because a module broke their website._
 
 For more NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-v2-modules/) section.
