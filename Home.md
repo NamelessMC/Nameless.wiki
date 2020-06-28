@@ -33,9 +33,10 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 
 ## Full Contributor list:
 **Main repository**
-* @samerton
+* @Samerton
 * @Awtra
-* @partydragen
+* @Partydragen
+* @Aberdeener
 * @PugaBear
 * @Root3287
 * @jesseke55
