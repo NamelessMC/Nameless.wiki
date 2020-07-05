@@ -18,7 +18,6 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 **Discord & Support**
 * @Samerton
 * @Hyfalls (Github: @IsS127)
-* @Justas
 * @Partydragen
 * @Aberdeener
 * @SkippTekk
@@ -93,7 +92,7 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @rojo8399
 
 **NamelessMC Translations**
-* Chinese: @BirkhoffLee
+* Chinese: @BirkhoffLee, @yangyang200
 * Czech: @SnooWiK, @Root3287, @godleydemon, @yshf9, @LucarioJapans, @Fjuro
 * Dutch: Sander Jochems, @Azoraqua, @Headhunterzpw, @melerpe, @aycgit, @yshf9, @GodleyDemon, @Tim-NL, @Derkades, smessie, @DoraKlikOpDora, @TheSander562
 * EnglishUK: @Samerton, @Awtra
