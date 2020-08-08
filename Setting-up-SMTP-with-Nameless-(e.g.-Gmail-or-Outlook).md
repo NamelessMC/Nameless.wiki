@@ -1,6 +1,6 @@
 Gmail or SMTP can be set up with Nameless if the default email configuration doesn't work.
 
-In order to do this, head into the `AdminCP -> Core -> Email` tab, and disable the `Use PHP mail() function` option.
+In order to do this, head into the `StaffCP -> Core -> Email` tab, and disable the `Use PHP mail() function` option.
 The fields below this option need filling out depending on whether you wish to use Gmail or SMTP.
 
 ## Gmail
