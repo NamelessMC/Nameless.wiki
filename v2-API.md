@@ -12,9 +12,6 @@ The API will also return whether there was an error or not, with the `error` fie
 Here is an example of the API being used on `setGroup`. Please note that the parameters are in the body.
 ![Example webhook](https://lucent.host/iCOZC1.png)
 
-## Ideas for future actions
-* Action to post an announcement
-
 ## Actions
 ### `info` GET
 No parameters required. Returns in json format:
@@ -217,6 +214,17 @@ The `listUsers` action provides a list of registered users. No parameters requir
 
 The method will return an error if the user could not be validated.
 
+### `ingameRanks` POST
+POST body is a json array of ingame ranks. Used by the plugin to send a list of ingame ranks to the website so the website can display a list of ranks in the rank sync configuration page.
+
+Rank names may contain special characters like color codes.
+
+```
+[
+    "Builder",
+    "Moderator"
+]
+
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
@@ -281,3 +289,4 @@ Whenever an error is returned, a code and a message will be returned. The messag
 ## Future Additions
 ### `createTopic` POST
 The `createTopic` action is used to create a new topic on the website, in a specified forum.
+### Posting announcements
