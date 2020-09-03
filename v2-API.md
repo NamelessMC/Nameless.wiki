@@ -224,6 +224,7 @@ Rank names may contain special characters like color codes.
     "Builder",
     "Moderator"
 ]
+```
 
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
