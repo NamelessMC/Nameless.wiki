@@ -226,6 +226,22 @@ Rank names may contain special characters like color codes.
 ]
 ```
 
+### `setDiscordId` POST
+The `setDiscordId` action will update a player's Discord ID. The required POST parameters are as follows:
+- `username` - the website username of the player who will be updated
+- `discord_id` - the Discord User ID of the player to be updated
+
+
+### `setGroupFromDiscord` POST
+The `setGroupFromDiscord` action will update a player's website group to the applicable group from the given Discord Role ID. The required POST parameters are as follows:
+- `discord_user_id` - the Discord User ID of the player to be updated
+- `discord_role_id` - the Discord Role ID of the group which the player's primary group should be updated to 
+
+### `removeGroupFromDiscord` POST
+The `removeGroupFromDiscord` action will update a player's website group to the default post-validation group after removing the applicable role from the given Discord Role ID. The required POST parameters are as follows:
+- `discord_user_id` - the Discord User ID of the player to be updated
+- `discord_role_id` - the Discord Role ID of the group which should be removed from the player
+
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
