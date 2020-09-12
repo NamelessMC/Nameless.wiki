@@ -20,7 +20,6 @@ NamelessMC is a free, easy to use & powerful website software for your Minecraft
 * @Hyfalls (Github: @IsS127)
 * @Partydragen
 * @Aberdeener
-* @SkippTekk
 * @KentuckyFriedData
 * @Juan
 
