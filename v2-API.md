@@ -9,23 +9,20 @@ All UUIDs returned by the API are without dashes. The API accepts UUIDs both wit
 
 The API will also return whether there was an error or not, with the `error` field (either true or false). If true, there will also be a `message` field containing the error message.
 
-Here is an example of the API being used on `setGroup`. Please note that the parameters are in the body.
-![Example webhook](https://lucent.host/iCOZC1.png)
-
 ## Actions
 ### `info` GET
 No parameters required. Returns in json format:
-* `version` - string: NamelessMC version, e.g. `2.0.0-pr3`
+* `version` - string: NamelessMC version, e.g. `2.0.0-pr8`
 * `version_update` - array:
     * update - whether there is an update available, true or false
-    * version - the version for the available update ("none" if no update available)
-    * urgent - whether the update is urgent (ie a security fix), true or false (false if no update available)
+    * version - the version for the available update (not present if no update available)
+    * urgent - whether the update is urgent (ie a security fix), true or false (not present if no update available)
 * `modules` - array: list of enabled modules
 
 Any suggestions?
 
 ### `getAnnouncements` GET
-Returns all announcements in json. No parameters required. You can optionally add a UUID GET parameter so that only announcements the player should see will be returned
+Returns all announcements in json. No parameters required. You can optionally add an `id` GET parameter so that only announcements the user should see will be returned
 ```json
 {
   "announcements" : [
@@ -44,13 +41,15 @@ Returns all announcements in json. No parameters required. You can optionally ad
 }
 ```
 ### `register` POST
-The `register` action will register a specified user. The required POST parameters are as follows:
-* `username` - the Minecraft username of the user
-* `uuid` - the Minecraft UUID of the user (with or without dashes) (must be unique) 
-* `email` - the email address of the user (must be unique)
+The `register` action will register a specified user. POST body is a JSON object with
+* `username` - Forum username
+* `uuid` - Minecraft UUID (optional. If Minecraft integration is enabled, the website should get the UUID)
+* `email` -  the email address of the user (must be unique)
 
 If there is an issue with the POST request, the API will display an error containing information about the issue.
 Otherwise, an email will be sent to the user, asking them to visit the website to complete registration.
+
+TODO: Add error code when minecraft integration is enabled and username is not a minecraft username?
 
 The register method response, if email verification is **disabled**, is as follows:
 ```
@@ -70,7 +69,10 @@ The register method response, if email verification is **enabled**, is as follow
 ```
 
 ### `userInfo` GET
-The `userInfo` action will retrieve information about a specified user. One parameter: `uuid`.
+The `userInfo` action will retrieve information about a specified user. Possible GET parameters (choose one):
+* `id` - NamelessMC id
+* `username` - NamelessMC username
+* `uuid` - Minecraft UUID (only if Minecraft integration is enabled)
 
 The output is a JSON object containing:
 - `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
@@ -84,24 +86,22 @@ The output is a JSON object containing:
 - `validated` - whether the user has validated their account on the website or not (either 1 or 0)
 
 ### `setGroup` POST
-The `setGroup` action will set a specified user's group on the website. The required POST parameters are as follows:
-- `uuid` - the Minecraft UUID of the user
+The `setGroup` action will set a specified user's group on the website. The required POST body is a JSON object with the following keys:
+- `id` - the NamelessMC ID of the user
 - `group_id` - the website group ID of the group to change the user to
 
 ### `createReport` POST
-The `createReport` action will create a report about a given player. The required POST parameters are as follows:
-- `reporter_uuid` - the Minecraft UUID of the user creating the report
-- `reported_username` - the Minecraft username of the user being reported
-- `reported_uuid` - the Minecraft UUID of the user being reported
+The `createReport` action will create a report about a given user. The required POST body is a JSON object with the following keys:
+- `reporter` - the NamelessMC id of the user creating the report
+- `reported` - the username of the user being reported. Note that the reported user may not have a NamelessMC account!
 - `content` - the reason for the report's creation (max 255 characters)
 
 The method will return an error if the user creating the report has not yet registered on the website.
 
 ### `getNotifications` GET
-The `getNotifications` action will return a list of alerts a user has. The required GET parameters are as follows:
-- `uuid` - The Minecraft UUID of the user
+The `getNotifications` action will return a list of alerts a user has. Specify the Nameless ID using the `id` GET parameter.
 
-The method will return error 16 if the user does not exist on the website, otherwise it will return a json list with alerts.
+The method will return error 16 if the user does not exist on the website, otherwise it will return a JSON array with notifications:
 
 Available types:
 - `message` - A new private message for the user
@@ -135,59 +135,66 @@ Available types:
 ```
 
 ### `serverInfo` POST
-The `serverInfo` action is used by the plugin to send server information to the website. The required POST parameters are as follows:
-- `info` - Json string with server information.
+The `serverInfo` action is used by the Minecraft plugin to send server information to the website.
 
-This JSON string will look something like this:
+The post body is a JSON object:
 ```
-"max-memory" : 954728448,
-"free-memory" : 344910960,
-"allocated-memory" : 515899392,
-"tps" : 20,
-"server-id" : 3,
-"players" : {
-  "09948878fe2044e3a07242c39869dd1f" : {
-    "ip" : "127.0.0.1",
-    "name" : "Derkades",
-    "rank" : "Admin",
-    "balance" : 200,
-    "location" : {
-      "world" : "world",
-      "x" : -80,
-      "y" : 64,
-      "z" : -116
+{
+  "max-memory" : 954728448,
+  "free-memory" : 344910960,
+  "allocated-memory" : 515899392,
+  "tps" : 20,
+  "server-id" : 3,
+  "players" : {
+    "09948878fe2044e3a07242c39869dd1f" : {
+      "ip" : "127.0.0.1",
+      "name" : "Derkades",
+      "rank" : "Admin",
+      "balance" : 200,
+      "location" : {
+        "world" : "world",
+        "x" : -80,
+        "y" : 64,
+        "z" : -116
+       }
+       "placeholders" : {
+         "player_level" : "13"
+       }
      }
-     "placeholders" : {
-       "player_level" : "13"
+    "2f778755502c4fb7ae96493d6429e8f3" : {
+      "ip" : "127.0.0.1",
+      "name" : "Samerton",
+      "rank" : "Developer",
+      "balance" : 56,47,
+      "location" : {
+        "world" : "world",
+        "x" : -541,
+        "y" : 82,
+        "z" : 851
+       }
+       "placeholders" : {
+         "player_level" : "13"
+       }
      }
-   }
-  "2f778755502c4fb7ae96493d6429e8f3" : {
-    "ip" : "127.0.0.1",
-    "name" : "Samerton",
-    "rank" : "Developer",
-    "balance" : 56,47,
-    "location" : {
-      "world" : "world",
-      "x" : -541,
-      "y" : 82,
-      "z" : 851
-     }
-     "placeholders" : {
-       "player_level" : "13"
-     }
-   }
+  }
 }
 ```
-If the server does not have an economy or permissions plugin installed, balance or rank may be null. Placeholders are from PlaceholderAPI. The placeholders that the plugin sends are configurable. Keep in mind that the requests by the plugin, while they are sent every 10 seconds by default, may be sent more or less frequently.
+Optional fields:
+* ip
+* rank
+* balance
+* location
+* placeholders
+
+Keep in mind that the requests by the plugin, while they are sent every 10 seconds by default, may be sent more or less frequently.
 
 ### `updateUsername` POST
-The `updateUsername` action will update the website username of a user with a given UUID. The required POST parameters are as follows:
-- `uuid` - UUID of user, with or without dashes
+The `updateUsername` action will update the website username of a user with a given NamelessMC ID. The required JSON object is as follows:
+- `id` - NamelessMC id
 - `username` - new username for user
 
-### `validateUser` POST
-The `validateUser` action will validate a user's website account. The required POST parameters are as follows:
-- `uuid` - UUID of user, with or without dashes
+### `verifyMinecraft` POST
+- `id` - NamelessMC ID
 - `code` - code to validate user with
 
 ### `listUsers` GET
@@ -195,24 +202,24 @@ The `listUsers` action provides a list of registered users. No parameters requir
 ```json
 {
     "users": [
-        {
+        0: {
             "username": "Samerton",
             "uuid": "2f778755502c4fb7ae96493d6429e8f3",
-            "banned": 0,
-            "active": 1
+            "banned": false,
+            "active": true
         },
-        {
+        1: {
             "username": "Notch",
             "uuid": "069a79f444e94726a5befca90e38aaf5",
-            "banned": 0,
-            "active": 1
+            "banned": false,
+            "active": true
         },
     ],
     "error": false
 }
 ```
 
-The method will return an error if the user could not be validated.
+`uuid` may be left out. If `banned` or `active` are not present, consider it `false`. The key for each user is their NamelessMC ID.
 
 ### `ingameRanks` POST
 POST body is a json array of ingame ranks. Used by the plugin to send a list of ingame ranks to the website so the website can display a list of ranks in the rank sync configuration page.
@@ -226,21 +233,30 @@ Rank names may contain special characters like color codes.
 ]
 ```
 
-### `setDiscordId` POST
-The `setDiscordId` action will update a player's Discord ID. The required POST parameters are as follows:
-- `username` - the website username of the player who will be updated
-- `discord_id` - the Discord User ID of the player to be updated
+### `verifyDiscord` POST
+Link a discord account with the website. Post body is verification token in plain text.
 
+### `getDiscordId` GET
+GET param `id` (NamelessMC ID). Response `discord_id` discord id
 
-### `setGroupFromDiscord` POST
-The `setGroupFromDiscord` action will update a player's website group to the applicable group from the given Discord Role ID. The required POST parameters are as follows:
-- `discord_user_id` - the Discord User ID of the player to be updated
-- `discord_role_id` - the Discord Role ID of the group which the player's primary group should be updated to 
+### `getDiscordRoles` GET
+GET param `id` (NamelessMC ID). Response `roles` json array of role ids
 
-### `removeGroupFromDiscord` POST
-The `removeGroupFromDiscord` action will update a player's website group to the default post-validation group after removing the applicable role from the given Discord Role ID. The required POST parameters are as follows:
-- `discord_user_id` - the Discord User ID of the player to be updated
-- `discord_role_id` - the Discord Role ID of the group which should be removed from the player
+### `getUserByDiscordId` GET
+GET param `discord_id` (discord id`). Response is `id` namelessmc ID for this user if user has account, otherwise error
+
+### `setDiscordRoles` POST
+POST body JSON object:
+- `id` - NamelessMC id
+- `roles` - Json array of discord role ids
+
+### `addDiscordRole` POST
+- `id` - NamelessMC id
+- `role` - discord role id
+
+### `removeDiscordRole` POST
+- `id` - NamelessMC id
+- `role` - discord role id. Website will not return an error if the user never had this role ID.
 
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
