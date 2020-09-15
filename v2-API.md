@@ -87,16 +87,16 @@ The output is a JSON object containing:
 ```json
 "group": {
   "primary": {
-      "id": <>,
+      "id": 0,
       "name": "<>"
   },
   "secondary": [
     {
-      "id": <>,
+      "id": 4,
       "name": "<>"
     },
     {
-      "id": <>,
+      "id": 2,
       "name": "<>"
     }
   ]
