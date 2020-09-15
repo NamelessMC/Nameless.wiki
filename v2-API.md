@@ -81,7 +81,8 @@ The output is a JSON object containing:
 - `uuid` - the Minecraft UUID of the user (without dashes)
 - `registered` - UNIX timestamp of when the user registered
 - `banned` - whether the user is banned from the website or not (boolean)
-- `verified`
+- `verified` - (boolean)
+- `verification`
   - `email` - boolean
   - `minecraft` - boolean
   - `discord` - boolean
