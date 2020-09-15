@@ -79,11 +79,29 @@ The output is a JSON object containing:
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
 - `uuid` - the Minecraft UUID of the user (without dashes)
-- `group_id` - the numeric ID of the user's primary group
-- `group_name` - the name of the user's primary group
 - `registered` - UNIX timestamp of when the user registered
 - `banned` - whether the user is banned from the website or not (either 1 or 0)
 - `validated` - whether the user has validated their account on the website or not (either 1 or 0)
+- `group` - Json object, see below
+
+```json
+"group": {
+  "primary": {
+      "id": <>,
+      "name": "<>"
+  },
+  "secondary": [
+    {
+      "id": <>,
+      "name": "<>"
+    },
+    {
+      "id": <>,
+      "name": "<>"
+    }
+  ]
+}
+```
 
 ### `setGroup` POST
 The `setGroup` action will set a specified user's group on the website. The required POST body is a JSON object with the following keys:
