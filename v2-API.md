@@ -80,8 +80,11 @@ The output is a JSON object containing:
 - `displayname` - the custom displayname of the user on the website
 - `uuid` - the Minecraft UUID of the user (without dashes)
 - `registered` - UNIX timestamp of when the user registered
-- `banned` - whether the user is banned from the website or not (either 1 or 0)
-- `validated` - whether the user has validated their account on the website or not (either 1 or 0)
+- `banned` - whether the user is banned from the website or not (boolean)
+- `verified`
+  - `email` - boolean
+  - `minecraft` - boolean
+  - `discord` - boolean
 - `group` - Json object, see below
 
 ```json
