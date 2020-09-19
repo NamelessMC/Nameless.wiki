@@ -248,21 +248,23 @@ The `updateUsername` action will update the website username of a user with a gi
 The `listUsers` action provides a list of registered users. No parameters required. Example response:
 ```json
 {
-    "users": {
-        0: {
-            "username": "Samerton",
-            "uuid": "2f778755502c4fb7ae96493d6429e8f3",
-            "banned": false,
-            "active": true
-        },
-        1: {
-            "username": "Notch",
-            "uuid": "069a79f444e94726a5befca90e38aaf5",
-            "banned": false,
-            "active": true
-        },
+  "users": [
+    {
+      "id": 1,
+      "username": "Samerton",
+      "uuid": "2f778755502c4fb7ae96493d6429e8f3",
+      "banned": false,
+      "active": true
     },
-    "error": false
+    {
+      "id": 2,
+      "username": "Notch",
+      "uuid": "069a79f444e94726a5befca90e38aaf5",
+      "banned": false,
+      "active": true
+    },
+  ],
+  "error": false
 }
 ```
 
