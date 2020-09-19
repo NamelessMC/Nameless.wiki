@@ -92,18 +92,36 @@ The output is a JSON object containing:
 "group": {
   "primary": {
       "id": 0,
-      "name": "<>"
+      "name": "<>",
+      "discord": 0,
+      "minecraft": ""
   },
   "secondary": [
     {
       "id": 4,
-      "name": "<>"
+      "name": "<>",
+      "discord": 0
     },
     {
       "id": 2,
-      "name": "<>"
+      "name": "<>",
+      "minecraft": ""
     }
   ]
+}
+```
+
+If ranks are linked with minecraft ranks or discord roles, those will show up as well.
+
+### `groupInfo` GET
+`id` - id of group
+returns group json like above, but with a `primary` boolean
+```
+{
+  "id": 2,
+  "name": "<>",
+  "minecraft": "",
+  "primary": true
 }
 ```
 
