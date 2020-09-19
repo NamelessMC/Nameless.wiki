@@ -107,10 +107,17 @@ The output is a JSON object containing:
 }
 ```
 
-### `setGroup` POST
-The `setGroup` action will set a specified user's group on the website. The required POST body is a JSON object with the following keys:
+### `setPrimaryGroup` POST
 - `id` - the NamelessMC ID of the user
-- `group_id` - the website group ID of the group to change the user to
+- `group` - the website group ID of the group to change the user to
+
+### `addSecondaryGroups` POST
+- `id` - the NamelessMC ID of the user
+- `groups`: array - List of group ids to add to this user
+
+### `setSecondaryGroups` POST
+- `id` - the NamelessMC ID of the user
+- `groups`: array - Replace user's secondary groups with this list of group ids
 
 ### `createReport` POST
 The `createReport` action will create a report about a given user. The required POST body is a JSON object with the following keys:
