@@ -197,6 +197,7 @@ The post body is a JSON object:
       "ip" : "127.0.0.1",
       "name" : "Derkades",
       "rank" : "Admin",
+      "playtime" : 30 (minutes),
       "balance" : 200,
       "location" : {
         "world" : "world",
@@ -226,12 +227,8 @@ The post body is a JSON object:
   }
 }
 ```
-Optional fields:
-* ip
-* rank
-* balance
-* location
-* placeholders
+Only the `server-id` field is required, all others are optional. Specifying `name` for every player is required.
+
 
 Keep in mind that the requests by the plugin, while they are sent every 10 seconds by default, may be sent more or less frequently.
 
