@@ -289,7 +289,7 @@ GET param `id` (NamelessMC ID). Response `discord_id` discord id. May be missing
 GET param `id` (NamelessMC ID). Response `roles` json array of role ids
 
 ### `getUserByDiscordId` GET
-GET param `discord_id` (discord id`). Response is `id` namelessmc ID for this user if user has account, otherwise error
+GET param `discord_id` (discord id`). Response is `id` namelessmc ID for this user if user has account, otherwise error 16
 
 ### `setDiscordRoles` POST
 POST body JSON object:
