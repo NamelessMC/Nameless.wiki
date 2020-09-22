@@ -296,13 +296,13 @@ POST body JSON object:
 - `id` - NamelessMC id
 - `roles` - Json array of discord role ids
 
-### `addDiscordRole` POST
+### `addDiscordRoles` POST
 - `id` - NamelessMC id
-- `role` - discord role id
+- `roles` - discord role ids
 
-### `removeDiscordRole` POST
+### `removeDiscordRoles` POST
 - `id` - NamelessMC id
-- `role` - discord role id. Website will not return an error if the user never had this role ID.
+- `roles` - discord role id. Website will not return an error if the user never had this role ID.
 
 ## Error Codes
 Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
