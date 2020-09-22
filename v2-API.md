@@ -86,10 +86,10 @@ The output is a JSON object containing:
   - `email` - boolean
   - `minecraft` - boolean
   - `discord` - boolean
-- `group` - Json object, see below
+- `groups` - Json object, see below
 
 ```json
-"group": {
+"groups": {
   "primary": {
       "id": 0,
       "name": "<>",
@@ -113,11 +113,33 @@ The output is a JSON object containing:
 
 If ranks are linked with minecraft ranks or discord roles, those will show up as well.
 
+### `listGroups` GET
+Returns a list of all website groups. `primary` may be left out if false. `minecraft`, `discord`, and any other future role types may be left out as well.
+```
+groups: [
+  {
+    "id": 2,
+    "name": "<>",
+    "minecraft": "",
+    "primary": true
+  },
+  {
+    "id": 2,
+    "name": "<>",
+    "discord": 0102310298301293801,
+    "primary": false
+  },
+    {
+    "id": 2,
+    "name": "<>",
+  },
+]
+
 ### `groupInfo` GET
 `id` - id of group
-returns group json like above, but with a `primary` boolean
+returns group json like above, but for one group
 ```
-{
+"group": {
   "id": 2,
   "name": "<>",
   "minecraft": "",
