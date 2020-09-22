@@ -134,6 +134,7 @@ groups: [
     "name": "<>",
   },
 ]
+```
 
 ### `groupInfo` GET
 `id` - id of group
