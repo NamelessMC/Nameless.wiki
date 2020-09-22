@@ -283,7 +283,7 @@ Rank names may contain special characters like color codes.
 Link a discord account with the website. Post body is verification token in plain text.
 
 ### `getDiscordId` GET
-GET param `id` (NamelessMC ID). Response `discord_id` discord id
+GET param `id` (NamelessMC ID). Response `discord_id` discord id. May be missing.
 
 ### `getDiscordRoles` GET
 GET param `id` (NamelessMC ID). Response `roles` json array of role ids
