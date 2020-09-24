@@ -137,7 +137,7 @@ groups: [
 ```
 
 ### `groupInfo` GET
-`id` - id of group
+`id` - id of group OR `name` name of group
 returns group json like above, but for one group
 ```
 "group": {
