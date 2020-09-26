@@ -274,21 +274,21 @@ The `listUsers` action provides a list of registered users. No parameters requir
       "username": "Samerton",
       "uuid": "2f778755502c4fb7ae96493d6429e8f3",
       "banned": false,
-      "active": true
+      "verified": true
     },
     {
       "id": 2,
       "username": "Notch",
       "uuid": "069a79f444e94726a5befca90e38aaf5",
       "banned": false,
-      "active": true
+      "verified": true
     },
   ],
   "error": false
 }
 ```
 
-`uuid` may be left out. If `banned` or `active` are not present, consider it `false`. The key for each user is their NamelessMC ID.
+`uuid` may be left out if Minecraft integration is disabled. `banned and `verified` are optional, false if not present.
 
 ### `ingameRanks` POST
 POST body is a json array of ingame ranks. Used by the plugin to send a list of ingame ranks to the website so the website can display a list of ranks in the rank sync configuration page.
