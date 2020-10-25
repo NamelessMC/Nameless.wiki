@@ -1,6 +1,6 @@
-Greetings developer!
+Greetings, developer!
 
-This guide assumes intermediate PHP knowledge. If you do not know PHP and want to make NamelessMC modules, we highly recommend you learn the basics first.
+This guide assumes intermediate PHP knowledge. If you do not know PHP and want to make NamelessMC modules, we highly recommend you learn the basics first - rather than jumping right into this.
 
 All modules require at least one file to work, named `init.php`. 
 This file must be placed in `modules/<your module name>/init.php`.
@@ -16,19 +16,21 @@ For example:
 // init.php file
 
 require_once ROOT_PATH . '/modules/DemoModule/module.php';
-$module = new Demo_Module($language, $pages, $user, $queries, $navigation, $cache, $endpoints);
+$module = new Demo_Module();
 ```
 ```php
 <?php
 // Demo module by Aberdeener
 // module.php file
+// Absolute minimum in terms of code, this has no functionality
 
 class Demo_Module extends Module {
 
-    public function __construct($language, $pages, $user, $queries, $navigation, $cache, $endpoints) {
+    public function __construct() {
+
         $name = 'Demo Module';
 	$author = 'Aberdeener';
-	$module_version = '0.1.0-alpha1';
+	$module_version = '0.0.1';
 	$nameless_version = '2.0.0-pr8';
 
 	parent::__construct($this, $name, $author, $module_version, $nameless_version);
@@ -75,6 +77,30 @@ In the `onPageLoad();` function, you will want to:
 - Initiate your module's API endpoints
 - Add your module's hooks to NamelessMC's hook system
 
-Let's dive into some more detail of your modules constructor.
+More detail about your module's constructor:
 - There are no required parameters.
-- It must construct the parent `Module` class, and pass itself
+- It must construct the parent `Module` class, and pass:
+    - itself (`$this`)
+    - the name of the module
+    - the version of the module
+    - the minimum NamelessMC version required (In the format `2.0.0-prX` where `X` is the pre-release number), this is used to warn users if they have modules which may not work with their version of NamelessMC.
+    - If you do not construct the parent class, your module will not be be registered and all your code will seem to have no effect.
+
+Useful classes and their functions:
+- `Cache`
+    - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
+    - Functions:
+        - `setCache($name);`
+            - Set your current `$cache` file. Useful for organizing data into different files, rather than one file for all information.
+        - `isCached($key);`
+            - Returns true/false depending if `$key` is cached in the current file (whatever was last set as the cache via `setCache($name);`).
+        - `retrieve($key);`
+           - Retrieves object under the key `$key` in the current cache file, or `null` if it does not exist.
+        - `store($key, $value, $expiration = 0);`
+           - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
+           - If `$expiration` is not provided, it will never expire.
+- `Pages`
+- `Language`
+- `Widgets`
+- `User` (Current user instance is accessible globally via `$user`)
+- `Endpoints`
