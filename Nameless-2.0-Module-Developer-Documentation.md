@@ -89,7 +89,7 @@ More detail about your module's constructor:
 Useful classes and their functions:
 - `Cache`
     - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
-    - Functions:
+    - Useful functions:
         - `setCache($name);`
             - Set your current `$cache` file. Useful for organizing data into different files, rather than one file for all information.
         - `isCached($key);`
@@ -100,7 +100,23 @@ Useful classes and their functions:
            - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
            - If `$expiration` is not provided, it will never expire.
 - `Pages`
+    - things
 - `Language`
+    - Allows modules to get/set phrases in a specific locale.
+    - Useful functions:
+        - `get($file, $term);`
+            - Returns the string with the key `$term` in the specified language file `$file`.
+            - If the `$term` is not in the `$file`, it will try to find it in the EnglishUK file (as this is the default language used by NamelessMC developers. If it is not in the EnglishUK file, it will return `"Term $term not set"`.
+        - `set($file, $term, $value);`
+           - Set (or update) the `$term` in `$file` to `$value`.
+           - Used internally for email message editing via StaffCP.
 - `Widgets`
+    - Allows modules to add widgets to NamelessMC's widget system.
+    - Useful functions:
+        - `add($widget);`
+            - Add `$widget` to the widget system.
+            - `$widget` must be an instance of a class which extends the `WidgetBase` class.
+        - `getPages($name);`
+            - Returns an array of page names that the widget named `$name` is enabled on.
 - `User` (Current user instance is accessible globally via `$user`)
 - `Endpoints`
