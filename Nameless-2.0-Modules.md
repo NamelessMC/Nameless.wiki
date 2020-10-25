@@ -1,5 +1,7 @@
 # List of all modules made for NamelessMC V2
 
+## To view all the NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-v2-modules/) section, this wiki page is not updated often.
+
 # For NamelessMC 2.0-pr7
 
 * [Forms Module](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr7/)
@@ -32,5 +34,3 @@
 ***
 
 _Disclaimer: We can't guarantee the safety of these third-party modules. This shouldn't make you scared, it'll probably be fine, this is here just to avoid people taking legal action because a module broke their website._
-
-For more NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-v2-modules/) section.
