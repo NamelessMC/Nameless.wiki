@@ -17,6 +17,7 @@ No parameters required. Returns in json format:
     * update - whether there is an update available, true or false
     * version - the version for the available update (not present if no update available)
     * urgent - whether the update is urgent (ie a security fix), true or false (not present if no update available)
+* `language` - Default language
 * `modules` - array: list of enabled modules
 
 Any suggestions?
