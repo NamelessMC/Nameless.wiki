@@ -1,15 +1,16 @@
-Greetings, developer!
+
+# Greetings, developer!
 
 This guide assumes intermediate PHP knowledge. If you do not know PHP and want to make NamelessMC modules, we highly recommend you learn the basics first - rather than jumping right into this.
 
+## First Steps
 All modules require at least one file to work, named `init.php`. 
 This file must be placed in `modules/<your module name>/init.php`.
 Each time a page loads, NamelessMC will detect this file and execute the code inside of it automatically.
 It is recommended to separate your `init.php` file and your module's main class, most people make the main class in a file called `module.php`.
 
-
 In your `init.php` file, you must create a new instance of your module's main class, which ***must*** extend the `Module` class.
-For example:
+### Bare Minimum Module
 ```php
 <?php
 // Demo module by Aberdeener
@@ -22,7 +23,6 @@ $module = new Demo_Module();
 <?php
 // Demo module by Aberdeener
 // module.php file
-// Absolute minimum in terms of code, this has no functionality
 
 class Demo_Module extends Module {
 
@@ -56,7 +56,7 @@ class Demo_Module extends Module {
 You will notice that when your module's main class extends the `Module` class, it is required to have some functions in it.
 These functions are as follow:
 - `onInstall();`
-- `onUninstall();` (Not used yet:tm:)
+- `onUninstall();` (Not used, will be removed ASAP)
 - `onEnable();`
 - `onDisable();`
 - `onPageLoad();`
@@ -98,7 +98,7 @@ More detail about the `onPageLoad();` function:
     - `$widgets` instance of `Widgets` class. See the `Widgets` section below for more information.
     - `$template` instance of template main class which extends `TemplateBase`. Rarely used, defaults to `null`. Used more by pages than modules.
 
-Useful classes and some of their functions:
+## Useful classes and some of their functions
 *Note: All of these classes are located in `/core/classes/` under the exact same name if you would like to learn more about them, as not all of their functions are listed here.*
 - `Queries`
     - More user friendly abstraction of the `DB` class to get and set data in the NamelessMC database.
@@ -197,8 +197,27 @@ Useful classes and some of their functions:
             - Often used to get their username: `$user->data()->username`
         - `hasPermission($permission);`
             - Returns true/false if the `$user` has the `$permission`.
-
-Updated module main class - using classes shown above as an example:
+- `HookHandler`
+    - Register events and hooks for specific events into NamelessMC's hook system.
+    - Useful functions:
+        - `registerEvent($event, $description, $params = array());`
+            - Create a new event callable via `$event` with description `$description` and params as `$params`.
+            - If `$params` is defined, it must be an array in the following format:
+            ```php
+            // Param name => Param description
+            $params = array(
+                'user_id' => 'ID of the user to ban.',
+                'reason' => 'Reason to display to banned user.'
+            );
+            ```
+        - `registerHook($event, $hook);`
+            - Add a hook/function to the event named `$event` (created in `registerEvent();` function).
+            - `$hook` must be in the following format (as per [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) requirements):
+                - `ClassName::staticMethod`
+        - `executeEvent($event, $params = null);`
+            - Executes the hook function for the event named `$event`, and passes `$params` as parameters to the function.
+            - Uses [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) to call hook functions, so if you're having weird errors related to that, please read their documentation before asking for support.
+## Advanced Example Module Main Class
 ```php
 <?php
 // Demo module by Aberdeener
@@ -297,7 +316,7 @@ class Demo_Module extends Module {
 }
 ```
 
-FAQ:
+## FAQ:
 - How do I check if the user is on the frontend or backend?
     - To check if the user is on the frontend: `if (defined('FRONT_END'))`
     - Similarly for backend: `if (defined('BACK_END'))`
