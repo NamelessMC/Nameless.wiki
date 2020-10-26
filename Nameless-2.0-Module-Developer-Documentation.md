@@ -88,7 +88,7 @@ More detail about your module's constructor:
 
 Useful classes and some of their functions:
 - `Queries`
-    - Abstracted `DB` class to get and set data in the NamelessMC database.
+    - More user friendly abstraction of the `DB` class to get and set data in the NamelessMC database.
     - Useful functions:
         - `update($table, $id, $fields);`
         - `getWhere($table, $where);`
@@ -164,6 +164,15 @@ Useful classes and some of their functions:
                 'demo_module.delete_user' => 'Delete user'
             );
             ```
+- `User`
+    - Refers to a user on the NamelessMC website.
+    - Usually the logged-in user accessible via `$user`.
+    - Useful functions:
+        - `data();`
+            - Returns an object of all the columns in `nl2_users` with the `id` of the current `$user`.
+            - Often used to get their username: `$user->data()->username`
+        - `hasPermission($permission);`
+            - Returns true/false if the `$user` has the `$permission`.
 
 Updated module main class - using classes shown above as an example:
 ```php
@@ -196,6 +205,13 @@ class Demo_Module extends Module {
     }
 
     public function onInstall() {
+        $queries = $this->_queries;
+        if (!count($queries->tableExists('wiki_articles'))) {
+            $queries->createTable('wiki_articles', "`id` INT(11) NOT NULL AUTO_INCREMENT, `content` VARCHAR(102) NOT NULL, `user_id` INT(11) NOT NULL", "");
+        }
+        if (!count($queries->tableExists('wiki_user_stats'))) {
+            $queries->createTable('wiki_user_stats', "`id` INT(11) NOT NULL AUTO_INCREMENT, `user_id` INT(11) NOT NULL, `wiki_articles` INT(11) NOT NULL", "");
+        }
     }
 
     public function onUninstall() {
@@ -236,15 +252,16 @@ class Demo_Module extends Module {
 	$language = $this->_language;
 
         // Add a page to the top navigation bar
-        $navs[0]->add('wiki', $language->get('general', 'wiki'), URL::build('/wiki'), 'top', null, $order, $icon);
+        $navs[0]->add('wiki', $language->get('wiki', 'wiki'), URL::build('/wiki'), 'top', null, $order, $icon);
 
         if ($user->hasPermission('demo_module.create_wiki_page')) {
             // Add page to user dropdown
-            $navs[2]->add('create_wiki', $language->get('general', 'create_wiki'), URL::build('/wiki/create'));
+            $navs[2]->add('create_wiki', $language->get('wiki', 'create_wiki'), URL::build('/wiki/create'));
         }
 
         require_once ROOT_PATH . '/modules/DemoModule/widgets/DemoWidget.php';
-        $demo_widget = new Demo_Widget();
+	$widget_pages = $widgets->getPages('Demo Widget');
+        $demo_widget = new Demo_Widget($widget_pages);
         $widgets->add($demo_widget);
 
         $queries = $this->_queries;
@@ -254,7 +271,7 @@ class Demo_Module extends Module {
             'user_id' => $user->data()->id,
             'wiki_articles' => $wiki_article_count
         );
-        DB::getInstance()->insert('wiki_user_stats, $fields);
+        DB::getInstance()->insert('wiki_user_stats', $fields);
     }
 
 }
