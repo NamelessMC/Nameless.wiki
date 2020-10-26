@@ -138,11 +138,11 @@ Useful classes and some of their functions:
     - Useful functions:
         - `add($module, $url, $file, $name = '', $widgets = false);`
             - Add a page into the NamelessMC page system.
-            - Creates a page owned by the module named `$module` (`$module` is the name of your module, **not** an instance of it), with URL of `$url` (You can use the `URL` class to easily create and format URLs), and the file `$file` (`$file` is a path to the PHP file which will be executed when a user visits your page).
+            - Creates a page owned by the module named `$module` (`$module` is the name of your module, **not** an instance of it), with path of `$url`, and the file `$file` (`$file` is a path to the PHP file which will be executed when a user visits your page).
             - `$name` is optional, but recommended so your page can be recognized easier in lists of pages.
             - `$widgets` is a boolean value whether `Widgets` can be present/enabled on this page.
 - `Navigation`
-    - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to navigation sections.
+    - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to pages to navigation sections.
     - Sections:
         - `$navs[0]` top navigation bar on frontend.
         - `$navs[1]` user dropdown on frontend.
@@ -169,7 +169,12 @@ Useful classes and some of their functions:
         - `getPages($name);`
             - Returns an array of page names that the widget named `$name` is enabled on.
 - `Endpoints`
-    - todo
+    - Used to add API endpoints to NamelessMC's v2 public API, which can then be used for external applications (Minecraft plugin, Discord bot, etc)
+    - Useful functions:
+        - `add($endpoint);`
+            - Similar to `$widgets->add($widget);`, `$endpoint` must be an instance of a class which extends `EndpointBase`.
+        - `handle($request, $api);`
+            - Finds an `EndpointBase` thats route matches `$request` (Example request/route: `userInfo`), and `execute()`s it, passing `$api` for an easily accessible instance of the v2 API class `Nameless2API`.
 - `PermissionHandler`
     - Register and get permissions from NamelessMC's core permission system.
     - Useful functions:
