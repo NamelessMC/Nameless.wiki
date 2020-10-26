@@ -86,7 +86,20 @@ More detail about your module's constructor:
     - the minimum NamelessMC version required (In the format `2.0.0-prX` where `X` is the pre-release number), this is used to warn users if they have modules which may not work with their version of NamelessMC.
     - If you do not construct the parent class, your module will not be be registered and all your code will seem to have no effect.
 
+More detail about the `onPageLoad();` function:
+- Called each time a page is loaded, usually it is one of the last things done before the template is rendered by [Smarty](https://www.smarty.net/).
+- All parameters are required, obviously you don't need to use them all.
+- Parameters:
+    - `$user` the currently logged in user.
+    - `$pages` instance of `Pages` class - same one you used to add pages in the constructor.
+    - `$cache` instance of the `Cache` class. See the `Cache` section below for more information.
+    - `$smarty` instance of the Smarty template engine - usually not touched or used by modules.
+    - `$navs` array of instances of the `Navigation` class. See the `Navigation` section below for more information.
+    - `$widgets` instance of `Widgets` class. See the `Widgets` section below for more information.
+    - `$template` instance of template main class which extends `TemplateBase`. Rarely used, defaults to `null`. Used more by pages than modules.
+
 Useful classes and some of their functions:
+*Note: All of these classes are located in `/core/classes/` under the exact same name if you would like to learn more about them, as not all of their functions are listed here.*
 - `Queries`
     - More user friendly abstraction of the `DB` class to get and set data in the NamelessMC database.
     - Useful functions:
@@ -98,7 +111,7 @@ Useful classes and some of their functions:
        - `getInstance();`
            - Returns the current instance of the class, creates a new instance if there is not yet one.
        - `insert($table, $fields);`
-           - Inserts a new row to `$table` using `$fields`.
+           - Inserts a new row to `$table` using `$fields` as a `column => value` map.
            - `$fields` must be an array in the following format:
             ```php
             // Column name => value
@@ -121,7 +134,13 @@ Useful classes and some of their functions:
            - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
            - If `$expiration` is not provided, it will never expire.
 - `Pages`
-    - todo
+    - Used to register/add pages to the NamelessMC page system. Pages will then show up for things like Announcements, Widgets, etc.
+    - Useful functions:
+        - `add($module, $url, $file, $name = '', $widgets = false);`
+            - Add a page into the NamelessMC page system.
+            - Creates a page owned by the module named `$module` (`$module` is the name of your module, **not** an instance of it), with URL of `$url` (You can use the `URL` class to easily create and format URLs), and the file `$file` (`$file` is a path to the PHP file which will be executed when a user visits your page).
+            - `$name` is optional, but recommended so your page can be recognized easier in lists of pages.
+            - `$widgets` is a boolean value whether `Widgets` can be present/enabled on this page.
 - `Navigation`
     - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to navigation sections.
     - Sections:
@@ -184,10 +203,9 @@ class Demo_Module extends Module {
 
     protected 
         $_language,
-        $_cache,
         $_queries;  
 
-    public function __construct($language, $cache, $queries) {
+    public function __construct($language, $queries) {
 
         $name = 'Demo Module';
 	$author = 'Aberdeener';
@@ -197,7 +215,6 @@ class Demo_Module extends Module {
 	parent::__construct($this, $name, $author, $module_version, $nameless_version);
 
         $this->_language = $language;
-        $this->_cache = $cache;
         $this->_queries = $queries;
 
 	$pages->add('Demo Module', '/wiki', 'pages/wiki.php');
@@ -230,8 +247,6 @@ class Demo_Module extends Module {
             'demo_module.create_wiki_page' => 'Create wiki page',
             'demo_module.delete_wiki_page' => 'Delete wiki page',
         ));
-        
-        $cache = $this->_cache;
 
 	$cache->setCache('navbar_order');
 	if(!$cache->isCached('wiki_order')){
@@ -276,3 +291,10 @@ class Demo_Module extends Module {
 
 }
 ```
+
+FAQ:
+- How do I check if the user is on the frontend or backend?
+    - To check if the user is on the frontend: `if (defined('FRONT_END'))`
+    - Similarly for backend: `if (defined('BACK_END'))`
+- How do I add pages to StaffCP?
+- Help! My module isn't working.
