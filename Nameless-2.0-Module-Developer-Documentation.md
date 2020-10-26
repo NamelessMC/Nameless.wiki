@@ -212,14 +212,17 @@ class Demo_Module extends Module {
         // Add a page to the top navigation bar
         $navs[0]->add('wiki', $language->get('general', 'wiki'), URL::build('/wiki'), 'top', null, $order, $icon);
 
+        if ($user->hasPermission('demo_module.create_wiki_page')) {
+            // Add page to user dropdown
+            $navs[2]->add('create_wiki', $language->get('general', 'create_wiki'), URL::build('/wiki/create'));
+        }
+
         require_once ROOT_PATH . '/modules/DemoModule/widgets/DemoWidget.php';
         $demo_widget = new Demo_Widget();
         $widgets->add($demo_widget);
 
         $queries = $this->_queries;
-        $user_wiki_count = $queries->getWhere('wikis', array('user_id', '=', $user->data()->id));
-        $user_wiki_count = count($user_wiki_count);
-        
+        // Do something to demonstrate Queries update and getWhere and insert
     }
 
 }
