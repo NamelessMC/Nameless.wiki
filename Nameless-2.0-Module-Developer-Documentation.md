@@ -106,6 +106,15 @@ Useful classes and some of their functions:
            - If `$expiration` is not provided, it will never expire.
 - `Pages`
     - things
+- `Navigation`
+    - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to navigation sections.
+    - Sections:
+        - `$navs[0]` top navigation bar on frontend.
+        - `$navs[1]` user dropdown on frontend.
+        - `$navs[2]` StaffCP nav sidebar.
+    - Useful functions:
+        - `add($name, $title, $link, $location = 'top', $target = null, $order = 10, $icon = '');`
+            - Adds a link to this navigation section (see above Sections)
 - `Language`
     - Allows modules to get/set phrases in a specific locale.
     - Useful functions:
