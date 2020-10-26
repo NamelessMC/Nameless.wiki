@@ -68,6 +68,7 @@ In your module's constructor, this is where you will want to:
 - Initiate your module's information variables (name, author, version, etc)
 - Add your pages to NamelessMC's page system
 - Set your module's required variables which are **not** provided in the `onPageLoad();` function (Endpoints, Queries, etc)
+- Add your module's hooks to NamelessMC's hook system
 
 In the `onPageLoad();` function, you will want to:
 - Add your permissions to NamelessMC's permission system
@@ -75,7 +76,6 @@ In the `onPageLoad();` function, you will want to:
 - Add your pages to the navigation bars
 - Initiate your module's widgets
 - Initiate your module's API endpoints
-- Add your module's hooks to NamelessMC's hook system
 
 More detail about your module's constructor:
 - There are no required parameters.
@@ -86,7 +86,12 @@ More detail about your module's constructor:
     - the minimum NamelessMC version required (In the format `2.0.0-prX` where `X` is the pre-release number), this is used to warn users if they have modules which may not work with their version of NamelessMC.
     - If you do not construct the parent class, your module will not be be registered and all your code will seem to have no effect.
 
-Useful classes and their functions:
+Useful classes and some of their functions:
+- `Queries`
+    - Get and set data in the NamelessMC database.
+    - Useful functions:
+        - `update($table, $id, $fields);`
+        - `getWhere($table, $where);`
 - `Cache`
     - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
     - Useful functions:
@@ -116,7 +121,106 @@ Useful classes and their functions:
         - `add($widget);`
             - Add `$widget` to the widget system.
             - `$widget` must be an instance of a class which extends the `WidgetBase` class.
+            - Widget developer documentation is coming soon:tm:.
         - `getPages($name);`
             - Returns an array of page names that the widget named `$name` is enabled on.
-- `User` (Current user instance is accessible globally via `$user`)
 - `Endpoints`
+- `PermissionHandler`
+    - Register and get permissions from NamelessMC's core permission system.
+    - Useful functions:
+        - `registerPermissions($section, $permissions);`
+            - Add permissions to the `$section` section. `$section` is used to separate permissions into different groups in StaffCP. Feel free to make `$section` the name of your module, or set it to `$language->get('moderator', 'staff_cp')` so your permissions fit in with all default permissions.
+            - `$permissions` must be an array in the following format:
+            ```php
+            // Permission value => Friendly title
+            $permissions = array(
+                'demo_module.add_user' => 'Add user',
+                'demo_module.delete_user' => 'Delete user'
+            );
+            ```
+
+Updated module main class - using classes shown above:
+```php
+<?php
+// Demo module by Aberdeener
+// module.php file
+
+class Demo_Module extends Module {
+
+    protected 
+        $_language,
+        $_cache,
+        $_queries;  
+
+    public function __construct($language, $cache, $queries) {
+
+        $name = 'Demo Module';
+	$author = 'Aberdeener';
+	$module_version = '0.0.2';
+	$nameless_version = '2.0.0-pr8';
+
+	parent::__construct($this, $name, $author, $module_version, $nameless_version);
+
+        $this->_language = $language;
+        $this->_cache = $cache;
+        $this->_queries = $queries;
+
+	$pages->add('Demo Module', '/wiki', 'pages/wiki.php');
+	$pages->add('Demo Module', '/panel/wiki', 'pages/panel/wiki.php');
+    }
+
+    public function onInstall() {
+    }
+
+    public function onUninstall() {
+    }
+
+    public function onEnable() {
+    }
+
+    public function onDisable() {
+    }
+
+    public onPageLoad($user, $pages, $cache, $smarty, $navs, $widgets, $template) {
+
+        PermissionHandler::registerPermissions('Demo Module', array(
+            'demo_module.view_wiki' => 'View the wiki',
+            'demo_module.create_wiki_page' => 'Create wiki page',
+            'demo_module.delete_wiki_page' => 'Delete wiki page',
+        ));
+        
+        $cache = $this->_cache;
+
+	$cache->setCache('navbar_order');
+	if(!$cache->isCached('wiki_order')){
+	    $order = 3;
+	    $cache->store('wiki_order', $order);
+	} else {
+	    $order = $cache->retrieve('wiki_order');
+	}
+
+	$cache->setCache('navbar_icons');
+	if(!$cache->isCached('wiki_icon')) {
+            $icon = 'fa fas-book';
+            $cache->store('wiki_order', $icon);
+        } else {
+            $icon = $cache->retrieve('wiki_icon');
+        }
+
+	$language = $this->_language;
+
+        // Add a page to the top navigation bar
+        $navs[0]->add('wiki', $language->get('general', 'wiki'), URL::build('/wiki'), 'top', null, $order, $icon);
+
+        require_once ROOT_PATH . '/modules/DemoModule/widgets/DemoWidget.php';
+        $demo_widget = new Demo_Widget();
+        $widgets->add($demo_widget);
+
+        $queries = $this->_queries;
+        $user_wiki_count = $queries->getWhere('wikis', array('user_id', '=', $user->data()->id));
+        $user_wiki_count = count($user_wiki_count);
+        
+    }
+
+}
+```
