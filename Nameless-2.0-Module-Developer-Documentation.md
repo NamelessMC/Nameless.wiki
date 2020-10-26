@@ -88,10 +88,26 @@ More detail about your module's constructor:
 
 Useful classes and some of their functions:
 - `Queries`
-    - Get and set data in the NamelessMC database.
+    - Abstracted `DB` class to get and set data in the NamelessMC database.
     - Useful functions:
         - `update($table, $id, $fields);`
         - `getWhere($table, $where);`
+- `DB`
+   - "Raw" access to the NamelessMC database.
+   - Useful functions:
+       - `getInstance();`
+           - Returns the current instance of the class, creates a new instance if there is not yet one.
+       - `insert($table, $fields);`
+           - Inserts a new row to `$table` using `$fields`.
+           - `$fields` must be an array in the following format:
+            ```php
+            // Column name => value
+            $fields = array(
+                'wiki_title' => 'First Wiki Article!',
+                'wiki_content' => 'Greetings, everyone!',
+                'wiki_author' => $user->data()->id
+            );
+            ```
 - `Cache`
     - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
     - Useful functions:
@@ -105,7 +121,7 @@ Useful classes and some of their functions:
            - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
            - If `$expiration` is not provided, it will never expire.
 - `Pages`
-    - things
+    - todo
 - `Navigation`
     - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to navigation sections.
     - Sections:
@@ -134,6 +150,7 @@ Useful classes and some of their functions:
         - `getPages($name);`
             - Returns an array of page names that the widget named `$name` is enabled on.
 - `Endpoints`
+    - todo
 - `PermissionHandler`
     - Register and get permissions from NamelessMC's core permission system.
     - Useful functions:
@@ -148,7 +165,7 @@ Useful classes and some of their functions:
             );
             ```
 
-Updated module main class - using classes shown above:
+Updated module main class - using classes shown above as an example:
 ```php
 <?php
 // Demo module by Aberdeener
@@ -231,7 +248,13 @@ class Demo_Module extends Module {
         $widgets->add($demo_widget);
 
         $queries = $this->_queries;
-        // Do something to demonstrate Queries update and getWhere and insert
+        $wiki_article_count = count($queries->getWhere('wiki_articles', array('user_id', '=', $user->data()->id)));
+
+        $fields = array(
+            'user_id' => $user->data()->id,
+            'wiki_articles' => $wiki_article_count
+        );
+        DB::getInstance()->insert('wiki_user_stats, $fields);
     }
 
 }
