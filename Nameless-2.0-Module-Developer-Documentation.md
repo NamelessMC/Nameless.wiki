@@ -351,3 +351,6 @@ class Demo_Module extends Module {
     - Use the [`Pages` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#pages) to create all of the StaffCP pages you'd like in your module's constructor
     - Use the [`Navigation` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#navigation) to add your pages to the StaffCP navigation sidebar (`$mod_nav`/`$nav[2]`)
 - Help! My module isn't working.
+    - ![HELP](https://i.imgur.com/VCpB7Lg.png)
+    - We would love to help you out, but we will need information from you in order to best help.
+    - Read [this](https://www.freecodecamp.org/news/how-to-ask-good-questions-as-a-developer-9f71ff809b63/) so you know how to ask a good question, and then feel free to get help in our [Discord server](https://discord.gg/QWdS9CB).
