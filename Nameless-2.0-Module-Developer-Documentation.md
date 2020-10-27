@@ -348,6 +348,6 @@ class Demo_Module extends Module {
     - To check if the user is on the frontend: `if (defined('FRONT_END'))`
     - Similarly for backend: `if (defined('BACK_END'))`
 - How do I add pages to StaffCP?
-    - Use the `Pages` class to create all of the StaffCP pages you'd like in your module's constructor
-    - Use the `Navigation` class to add your pages to the StaffCP navigation sidebar (`$mod_nav`/`$nav[2]`)
+    - Use the [`Pages` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#pages) to create all of the StaffCP pages you'd like in your module's constructor
+    - Use the [`Navigation` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#navigation) to add your pages to the StaffCP navigation sidebar (`$mod_nav`/`$nav[2]`)
 - Help! My module isn't working.
