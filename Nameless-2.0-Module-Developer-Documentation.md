@@ -9,6 +9,32 @@ This file must be placed in `modules/<your module name>/init.php`.
 Each time a page loads, NamelessMC will detect this file and execute the code inside of it automatically.
 It is recommended to separate your `init.php` file and your module's main class, most people make the main class in a file called `module.php`.
 
+### Module File Layout
+Below is an *example* of how most NamelessMC modules are laid out in terms of files, **not** including any extra folders (Such as `classes/`) you may use for your own organization.
+```
+- modules/
+    - DemoModule/
+        - init.php
+        - module.php
+        - hooks/
+            - <hook classes>
+        - includes/
+            - admin_widgets/
+                - <widget settings files>
+            - endpoints/
+                - <EndpointBase classes>
+        - pages/
+            - <frontend page files>
+            - panel/
+                - <StaffCP page files>
+        - widgets/
+            - <WidgetBase classes>
+- custom/
+    - templates/
+        - DefaultRevamp/
+            - DemoModule/
+```
+
 In your `init.php` file, you must create a new instance of your module's main class, which ***must*** extend the `Module` class.
 ### Bare Minimum Module
 ```php
