@@ -33,6 +33,7 @@ Below is an *example* of how most NamelessMC modules are laid out in terms of fi
     - templates/
         - DefaultRevamp/
             - DemoModule/
+                - <frontend Smarty files>
 ```
 
 In your `init.php` file, you must create a new instance of your module's main class, which ***must*** extend the `Module` class.
@@ -320,7 +321,7 @@ class Demo_Module extends Module {
         $navs[0]->add('wiki', $language->get('wiki', 'wiki'), URL::build('/wiki'), 'top', null, $order, $icon);
 
         if ($user->hasPermission('demo_module.create_wiki_page')) {
-            // Add page to user dropdown
+            // Add page to StaffCP side panel
             $navs[2]->add('create_wiki', $language->get('wiki', 'create_wiki'), URL::build('/wiki/create'));
         }
 
@@ -347,4 +348,6 @@ class Demo_Module extends Module {
     - To check if the user is on the frontend: `if (defined('FRONT_END'))`
     - Similarly for backend: `if (defined('BACK_END'))`
 - How do I add pages to StaffCP?
+    - Use the `Pages` class to create all of the StaffCP pages you'd like in your module's constructor
+    - Use the `Navigation` class to add your pages to the StaffCP navigation sidebar (`$mod_nav`/`$nav[2]`)
 - Help! My module isn't working.
