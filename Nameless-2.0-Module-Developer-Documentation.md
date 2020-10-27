@@ -127,123 +127,123 @@ More detail about the `onPageLoad();` function:
 
 ## Useful classes and some of their functions
 *Note: All of these classes are located in `/core/classes/` under the exact same name if you would like to learn more about them, as not all of their functions are listed here.*
-- `Queries`
-    - More user friendly abstraction of the `DB` class to get and set data in the NamelessMC database.
-    - Useful functions:
-        - `update($table, $id, $fields);`
-        - `getWhere($table, $where);`
-- `DB`
+### `Queries`
+   - More user friendly abstraction of the `DB` class to get and set data in the NamelessMC database.
+   - Useful functions:
+       - `update($table, $id, $fields);`
+       - `getWhere($table, $where);`
+### `DB`
    - "Raw" access to the NamelessMC database.
    - Useful functions:
-       - `getInstance();`
-           - Returns the current instance of the class, creates a new instance if there is not yet one.
-       - `insert($table, $fields);`
-           - Inserts a new row to `$table` using `$fields` as a `column => value` map.
-           - `$fields` must be an array in the following format:
-            ```php
-            // Column name => value
-            $fields = array(
-                'wiki_title' => 'First Wiki Article!',
-                'wiki_content' => 'Greetings, everyone!',
-                'wiki_author' => $user->data()->id
-            );
-            ```
-- `Cache`
-    - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
-    - Useful functions:
-        - `setCache($name);`
-            - Set your current `$cache` file. Useful for organizing data into different files, rather than one file for all information.
-        - `isCached($key);`
-            - Returns true/false depending if `$key` is cached in the current file (whatever was last set as the cache via `setCache($name);`).
-        - `retrieve($key);`
-           - Retrieves object under the key `$key` in the current cache file, or `null` if it does not exist.
-        - `store($key, $value, $expiration = 0);`
-           - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
-           - If `$expiration` is not provided, it will never expire.
-- `Pages`
-    - Used to register/add pages to the NamelessMC page system. Pages will then show up for things like Announcements, Widgets, etc.
-    - Useful functions:
-        - `add($module, $url, $file, $name = '', $widgets = false);`
-            - Add a page into the NamelessMC page system.
-            - Creates a page owned by the module named `$module` (`$module` is the name of your module, **not** an instance of it), with path of `$url`, and the file `$file` (`$file` is a path to the PHP file which will be executed when a user visits your page).
-            - `$name` is optional, but recommended so your page can be recognized easier in lists of pages.
-            - `$widgets` is a boolean value whether `Widgets` can be present/enabled on this page.
-- `Navigation`
-    - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to pages to navigation sections.
-    - Sections:
-        - `$navs[0]` top navigation bar on frontend.
-        - `$navs[1]` user dropdown on frontend.
-        - `$navs[2]` StaffCP nav sidebar.
-    - Useful functions:
-        - `add($name, $title, $link, $location = 'top', $target = null, $order = 10, $icon = '');`
-            - Adds a link to this navigation section (see above Sections)
-- `Language`
-    - Allows modules to get/set phrases in a specific locale.
-    - Useful functions:
-        - `get($file, $term);`
-            - Returns the string with the key `$term` in the specified language file `$file`.
-            - If the `$term` is not in the `$file`, it will try to find it in the EnglishUK file (as this is the default language used by NamelessMC developers. If it is not in the EnglishUK file, it will return `"Term $term not set"`.
-        - `set($file, $term, $value);`
-           - Set (or update) the `$term` in `$file` to `$value`.
-           - Used internally for email message editing via StaffCP.
-- `Widgets`
-    - Allows modules to add widgets to NamelessMC's widget system.
-    - Useful functions:
-        - `add($widget);`
-            - Add `$widget` to the widget system.
-            - `$widget` must be an instance of a class which extends the `WidgetBase` class.
-            - Widget developer documentation is coming soon:tm:.
-        - `getPages($name);`
-            - Returns an array of page names that the widget named `$name` is enabled on.
-- `Endpoints`
-    - Used to add API endpoints to NamelessMC's v2 public API, which can then be used for external applications (Minecraft plugin, Discord bot, etc)
-    - Useful functions:
-        - `add($endpoint);`
-            - Similar to `$widgets->add($widget);`, `$endpoint` must be an instance of a class which extends `EndpointBase`.
-        - `handle($request, $api);`
-            - Finds an `EndpointBase` thats route matches `$request` (Example request/route: `userInfo`), and `execute()`s it, passing `$api` for an easily accessible instance of the v2 API class `Nameless2API`.
-- `PermissionHandler`
-    - Register and get permissions from NamelessMC's core permission system.
-    - Useful functions:
-        - `registerPermissions($section, $permissions);`
-            - Add permissions to the `$section` section. `$section` is used to separate permissions into different groups in StaffCP. Feel free to make `$section` the name of your module, or set it to `$language->get('moderator', 'staff_cp')` so your permissions fit in with all default permissions.
-            - `$permissions` must be an array in the following format:
-            ```php
-            // Permission value => Friendly title
-            $permissions = array(
-                'demo_module.add_user' => 'Add user',
-                'demo_module.delete_user' => 'Delete user'
-            );
-            ```
-- `User`
-    - Refers to a user on the NamelessMC website.
-    - Usually the logged-in user accessible via `$user`.
-    - Useful functions:
-        - `data();`
-            - Returns an object of all the columns in `nl2_users` with the `id` of the current `$user`.
-            - Often used to get their username: `$user->data()->username`
-        - `hasPermission($permission);`
-            - Returns true/false if the `$user` has the `$permission`.
-- `HookHandler`
-    - Register events and hooks for specific events into NamelessMC's hook system.
-    - Useful functions:
-        - `registerEvent($event, $description, $params = array());`
-            - Create a new event callable via `$event` with description `$description` and params as `$params`.
-            - If `$params` is defined, it must be an array in the following format:
-            ```php
-            // Param name => Param description
-            $params = array(
-                'user_id' => 'ID of the user to ban.',
-                'reason' => 'Reason to display to banned user.'
-            );
-            ```
-        - `registerHook($event, $hook);`
-            - Add a hook/function to the event named `$event` (created in `registerEvent();` function).
-            - `$hook` must be in the following format (as per [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) requirements):
-                - `ClassName::staticMethod`
-        - `executeEvent($event, $params = null);`
-            - Executes the hook function for the event named `$event`, and passes `$params` as parameters to the function.
-            - Uses [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) to call hook functions, so if you're having weird errors related to that, please read their documentation before asking for support.
+      - `getInstance();`
+         - Returns the current instance of the class, creates a new instance if there is not yet one.
+      - `insert($table, $fields);`
+         - Inserts a new row to `$table` using `$fields` as a `column => value` map.
+         - `$fields` must be an array in the following format:
+           ```php
+           // Column name => value
+           $fields = array(
+               'wiki_title' => 'First Wiki Article!',
+               'wiki_content' => 'Greetings, everyone!',
+               'wiki_author' => $user->data()->id
+           );
+           ```
+### `Cache`
+   - Store data in text files for specific periods of time for quicker and easier access when compared to the database.
+   - Useful functions:
+      - `setCache($name);`
+         - Set your current `$cache` file. Useful for organizing data into different files, rather than one file for all information.
+      - `isCached($key);`
+         - Returns true/false depending if `$key` is cached in the current file (whatever was last set as the cache via `setCache($name);`).
+      - `retrieve($key);`
+         - Retrieves object under the key `$key` in the current cache file, or `null` if it does not exist.
+      - `store($key, $value, $expiration = 0);`
+         - Stores `$value` object with the key `$key` and sets it to expire in `$expiration` seconds in the current cache file.
+         - If `$expiration` is not provided, it will never expire.
+### `Pages`
+   - Used to register/add pages to the NamelessMC page system. Pages will then show up for things like Announcements, Widgets, etc.
+   - Useful functions:
+      - `add($module, $url, $file, $name = '', $widgets = false);`
+         - Add a page into the NamelessMC page system.
+         - Creates a page owned by the module named `$module` (`$module` is the name of your module, **not** an instance of it), with path of `$url`, and the file `$file` (`$file` is a path to the PHP file which will be executed when a user visits your page).
+         - `$name` is optional, but recommended so your page can be recognized easier in lists of pages.
+         - `$widgets` is a boolean value whether `Widgets` can be present/enabled on this page.
+### `Navigation`
+   - Often used in `onPageLoad();` as an array of `$navs`, this let's your module add links to pages to navigation sections.
+   - Sections:
+      - `$navs[0]` top navigation bar on frontend.
+      - `$navs[1]` user dropdown on frontend.
+      - `$navs[2]` StaffCP nav sidebar.
+   - Useful functions:
+      - `add($name, $title, $link, $location = 'top', $target = null, $order = 10, $icon = '');`
+         - Adds a link to this navigation section (see above Sections)
+### `Language`
+   - Allows modules to get/set phrases in a specific locale.
+   - Useful functions:
+      - `get($file, $term);`
+         - Returns the string with the key `$term` in the specified language file `$file`.
+         - If the `$term` is not in the `$file`, it will try to find it in the EnglishUK file (as this is the default language used by NamelessMC developers. If it is not in the EnglishUK file, it will return `"Term $term not set"`.
+      - `set($file, $term, $value);`
+         - Set (or update) the `$term` in `$file` to `$value`.
+         - Used internally for email message editing via StaffCP.
+### `Widgets`
+   - Allows modules to add widgets to NamelessMC's widget system.
+   - Widget developer documentation is coming soon:tm:.
+   - Useful functions:
+      - `add($widget);`
+         - Add `$widget` to the widget system.
+         - `$widget` must be an instance of a class which extends the `WidgetBase` class.
+      - `getPages($name);`
+         - Returns an array of page names that the widget named `$name` is enabled on.
+### `Endpoints`
+   - Used to add API endpoints to NamelessMC's v2 public API, which can then be used for external applications (Minecraft plugin, Discord bot, etc)
+   - Useful functions:
+      - `add($endpoint);`
+        - Similar to `$widgets->add($widget);`, `$endpoint` must be an instance of a class which extends `EndpointBase`.
+      - `handle($request, $api);`
+        - Finds an `EndpointBase` thats route matches `$request` (Example request/route: `userInfo`), and `execute()`s it, passing `$api` for an easily accessible instance of the v2 API class `Nameless2API`.
+### `PermissionHandler`
+   - Register and get permissions from NamelessMC's core permission system.
+   - Useful functions:
+     - `registerPermissions($section, $permissions);`
+       - Add permissions to the `$section` section. `$section` is used to separate permissions into different groups in StaffCP. Feel free to make `$section` the name of your module, or set it to `$language->get('moderator', 'staff_cp')` so your permissions fit in with all default permissions.
+       - `$permissions` must be an array in the following format:
+         ```php
+         // Permission value => Friendly title
+         $permissions = array(
+             'demo_module.add_user' => 'Add user',
+             'demo_module.delete_user' => 'Delete user'
+         );
+         ```
+### `User`
+   - Refers to a user on the NamelessMC website.
+   - Usually the logged-in user accessible via `$user`.
+   - Useful functions:
+      - `data();`
+         - Returns an object of all the columns in `nl2_users` with the `id` of the current `$user`.
+         - Often used to get their username: `$user->data()->username`
+      - `hasPermission($permission);`
+         - Returns true/false if the `$user` has the `$permission`.
+### `HookHandler`
+   - Register events and hooks for specific events into NamelessMC's hook system.
+   - Useful functions:
+     - `registerEvent($event, $description, $params = array());`
+       - Create a new event callable via `$event` with description `$description` and params as `$params`.
+       - If `$params` is defined, it must be an array in the following format:
+           ```php
+           // Param name => Param description
+           $params = array(
+               'user_id' => 'ID of the user to ban.',
+               'reason' => 'Reason to display to banned user.'
+           );
+           ```
+     - `registerHook($event, $hook);`
+        - Add a hook/function to the event named `$event` (created in `registerEvent();` function).
+        - `$hook` must be in the following format (as per [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) requirements):
+           - `ClassName::staticMethod`
+     - `executeEvent($event, $params = null);`
+        - Executes the hook function for the event named `$event`, and passes `$params` as parameters to the function.
+        - Uses [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) to call hook functions, so if you're having weird errors related to that, please read their documentation before asking for support.
 ## Advanced Example Module Main Class
 ```php
 <?php
