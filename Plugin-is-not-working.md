@@ -1,6 +1,6 @@
 If you get nullpointerexceptions in the console while the server is running, when using plugin commands, etc. restart the server. These errors happen when the plugin failed to load, so have a look at the console for any errors at startup. It's probably one of the errors below.
 
-If you get `MalformedJsonException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below
+If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below
 
 * For the v2 plugin, you must be using the latest version of NamelessMC **v2** (currently v2-pre7)
 * Make sure the api is enabled in the control panel
