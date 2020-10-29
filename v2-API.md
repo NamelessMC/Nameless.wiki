@@ -217,6 +217,11 @@ The post body is a JSON object:
   "allocated-memory" : 515899392,
   "tps" : 20,
   "server-id" : 3,
+  "groups" : [
+    "Admin",
+    "Developer",
+    "Visitor"
+  ],
   "players" : {
     "09948878fe2044e3a07242c39869dd1f" : {
       "ip" : "127.0.0.1",
