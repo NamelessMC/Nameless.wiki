@@ -401,6 +401,10 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 28 - Invalid validation code
 
+29 - Unable to set user's Discord ID
+
+30 - Unable to set Discord bot URL endpoint
+
 ## Future Additions
 ### `createTopic` POST
 The `createTopic` action is used to create a new topic on the website, in a specified forum.
