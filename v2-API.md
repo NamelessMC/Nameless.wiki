@@ -309,8 +309,14 @@ Rank names may contain special characters like color codes.
 ]
 ```
 
+### `setDiscordBotUrl` POST
+Sets the website's Discord bot URL value
+- `url` - New Discord bot URL
+
 ### `verifyDiscord` POST
 Link a discord account with the website. Post body is verification token in plain text.
+- `token` - Discord verification token
+- `discord_id` - Discord ID
 
 ### `getDiscordId` GET
 GET param `id` (NamelessMC ID). Response `discord_id` discord id. May be missing.
