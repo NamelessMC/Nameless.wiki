@@ -88,79 +88,40 @@ The output is a JSON object containing:
   - `email` - boolean
   - `minecraft` - boolean
   - `discord` - boolean
-- `groups` - Json object, see below
-
-```json
-"groups": {
-  "primary": {
-      "id": 0,
-      "name": "<>",
-      "discord": 0,
-      "minecraft": ""
-  },
-  "secondary": [
-    {
-      "id": 4,
-      "name": "<>",
-      "discord": 0
-    },
-    {
-      "id": 2,
-      "name": "<>",
-      "minecraft": ""
-    }
-  ]
-}
+- `groups` - Json array of group objects (see below for format)
 ```
 
 If ranks are linked with minecraft ranks or discord roles, those will show up as well.
 
-### `listGroups` GET
-Returns a list of all website groups. `primary` may be left out if false. `minecraft`, `discord`, and any other future role types may be left out as well.
+### `groupInfo` GET
+`id` - id of group OR `name` name of group. Specify multiple times to include multiple groups. When not specified, all groups are listed.
+
+Returns a list of all website groups. New keys may be added later and linked groups like `minecraft`, `discord`, may be left out.
+
+Always ordered by `order`, ascending
 ```
-groups: [
+"groups": [
   {
     "id": 2,
-    "name": "<>",
-    "minecraft": "",
-    "primary": true
+    "name": "Developer",
+    "minecraft": "Developer",
+    "order": 3
   },
   {
-    "id": 2,
-    "name": "<>",
-    "discord": 0102310298301293801,
-    "primary": false
-  },
-    {
-    "id": 2,
-    "name": "<>",
-  },
+    "id": 4,
+    "name": "VIP",
+    "order": 20
+  }
 ]
 ```
 
-### `groupInfo` GET
-`id` - id of group OR `name` name of group
-returns group json like above, but for one group
-```
-"group": {
-  "id": 2,
-  "name": "<>",
-  "minecraft": "",
-  "primary": true
-}
-```
+### `addGroups` POST
+- `user` - the NamelessMC ID of the user
+- `groups` - json array of website group IDs to add to this user
 
-### `setPrimaryGroup` POST
-- `id` - the NamelessMC ID of the user
-- `group` - the website group ID of the group to change the user to
-
-### `addSecondaryGroups` POST
-- `id` - the NamelessMC ID of the user
-- `groups`: array - List of group ids to add to this user
-
-### `setSecondaryGroups` POST
-- `id` - the NamelessMC ID of the user
-- `groups`: array - Replace user's secondary groups with this list of group ids
+### `removeGroups` POST
+- `user` - the NamelessMC ID of the user
+- `groups` - json array of website group IDs to remove from this user
 
 ### `createReport` POST
 The `createReport` action will create a report about a given user. The required POST body is a JSON object with the following keys:
