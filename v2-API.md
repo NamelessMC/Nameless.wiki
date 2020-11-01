@@ -89,7 +89,6 @@ The output is a JSON object containing:
   - `minecraft` - boolean
   - `discord` - boolean
 - `groups` - Json array of group objects (see below for format)
-```
 
 If ranks are linked with minecraft ranks or discord roles, those will show up as well.
 
