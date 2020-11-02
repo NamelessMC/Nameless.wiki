@@ -224,11 +224,11 @@ Keep in mind that the requests by the plugin, while they are sent every 10 secon
 
 ### `updateUsername` POST
 The `updateUsername` action will update the website username of a user with a given NamelessMC ID. The required JSON object is as follows:
-- `id` - NamelessMC id
+- `user` - NamelessMC id
 - `username` - new username for user
 
 ### `verifyMinecraft` POST
-- `id` - NamelessMC ID
+- `user` - NamelessMC ID
 - `code` - code to validate user with
 
 ### `listUsers` GET
@@ -281,25 +281,25 @@ Link a discord account with the website. Post body is verification token in plai
 Error codes??
 
 ### `getDiscordId` GET
-GET param `id` (NamelessMC ID). Response `discord_id` discord id. May be missing.
+GET param `user` (NamelessMC ID). Response `discord_id` discord id. May be missing.
 
 ### `getDiscordRoles` GET
-GET param `id` (NamelessMC ID). Response `roles` json array of role ids
+GET param `user` (NamelessMC ID). Response `roles` json array of role ids
 
 ### `getUserByDiscordId` GET
 GET param `discord_id` (discord id`) AS A STRING. Response is `id` namelessmc ID for this user if user has account, otherwise error 16
 
 ### `setDiscordRoles` POST
 POST body JSON object:
-- `id` - NamelessMC id
+- `user` - NamelessMC id
 - `roles` - Json array of discord role ids
 
 ### `addDiscordRoles` POST
-- `id` - NamelessMC id
+- `user` - NamelessMC id
 - `roles` - discord role ids
 
 ### `removeDiscordRoles` POST
-- `id` - NamelessMC id
+- `user` - NamelessMC id
 - `roles` - discord role id. Website will not return an error if the user never had this role ID.
 
 ## Error Codes
