@@ -95,7 +95,7 @@ If ranks are linked with minecraft ranks or discord roles, those will show up as
 ### `groupInfo` GET
 `id` - id of group OR `name` name of group. Specify multiple times to include multiple groups. When not specified, all groups are listed.
 
-Returns a list of all website groups. New keys may be added later and linked groups like `minecraft`, `discord`, may be left out.
+Returns a list of all website groups. New keys may be added later and linked groups like `minecraft`, `discord`, may be left out. Staff boolean may be missing as well, in that case assume false.
 
 Always ordered by `order`, ascending
 ```
@@ -104,6 +104,7 @@ Always ordered by `order`, ascending
     "id": 2,
     "name": "Developer",
     "minecraft": "Developer",
+    "staff": true,
     "order": 3
   },
   {
