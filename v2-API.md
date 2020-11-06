@@ -80,15 +80,22 @@ The output is a JSON object containing:
 - `username` - the Minecraft username of the user
 - `displayname` - the custom displayname of the user on the website
 - `uuid` - the Minecraft UUID of the user (without dashes)
-- `registered` - UNIX timestamp of when the user registered
+- `registered_timestamp` - UNIX timestamp of when the user registered
+- `last_online_timestamp`
 - `banned` - whether the user is banned from the website or not (boolean)
 - `language` - User language, e.g. EnglishUK.
+- `validated` - (boolean)
+- `groups` - Json array of group objects (see below for format)
+
+in pr9+, `validated` is replaced by
+```
 - `verified` - (boolean)
 - `verification`
   - `email` - boolean
   - `minecraft` - boolean
   - `discord` - boolean
-- `groups` - Json array of group objects (see below for format)
+  - ...
+```
 
 If ranks are linked with minecraft ranks or discord roles, those will show up as well.
 
