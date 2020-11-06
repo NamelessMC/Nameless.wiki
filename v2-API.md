@@ -194,7 +194,7 @@ The post body is a JSON object:
     "09948878fe2044e3a07242c39869dd1f" : {
       "ip" : "127.0.0.1",
       "name" : "Derkades",
-      "rank" : "Admin",
+      "groups" : ["Admin", "Builder"],
       "playtime" : 30 (minutes),
       "balance" : 200,
       "location" : {
@@ -210,7 +210,7 @@ The post body is a JSON object:
     "2f778755502c4fb7ae96493d6429e8f3" : {
       "ip" : "127.0.0.1",
       "name" : "Samerton",
-      "rank" : "Developer",
+      "groups" : ["Developer"],
       "balance" : 56,47,
       "location" : {
         "world" : "world",
