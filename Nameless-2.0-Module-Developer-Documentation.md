@@ -78,7 +78,7 @@ class Demo_Module extends Module {
     public function onDisable() {
     }
 
-    public onPageLoad($user, $pages, $cache, $smarty, $navs, $widgets, $template) {
+    public function onPageLoad($user, $pages, $cache, $smarty, $navs, $widgets, $template) {
     }
 
 }
