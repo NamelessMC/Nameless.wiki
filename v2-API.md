@@ -1,3 +1,6 @@
+## This is for pr8+
+For pr7 API, go here: https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725
+
 ## Using the API
 In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
 
