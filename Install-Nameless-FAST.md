@@ -37,7 +37,7 @@ After waiting about a minute you should now see your nameless website running on
 * address: `db`
 * port: `3306`
 * username: `nameless`
-* password: `nameless
+* password: `nameless`
 * database name: `nameless`
 
 The password is not secure but that's fine, the database is only accessible to the nameless website, it is not open to the internet.
