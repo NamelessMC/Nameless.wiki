@@ -59,8 +59,8 @@ Add the following lines to docker-compose.yaml:
         environment:
             PMA_HOST: db
             PMA_ABSOLUTE_URI: http://localhost:8080
-            PMA_USER: nameless
-            PMA_PASSWORD: nameless
+            PMA_USER: nameless # Only specify if you want phpmyadmin to auto login
+            PMA_PASSWORD: namelesss # Only specify if you want phpmyadmin to auto login
 ```
 
 **WARNING** Do not remove `127.0.0.1` here, it should not be exposed to the internet!
