@@ -42,8 +42,35 @@ After waiting about a minute you should now see your nameless website running on
 
 The password is not secure but that's fine, the database is only accessible to the nameless website, it is not open to the internet.
 
-## Further advanced setup
+## Custom templates and modules
 
-Your website files are in `/opt/nameless/web`, you can upload any custom templates there.
+Your website files are in `/opt/nameless/web`, you can upload any custom templates or modules there.
 
-TODO: Instructions for HTTPS using a reverse proxy and phpmyadmin
+## Phpmyadmin
+
+
+Add the following lines to docker-compose.yaml:
+
+```yaml
+    phpmyadmin:
+        image: phpmyadmin/phpmyadmin
+        ports: ['127.0.0.1:8080:80']
+        depends_on: [db]
+        environment:
+            PMA_HOST: db
+            PMA_ABSOLUTE_URI: http://localhost:8080
+            PMA_USER: nameless
+            PMA_PASSWORD: nameless
+```
+
+**WARNING** Do not remove `127.0.0.1` here, it should not be exposed to the internet!
+
+Use SSH port forwarding to access phpmyadmin:
+```
+ssh -f root@yourserver -L 8080:localhost:8080 -N
+```
+You can also do this in PuTTY.
+
+## Reverse proxy for HTTPS
+
+If you know how to configure traefik with let's encrypt easily, please provide instructions here!
