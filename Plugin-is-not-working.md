@@ -6,7 +6,9 @@ If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setL
 * Make sure the api is enabled in the control panel
 * Make sure that legacy api is disabled
 * The API url should be in this format: `http(s)://yoursite.com/index.php?route=/api/v2/API_KEY`. NamelessMC versions older than v2-pre7 provide the api url in this format `http(s)://yoursite.com/v2/API_KEY` which does not always work.
-* Go to the address in your browser. Does it work? If it says "invalid api method" somewhere it works. If it works in your browser but not from the plugin, you are probably using cloudflare or some other ddos prevention system:
+* Make sure the URL does not redirect. For example, if your website forces `https://` it is very important that the API URL uses `https://`
+* Go to the address in your browser. Does it work? If it says "invalid api method" somewhere it works. If it works in your browser but not from the plugin, skip the next point
+* If you have access to a linux command line, run `curl yourapiurl`, it should say "Invalid API method", if it does not, use `curl -v yourapiurl` to get more information.
 * Are you using CloudFlare? Either use the non-CloudFlare webserver address in config.yml, or find a way to exempt plugin requests from CloudFlare checks. [This CloudFlare support page](https://support.cloudflare.com/hc/en-us/articles/200504045-Using-CloudFlare-with-your-API) may help. [Example by KentuckyFriedData in discord](https://cdn.discordapp.com/attachments/471036966276825098/678630234685177865/unknown.png)
 * If you are getting `MalformedJsonException: Use JsonReader.setLenient(true)` errors but not using cloudflare it's probably your webhost messing with the plugin's requests. If you are using shared hosting, contact them.
 * Restart your server, maybe it was an old error
