@@ -280,9 +280,10 @@ Rank names may contain special characters like color codes.
 ]
 ```
 
-### `setDiscordBotUrl` POST
-Sets the website's Discord bot URL value
+### `updateDiscordBotSettings` POST
+Updates discord bot settings. Not all parameters below have to be present, it is possible to only change one.
 - `url` - New Discord bot URL
+- `guild_id` - New Discord bot URL (as string, not a long!)
 
 ### `verifyDiscord` POST
 Link a discord account with the website. Post body is verification token in plain text.
