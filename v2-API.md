@@ -281,7 +281,7 @@ Rank names may contain special characters like color codes.
 ```
 
 ### `updateDiscordBotSettings` POST
-Updates discord bot settings. Not all parameters below have to be present, it is possible to only change one.
+Updates discord bot settings. Not all parameters below have to be present, it is possible to only change one setting by specifying one parameter.
 - `url` - New Discord bot URL
 - `guild_id` - New Discord bot URL (as string, not a long!)
 
