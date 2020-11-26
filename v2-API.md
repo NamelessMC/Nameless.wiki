@@ -285,6 +285,9 @@ Updates discord bot settings. Not all parameters below have to be present, it is
 - `url` - New Discord bot URL
 - `guild_id` - New Discord server ID to be associated with your website (as string, not a long!)
 
+errors:
+* 31 if not at least one setting is specified
+
 ### `verifyDiscord` POST
 Link a discord account with the website. Post body is verification token in plain text.
 - `token` - Discord verification token
@@ -378,6 +381,8 @@ Whenever an error is returned, a code and a message will be returned. The messag
 29 - Unable to set user's Discord ID
 
 30 - Unable to set Discord bot URL endpoint
+
+31 - No discord bot settings specified
 
 ## Future Additions
 ### `createTopic` POST
