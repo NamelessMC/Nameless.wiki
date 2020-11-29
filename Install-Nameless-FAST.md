@@ -1,4 +1,4 @@
-Install NamelessMC FAST by copying a couple commands to a terminal.
+Install NamelessMC FAST by copying a couple commands to a terminal. Uses docker, more info here: https://github.com/NamelessMC/Nameless-Docker
 
 ## Step 0: Make sure you're the root user
 If not, run `sudo -i`
