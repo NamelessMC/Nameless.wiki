@@ -11,3 +11,4 @@
 * [Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))
 * [Using NamelessMC on Arch Linux with nginx](https://github.com/NamelessMC/Nameless/wiki/Using-NamelessMC-on-Arch-Linux-with-nginx)
 * [v2 API](https://github.com/NamelessMC/Nameless/wiki/v2-API)
+* [Template Creation Starter Guide](https://github.com/NamelessMC/Nameless/wiki/Template-Creation-Starter-Guide)
