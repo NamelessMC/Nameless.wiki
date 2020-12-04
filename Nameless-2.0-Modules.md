@@ -9,6 +9,7 @@
 * [Members List](https://namelessmc.com/resources/resource/6-members-list-for-v200-pr7/)
 * [Vote Module](https://namelessmc.com/resources/resource/7-vote-module-for-v200-pr7/)
 * [Staff Module](https://namelessmc.com/resources/resource/65-staff-module/)
+* [Rules Module](https://namelessmc.com/resources/resource/105-rules-module-free-great-design/)
 * [Friends Module](https://namelessmc.com/resources/resource/42-friends-module/)
 * [Infractions Module](https://namelessmc.com/resources/resource/70-nameless-infractions-module/)
 * [Tebex Integration](https://namelessmc.com/resources/resource/54-tebex-integration/)
