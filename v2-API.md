@@ -297,8 +297,9 @@ Link a discord account with the website. Post body is verification token in plai
 Error codes?
 
 ## `updateDiscordUsername`
-- `user` - NamelessMC user id
-- `discord_username` - Discord username
+- `users` array of json objects:
+    - `id` discord user id
+    - `name` discord username
 
 Error codes?
 
