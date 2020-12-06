@@ -292,26 +292,42 @@ errors:
 Link a discord account with the website. Post body is verification token in plain text.
 - `token` - Discord verification token
 - `discord_id` - Discord ID (AS A STRING)
+- `discord_username` - Discord username
 
-Error codes??
+Error codes?
+
+## `updateDiscordUsername`
+- `user` - NamelessMC user id
+- `discord_username` - Discord username
+
+Error codes?
 
 ### `getDiscordId` GET
 GET param `user` (NamelessMC ID). Response `discord_id` discord id. May be missing.
 
+Error codes?
+
 ### `getDiscordRoles` GET
 GET param `user` (NamelessMC ID). Response `roles` json array of role ids
 
+Error codes?
+
 ### `getUserByDiscordId` GET
 GET param `discord_id` (discord id`) AS A STRING. Response is `id` namelessmc ID for this user if user has account, otherwise error 16
+
+Error codes?
 
 ### `setDiscordRoles` POST
 POST body JSON object:
 - `user` - NamelessMC id
 - `roles` - Json array of discord role ids
 
+Error codes?
+
 ### `addDiscordRoles` POST
 - `user` - NamelessMC id
 - `roles` - discord role ids
+
 
 ### `removeDiscordRoles` POST
 - `user` - NamelessMC id
