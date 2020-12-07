@@ -349,7 +349,7 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 5 - Unable to check for updates
 
-6 - Invalid POST contents
+6 - Invalid POST / GET contents
 
 7 - Invalid email address
 
@@ -385,11 +385,11 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 23 - Unable to create report
 
-24 - Unable to update username
+24 - Unable to update (Discord or website) username
 
 25 - Unable to update server info
 
-26 - Invalid GET contents
+26 - Cannot report youself
 
 27 - Invalid server ID
 
@@ -400,6 +400,12 @@ Whenever an error is returned, a code and a message will be returned. The messag
 30 - Unable to set Discord bot URL endpoint
 
 31 - No discord bot settings specified
+
+32 - User already active
+
+33 - Unable to set Discord Guild ID
+
+34 - Discord integration is disabled
 
 ## Future Additions
 ### `createTopic` POST
