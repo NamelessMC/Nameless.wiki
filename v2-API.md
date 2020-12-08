@@ -77,6 +77,7 @@ The `userInfo` action will retrieve information about a specified user. Possible
 * `id` - NamelessMC id
 * `username` - NamelessMC username
 * `uuid` - Minecraft UUID (only if Minecraft integration is enabled)
+* `discord_id` - Discord user ID
 
 The output is a JSON object containing:
 - `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
@@ -310,11 +311,6 @@ Error codes?
 
 ### `getDiscordRoles` GET
 GET param `user` (NamelessMC ID). Response `roles` json array of role ids
-
-Error codes?
-
-### `getUserByDiscordId` GET
-GET param `discord_id` (discord id`) AS A STRING. Response is `id` namelessmc ID for this user if user has account, otherwise error 16
 
 Error codes?
 
