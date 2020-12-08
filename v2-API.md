@@ -89,6 +89,7 @@ The output is a JSON object containing:
 - `banned` - whether the user is banned from the website or not (boolean)
 - `language` - User language, e.g. EnglishUK.
 - `validated` - (boolean)
+- `discord_id` - Discord ID, not present if user is not linked with discord
 - `groups` - Json array of group objects (see below for format)
 
 in pr9+, `validated` is replaced by
