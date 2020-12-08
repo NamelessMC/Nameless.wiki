@@ -305,11 +305,6 @@ Error codes?
 
 Error codes?
 
-### `getDiscordId` GET
-GET param `user` (NamelessMC ID). Response `discord_id` discord id. May be missing.
-
-Error codes?
-
 ### `getDiscordRoles` GET
 GET param `user` (NamelessMC ID). Response `roles` json array of role ids
 
