@@ -285,7 +285,9 @@ Rank names may contain special characters like color codes.
 ### `updateDiscordBotSettings` POST
 Updates discord bot settings. Not all parameters below have to be present, it is possible to only change one setting by specifying one parameter.
 - `url` - New Discord bot URL
-- `guild_id` - New Discord server ID to be associated with your website (as string, not a long!)
+- `guild_id` - New Discord server ID to be associated with your website (as a string)
+- `bot_username` Username#1234 of this bot
+- `bot_id` Discord user ID of the bot (as a string)
 
 errors:
 * 31 if not at least one setting is specified
