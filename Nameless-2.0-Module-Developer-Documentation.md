@@ -86,7 +86,7 @@ class Demo_Module extends Module {
 You will notice that when your module's main class extends the `Module` class, it is required to have some functions in it.
 These functions are as follow:
 - `onInstall();`
-- `onUninstall();` (Not used, will be removed ASAP)
+- `onUninstall();`
 - `onEnable();`
 - `onDisable();`
 - `onPageLoad();`
@@ -105,7 +105,7 @@ In the `onPageLoad();` function, you will want to:
 - Add a sitemap method
 - Add your pages to the navigation bars
 - Initiate your module's widgets
-- Initiate your module's API endpoints
+- Initiate your module's API endpoints (See the `Util::loadEndpoints($path, $endpoints);` function in the [`Util` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#util))
 
 More detail about your module's constructor:
 - There are no required parameters.
@@ -242,11 +242,17 @@ More detail about the `onPageLoad();` function:
            ```
      - `registerHook($event, $hook);`
         - Add a hook/function to the event named `$event` (created in `registerEvent();` function).
-        - `$hook` must be in the following format (as per [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) requirements):
+        - `$hook` must be a string in the following format (as per [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) requirements):
            - `ClassName::staticMethod`
      - `executeEvent($event, $params = null);`
         - Executes the hook function for the event named `$event`, and passes `$params` as parameters to the function.
         - Uses [call_user_func](https://www.php.net/manual/en/function.call-user-func.php) to call hook functions, so if you're having weird errors related to that, please read their documentation before asking for support.
+### `Util`
+   - Provides some helpful functions for general usage.
+   - Useful functions:
+     - `loadEndpoints($path, $endpoints);`
+        - `$path` must be a string which directly points to a folder where your module's endpoints are located.
+        - `$endpoints` is the global instance of the [`Endpoints` class](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation#endpoints)
 ## Advanced Example Module Main Class
 ```php
 <?php
