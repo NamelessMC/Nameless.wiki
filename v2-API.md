@@ -393,7 +393,7 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 30 - Unable to set Discord bot URL endpoint
 
-31 - No discord bot settings specified
+31 - (not used)
 
 32 - User already active
 
