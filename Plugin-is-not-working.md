@@ -4,7 +4,7 @@ If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setL
 
 * For the v2 plugin, you must be using the latest version of NamelessMC **v2** (currently v2-pre7)
 * Make sure the api is enabled in the control panel
-* Make sure that legacy api is disabled
+* Make sure that legacy api is disabled (skip if you are using v2-pr8+)
 * The API url should be in this format: `http(s)://yoursite.com/index.php?route=/api/v2/API_KEY`. NamelessMC versions older than v2-pre7 provide the api url in this format `http(s)://yoursite.com/v2/API_KEY` which does not always work.
 * Make sure the URL does not redirect. For example, if your website forces `https://` it is very important that the API URL uses `https://`
 * Go to the address in your browser. Does it work? If it says "invalid api method" somewhere it works. If it works in your browser but not from the plugin, skip the next point
