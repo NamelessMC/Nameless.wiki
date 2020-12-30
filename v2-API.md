@@ -92,7 +92,7 @@ The output is a JSON object containing:
 - `discord_id` - Discord ID, not present if user is not linked with discord
 - `groups` - Json array of group objects (see below for format)
 
-in pr9+, `validated` is replaced by
+in 2.1, `validated` will be replaced by
 ```
 - `verified` - (boolean)
 - `verification`
