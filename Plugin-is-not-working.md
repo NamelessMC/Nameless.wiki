@@ -2,7 +2,7 @@ If you get nullpointerexceptions in the console while the server is running, whe
 
 If you get `MalformedJsonException`, `JsonSyntaxException`, `Use JsonReader.setLenient(true) to accept malformed JSON`, `Not a JSON Object: null`, etc. follow the instructions below
 
-* For v2-pr7 use version beta-32, for v2-pr8 use 1.0.0-alpha 
+* For v2-pr7 use version beta-32, for v2-pr8, v2-pr9 use 1.0.0-alpha 
 * Make sure the api is enabled in the control panel
 * Make sure that legacy api is disabled (skip if you are using v2-pr8+)
 * The API url should be in this format: `http(s)://yoursite.com/index.php?route=/api/v2/API_KEY`. NamelessMC versions older than v2-pre7 provide the api url in this format `http(s)://yoursite.com/v2/API_KEY` which does not always work.
