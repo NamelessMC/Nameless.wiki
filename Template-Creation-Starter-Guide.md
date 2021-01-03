@@ -11,6 +11,6 @@ If you would like to create a template for Nameless v2 follow the steps below.
 5. That's it, now feel free to edit the html in .tpl files, css, js, fonts and other files in the appropriate files in your template folder.
 
 ## Additional Notes
-1. You can edit CSS imports at lines [28-32](https://github.com/NamelessMC/Nameless/blob/v2/custom/templates/DefaultRevamp/template.php#L28-L32) (`addCSSFiles` array), and JS imports at lines [34-39](https://github.com/NamelessMC/Nameless/blob/v2/custom/templates/DefaultRevamp/template.php#L34-L39) (`addJSFiles` array).
+1. You can edit CSS imports at lines [30-34](https://github.com/NamelessMC/Nameless/blob/v2/custom/templates/DefaultRevamp/template.php#L30-L34) (`addCSSFiles` array), and JS imports at lines [38-43](https://github.com/NamelessMC/Nameless/blob/v2/custom/templates/DefaultRevamp/template.php#L38-L43) (`addJSFiles` array).
 2. When adding your own css or js framework (or using the existing ones), don't write your code in css/js files of those frameworks, instead create your own (or use existing) files where you overwrite/use the code.
 
