@@ -61,7 +61,7 @@ class Demo_Module extends Module {
         $name = 'Demo Module';
 	$author = 'Aberdeener';
 	$module_version = '0.0.1';
-	$nameless_version = '2.0.0-pr8';
+	$nameless_version = '2.0.0-pr9';
 
 	parent::__construct($this, $name, $author, $module_version, $nameless_version);
     }
@@ -270,7 +270,7 @@ class Demo_Module extends Module {
         $name = 'Demo Module';
 	$author = 'Aberdeener';
 	$module_version = '0.0.2';
-	$nameless_version = '2.0.0-pr8';
+	$nameless_version = '2.0.0-pr9';
 
 	parent::__construct($this, $name, $author, $module_version, $nameless_version);
 
