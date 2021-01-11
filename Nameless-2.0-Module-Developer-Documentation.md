@@ -277,8 +277,6 @@ class Demo_Module extends Module {
         $this->_language = $language;
         $this->_queries = $queries;
 
-	$pages->add('Demo Module', '/wiki', 'pages/wiki.php');
-	$pages->add('Demo Module', '/panel/wiki', 'pages/panel/wiki.php');
     }
 
     public function onInstall() {
@@ -307,6 +305,9 @@ class Demo_Module extends Module {
             'demo_module.create_wiki_page' => 'Create wiki page',
             'demo_module.delete_wiki_page' => 'Delete wiki page',
         ));
+
+	$pages->add('Demo Module', '/wiki', 'pages/wiki.php');
+	$pages->add('Demo Module', '/panel/wiki', 'pages/panel/wiki.php');
 
 	$cache->setCache('navbar_order');
 	if(!$cache->isCached('wiki_order')){
