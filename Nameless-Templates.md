@@ -1,3 +1,13 @@
+# For NamelessMC 2.0-pr9
+* [Cesium](https://namelessmc.com/resources/resource/56-cesium--a-premium-namelessmc-template/)
+* [Skyfall](https://namelessmc.com/resources/resource/103-skyfall-theme-for-namelessmc-80-options/)
+* [Aether](https://namelessmc.com/resources/resource/83-aether-template-cheap-modern-high-quality/)
+* [ModernX](https://namelessmc.com/resources/resource/142-modernx--premium-template/)
+* [Lectric](https://namelessmc.com/resources/resource/134-lectric-template---built-for--pre9--affordable/)
+* [Futurium](https://namelessmc.com/resources/resource/143-futurium-template-50-2-users-only-sale/)
+
+
+
 # For NamelessMC 2.0-pr7
 * [Cesium](https://namelessmc.com/resources/resource/56-cesium-best-namelessmc-resource-complete-theming-system/) 
 * [Rapid](https://namelessmc.com/resources/resource/25-premium-rapid-template-5/) 
