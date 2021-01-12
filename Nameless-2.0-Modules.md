@@ -2,6 +2,23 @@
 
 ## To view all the NamelessMC modules, you can check out the [Resources](https://namelessmc.com/resources/category/1-namelessmc-v2-modules/) section, this wiki page is not updated often.
 
+# For NamelessMC 2.0-pr9
+* [JobsManager](https://namelessmc.com/resources/resource/130-jobsmanager/)
+* [Resources](https://namelessmc.com/resources/resource/3-namelessmc-resources/)
+* [Forms](https://namelessmc.com/resources/resource/43-forms-module/)
+* [Staff](https://namelessmc.com/resources/resource/65-staff-module/)
+* [Friends](https://namelessmc.com/resources/resource/42-friends-module/)
+* [Vote](https://namelessmc.com/resources/resource/7-vote-module/)
+* [Members List](https://namelessmc.com/resources/resource/6-members-list/)
+* [Iframe](https://namelessmc.com/resources/resource/128-iframe/)
+* [CraftingStore Integration](https://namelessmc.com/resources/resource/117-craftingstore-integration/)
+* [Rules](https://namelessmc.com/resources/resource/105-rules-module-free-great-design/)
+* [Suggestions](https://partydragen.com/resources/resource/4-suggestions-system/) **$5.00** monthly
+* [RconMC](https://namelessmc.com/resources/resource/122-rconmc/) **$1.00**
+* [Gallery](https://namelessmc.com/resources/resource/125-gallery/) **$2.00**
+* [CustomDropdown](https://namelessmc.com/resources/resource/123-customdropdown/) **$1.00**
+* [Chatbox](https://namelessmc.com/resources/resource/74-chatbox--a-premium-namelessmc-module/) **$2.50**
+
 # For NamelessMC 2.0-pr7
 
 * [Forms Module](https://namelessmc.com/resources/resource/43-forms-module-for-200-pr7/)
