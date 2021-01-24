@@ -11,6 +11,7 @@ If you wish to use NamelessMC to it's full extent, you can also install these op
 
 **Donation stores:**
 * [Tebex](https://www.tebex.io/)
+* [CraftingStore](https://craftingstore.net/)
 
 # Installation Guide:
 
