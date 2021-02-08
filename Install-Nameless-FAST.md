@@ -73,4 +73,4 @@ You can also do this in PuTTY.
 
 ## Reverse proxy for HTTPS
 
-If you know how to configure traefik with let's encrypt easily, please provide instructions here!
+TODO. If you know how to configure traefik/nginx with let's encrypt easily, please provide instructions here!
