@@ -268,7 +268,10 @@ The `listUsers` action provides a list of registered users. No parameters requir
 }
 ```
 
-`uuid` may be left out if Minecraft integration is disabled. `banned and `verified` are optional, false if not present.
+`uuid` may be left out if Minecraft integration is disabled. 
+Possible filter parameters:
+* `banned` (boolean)
+* `verified` (boolean)
 
 ### `ingameRanks` POST
 POST body is a json array of ingame ranks. Used by the plugin to send a list of ingame ranks to the website so the website can display a list of ranks in the rank sync configuration page.
