@@ -4,7 +4,7 @@ Install NamelessMC FAST by copying a couple commands to a terminal. Uses docker,
 If not, run `sudo -i`
 
 ## Step 1: Install docker
-First check if you already have docker installed! Run `docker --version`
+First check if you already have docker installed! Run `docker --version`. If it is already installed, skip to the next step.
 
 Ubuntu/debian: `apt install docker.io`
 
