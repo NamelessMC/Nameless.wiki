@@ -1,4 +1,4 @@
-## This is for pr8+
+## This is for pr9+
 For pr7 API, go here: https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725
 
 ## Using the API
@@ -137,11 +137,16 @@ Always ordered by `order`, ascending
 
 ### `createReport` POST
 The `createReport` action will create a report about a given user. The required POST body is a JSON object with the following keys:
-- `reporter` - the NamelessMC id of the user creating the report
-- `reported` - the username of the user being reported. The reported user does not have to have a NamelessMC account.
+- `reporter` - NamelessMC user ID of the user creating the report
+- `reported` - NamelessMC user ID of the user being reported.
 - `content` - the reason for the report's creation (max 255 characters)
 
-The method will return an error if the user creating the report has not yet registered on the website.
+Errors:
+19 - Report content too long
+16 - `reporter` or `reported` invalid
+21 - `reporter` is banned
+26 - `reporter` == `reported`
+23 - unable to create report
 
 ### `getNotifications` GET
 The `getNotifications` action will return a list of alerts a user has. Specify the Nameless ID using the `id` GET parameter.
@@ -374,7 +379,7 @@ Whenever an error is returned, a code and a message will be returned. The messag
 
 19 - Report content is greater than 255 characters
 
-20 - User creating report does not have a website account
+20 - (not used)
 
 21 - User creating report has been banned from website
 
