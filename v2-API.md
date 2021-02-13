@@ -278,17 +278,8 @@ Possible filter parameters:
 * `banned` (boolean)
 * `verified` (boolean)
 
-### `ingameRanks` POST
-POST body is a json array of ingame ranks. Used by the plugin to send a list of ingame ranks to the website so the website can display a list of ranks in the rank sync configuration page.
-
-Rank names may contain special characters like color codes.
-
-```
-[
-    "Builder",
-    "Moderator"
-]
-```
+### `submitDiscordRoleList` POST
+Post body is json object with a key "roles" and value is another json array of objects. Each object has an `id` and `name` key for the discord role ID and name, respectively.
 
 ### `updateDiscordBotSettings` POST
 Updates discord bot settings. Not all parameters below have to be present, it is possible to only change one setting by specifying one parameter.
