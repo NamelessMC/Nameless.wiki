@@ -56,7 +56,7 @@ Otherwise, an email will be sent to the user, asking them to visit the website t
 TODO: Add error code when minecraft integration is enabled and username is not a minecraft username?
 
 The register method response, if email verification is **disabled**, is as follows:
-```
+```json
 {
   "message": "Please click on the following link to complete registration:",
   "link": "http://example.com/complete_signup/?c=CODE",
@@ -65,7 +65,7 @@ The register method response, if email verification is **disabled**, is as follo
 ```
 
 The register method response, if email verification is **enabled**, is as follows:
-```
+```json
 {
   "message": "Please check your emails to complete registration.",
   "error": false
@@ -110,7 +110,7 @@ If ranks are linked with minecraft ranks or discord roles, those will show up as
 Returns a list of all website groups. New keys may be added later and linked groups like `minecraft`, `discord`, may be left out. Staff boolean may be missing as well, in that case assume false.
 
 Always ordered by `order`, ascending
-```
+```json
 "groups": [
   {
     "id": 2,
@@ -161,7 +161,7 @@ Available types:
 - `thread-reply` - Someone has posted in a thread the user is watching (coming soon)
 - `follow` - Someone has followed the user (coming soon)
 - Please note that modules may add their own notification types, so your application should be able to handle unknown notification types.
-```
+```json
 {
     "notifications": [
         "0": {
@@ -188,7 +188,7 @@ Available types:
 The `serverInfo` action is used by the Minecraft plugin to send server information to the website.
 
 The post body is a JSON object:
-```
+```json
 {
   "max-memory" : 954728448,
   "free-memory" : 344910960,
