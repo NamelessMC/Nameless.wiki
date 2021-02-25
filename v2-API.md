@@ -160,24 +160,24 @@ Available types:
 - Please note that modules may add their own notification types, so your application should be able to handle unknown notification types.
 ```json
 {
-    "notifications": [
-        "0": {
-            "message" : "Samerton has liked your post",
-            "url" : "https://example.com/forum/view_topic/?tid=5?post_id=813
-            "type" : "like",
-        },
-        "1": {
-            "message" : "Partydragen has left a comment on your profile"
-            "url" : "https://example.com/profile/Derkades/354"
-            "type" : "profile-comment"
-        }
-        "2": {
-            "message" : "Very important"
-            "url" : "https://example.com/something"
-            "type" : "message"
-        }
-    ],
-    "error": false
+  "notifications": [
+    {
+      "message": "Samerton has liked your post",
+      "url": "https://example.com/forum/view_topic/?tid=5?post_id=813",
+      "type": "like"
+    },
+    {
+      "message": "Partydragen has left a comment on your profile",
+      "url": "https://example.com/profile/Derkades/354",
+      "type": "profile-comment"
+    },
+    {
+      "message": "Very important",
+      "url": "https://example.com/something",
+      "type": "message"
+    }
+  ],
+  "error": false
 }
 ```
 
@@ -187,46 +187,46 @@ The `serverInfo` action is used by the Minecraft plugin to send server informati
 The post body is a JSON object:
 ```json
 {
-  "max-memory" : 954728448,
-  "free-memory" : 344910960,
-  "allocated-memory" : 515899392,
-  "tps" : 20,
-  "server-id" : 3,
-  "groups" : [
+  "max-memory": 954728448,
+  "free-memory": 344910960,
+  "allocated-memory": 515899392,
+  "tps": 19.99999,
+  "server-id": 3,
+  "groups": [
     "Admin",
     "Developer",
     "Visitor"
   ],
   "players" : {
     "09948878fe2044e3a07242c39869dd1f" : {
-      "ip" : "127.0.0.1",
-      "name" : "Derkades",
-      "groups" : ["Admin", "Builder"],
-      "playtime" : 30 (minutes),
-      "balance" : 200,
-      "location" : {
-        "world" : "world",
-        "x" : -80,
-        "y" : 64,
-        "z" : -116
-       }
-       "placeholders" : {
-         "player_level" : "13"
-       }
-     }
+      "ip": "127.0.0.1",
+      "name": "Derkades",
+      "groups": ["Admin", "Builder"],
+      "playtime": 30 (minutes),
+      "balance": 200,
+      "location": {
+        "world": "world",
+        "x": -80,
+        "y": 64,
+        "z": -116
+      },
+      "placeholders": {
+        "player_level": "13"
+      }
+    },
     "2f778755502c4fb7ae96493d6429e8f3" : {
-      "ip" : "127.0.0.1",
-      "name" : "Samerton",
-      "groups" : ["Developer"],
-      "balance" : 56,47,
-      "location" : {
-        "world" : "world",
-        "x" : -541,
-        "y" : 82,
-        "z" : 851
-       }
-       "placeholders" : {
-         "player_level" : "13"
+      "ip": "127.0.0.1",
+      "name": "Samerton",
+      "groups": ["Developer"],
+      "balance": 56.47,
+      "location": {
+        "world": "world",
+        "x": -541,
+        "y": 82,
+        "z": 851
+       },
+       "placeholders": {
+         "player_level": "13"
        }
      }
   }
