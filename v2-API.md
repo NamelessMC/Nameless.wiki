@@ -7,20 +7,25 @@ where `API_KEY` is the API key used, and `action` is the specified action.
 
 All UUIDs returned by the API are without dashes. The API accepts UUIDs both with and without dashes as parameters.
 
-The API will also return whether there was an error or not, with the `error` field (either true or false). If true, there will also be a `message` field containing the error message.
+The API will also return whether there was an error or not, with the `error` field (either true or false). If `true`, there will also be a `message` field containing the error message and sometimes a `meta` field containing more information about the error.
 
 ## Actions
 ### `info` GET
-No parameters required. Returns in json format:
-* `version` - string: NamelessMC version, e.g. `2.0.0-pr8`
-* `version_update` - array:
-    * update - whether there is an update available, true or false
-    * version - the version for the available update (not present if no update available)
-    * urgent - whether the update is urgent (ie a security fix), true or false (not present if no update available)
-* `language` - Default language
-* `modules` - array: list of enabled modules
-
-Any suggestions?
+Returns general information about this NamelessMC instance. No parameters required. Returns in json format:
+```json
+{
+    "nameless_version": "2.0.0-pr9",
+    "language": "EnglishUK",
+    "version_update": {
+        "update": false
+    },
+    "modules": [
+        "Core",
+        "Forum"
+    ],
+    "error": false
+}
+```
 
 ### `getAnnouncements` GET
 Returns all announcements in json. No parameters required. You can optionally add an `id` GET parameter so that only announcements the user should see will be returned
@@ -41,6 +46,7 @@ Returns all announcements in json. No parameters required. You can optionally ad
   "error": false
 }
 ```
+
 ### `register` POST
 The `register` action will register a specified user. POST body is a JSON object with
 * `username` - Forum username
@@ -56,7 +62,7 @@ The register method response, if email verification is **disabled**, is as follo
 ```json
 {
   "message": "Please click on the following link to complete registration:",
-  "link": "http://example.com/complete_signup/?c=CODE",
+  "link": "https://example_site.com/complete_signup/?c=<code>",
   "error": false
 }
 ```
@@ -76,20 +82,37 @@ The `userInfo` action will retrieve information about a specified user. Possible
 * `uuid` - Minecraft UUID (only if Minecraft integration is enabled)
 * `discord_id` - Discord user ID
 
-The output is a JSON object containing:
-- `exists` - Whether an account with the provided username or uuid exists. If this is false, all other fields will be missing.
-- `username` - the Minecraft username of the user
-- `displayname` - the custom displayname of the user on the website
-- `uuid` - the Minecraft UUID of the user (without dashes)
-- `registered_timestamp` - UNIX timestamp of when the user registered
-- `last_online_timestamp`
-- `banned` - whether the user is banned from the website or not (boolean)
-- `language` - User language, e.g. EnglishUK.
-- `validated` - (boolean)
-- `discord_id` - Discord ID, not present if user is not linked with discord
-- `groups` - Json array of group objects (see below for format)
+The output is a JSON object:
+```json
+{
+    "id": 1,
+    "username": "Aberdeener",
+    "language_id": "1",
+    "language": "EnglishUK",
+    "displayname": "Aberdeener",
+    "uuid": "9490b898856a4aae8de32986d007269b",
+    "registered_timestamp": 1613941556,
+    "last_online_timestamp": 1614313342,
+    "banned": false,
+    "validated": true,
+    "user_title": "",
+    "discord_id": null,
+    "exists": true,
+    "groups": [
+        {
+            "id": 2,
+            "name": "Admin",
+            "staff": true,
+            "order": 1,
+            "ingame_rank_name": "admin",
+            "discord_role_id": null
+        }
+    ],
+    "error": false
+}
+```
 
-in 2.1, `validated` will be replaced by
+in NamelessMC v2.1.0, `validated` will be replaced by
 ```
 - `verified` - (boolean)
 - `verification`
@@ -99,8 +122,6 @@ in 2.1, `validated` will be replaced by
   - ...
 ```
 
-If ranks are linked with minecraft ranks or discord roles, those will show up as well.
-
 ### `groupInfo` GET
 `id` - id of group OR `name` name of group. Specify multiple times to include multiple groups. When not specified, all groups are listed.
 
@@ -108,20 +129,43 @@ Returns a list of all website groups. New keys may be added later and linked gro
 
 Always ordered by `order`, ascending
 ```json
-"groups": [
-  {
-    "id": 2,
-    "name": "Developer",
-    "minecraft": "Developer",
-    "staff": true,
-    "order": 3
-  },
-  {
-    "id": 4,
-    "name": "VIP",
-    "order": 20
-  }
-]
+{
+    "groups": [
+        {
+            "id": 2,
+            "name": "Admin",
+            "staff": true,
+            "order": 1,
+            "ingame_rank_name": "admin",
+            "discord_role_id": null
+        },
+        {
+            "id": 3,
+            "name": "Moderator",
+            "staff": true,
+            "order": 2,
+            "ingame_rank_name": "mod",
+            "discord_role_id": null
+        },
+        {
+            "id": 1,
+            "name": "Member",
+            "staff": false,
+            "order": 3,
+            "ingame_rank_name": "member",
+            "discord_role_id": null
+        },
+        {
+            "id": 4,
+            "name": "Unconfirmed Member",
+            "staff": false,
+            "order": 4,
+            "ingame_rank_name": null,
+            "discord_role_id": null
+        }
+    ],
+    "error": false
+}
 ```
 
 ### `addGroups` POST
