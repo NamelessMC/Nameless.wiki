@@ -372,77 +372,77 @@ Error codes?
 - `roles` - discord role id. Website will not return an error if the user never had this role ID.
 
 ## Error Codes
-Whenever an error is returned, a code and a message will be returned. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
+Whenever an error is returned, `code` and `message` fields will be returned, sometimes a `meta` field will be added which contains more detailed error information. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
-0 - Unknown error
+`0` - Unknown error
 
-1 - Invalid API key
+`1` - Invalid API key
 
-2 - Invalid language file
+`2` - Invalid language file
 
-3 - Invalid API method
+`3` - Invalid API method
 
-4 - No unique site ID available
+`4` - No unique site ID available
 
-5 - Unable to check for updates
+`5` - Unable to check for updates
 
-6 - Invalid POST / GET contents
+`6` - Invalid POST / GET contents
 
-7 - Invalid email address
+`7` - Invalid email address
 
-8 - Invalid username
+`8` - Invalid username
 
-9 - Invalid UUID
+`9` - Invalid UUID
 
-10 - Email already exists
+`10` - Email already exists
 
-11 - Username already exists
+`11` - Username already exists
 
-12 - UUID already exists
+`12` - UUID already exists
 
-13 - Unable to create account
+`13` - Unable to create account
 
-14 - Unable to send registration email, please contact an admin to activate your account
+`14` - Unable to send registration email, please contact an admin to activate your account
 
-15 - cURL error
+`15` - cURL error
 
-16 - Unable to find user
+`16` - Unable to find user
 
-17 - Unable to find group
+`17` - Unable to find group
 
-18 - Unable to update user's group
+`18` - Unable to update user's group
 
-19 - Report content is greater than 255 characters
+`19` - Report content is greater than 255 characters
 
-20 - (not used)
+`20` - (not used)
 
-21 - User creating report has been banned from website
+`21` - User creating report has been banned from website
 
-22 - User already has an open report regarding the reported player
+`22` - User already has an open report regarding the reported player
 
-23 - Unable to create report
+`23` - Unable to create report
 
-24 - Unable to update (Discord or website) username
+`24` - Unable to update (Discord or website) username
 
-25 - Unable to update server info
+`25` - Unable to update server info
 
-26 - Cannot report youself
+`26` - Cannot report youself
 
-27 - Invalid server ID
+`27` - Invalid server ID
 
-28 - Invalid validation code
+`28` - Invalid validation code
 
-29 - Unable to set user's Discord ID
+`29` - Unable to set user's Discord ID
 
-30 - Unable to set Discord bot URL endpoint
+`30` - Unable to set Discord bot URL endpoint
 
-31 - (not used)
+`31` - (not used)
 
-32 - User already active
+`32` - User already active
 
-33 - Unable to set Discord Guild ID
+`33` - Unable to set Discord Guild ID
 
-34 - Discord integration is disabled
+`34` - Discord integration is disabled
 
 ## Future Additions
 ### `createTopic` POST
