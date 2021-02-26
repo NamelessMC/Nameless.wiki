@@ -123,9 +123,9 @@ in NamelessMC v2.1.0, `validated` will be replaced by
 ```
 
 ### `groupInfo` GET
-`id` - id of group OR `name` name of group. Specify multiple times to include multiple groups. When not specified, all groups are listed.
-
-Returns a list of all website groups. New keys may be added later and linked groups like `minecraft`, `discord`, may be left out. Staff boolean may be missing as well, in that case assume false.
+* `id` NamelessMC ID of group 
+* `name` NamelessMC name of group. 
+Specify multiple times to include multiple groups. When not specified, all groups are listed.
 
 Always ordered by `order`, ascending
 ```json
@@ -294,23 +294,25 @@ The `updateUsername` action will update the website username of a user with a gi
 The `listUsers` action provides a list of registered users. No parameters required. Example response:
 ```json
 {
-  "users": [
-    {
-      "id": 1,
-      "username": "Samerton",
-      "uuid": "2f778755502c4fb7ae96493d6429e8f3",
-      "banned": false,
-      "verified": true
-    },
-    {
-      "id": 2,
-      "username": "Notch",
-      "uuid": "069a79f444e94726a5befca90e38aaf5",
-      "banned": false,
-      "verified": true
-    },
-  ],
-  "error": false
+    "users": [
+        {
+            "id": 1,
+            "username": "Aberdeener",
+            "uuid": "9490b898856a4aae8de32986d007269b",
+            "banned": false,
+            "verified": true,
+            "discord_id": 0
+        },
+        {
+            "id": 2,
+            "username": "PaperMC",
+            "uuid": "31ad5809b8b946e899ed1d0ff3cd25f4",
+            "banned": false,
+            "verified": true,
+            "discord_id": 0
+        }
+    ],
+    "error": false
 }
 ```
 
@@ -318,6 +320,7 @@ The `listUsers` action provides a list of registered users. No parameters requir
 Possible filter parameters:
 * `banned` (boolean)
 * `verified` (boolean)
+* `discord_linked` (boolean)
 
 ### `submitDiscordRoleList` POST
 Post body is json object with a key "roles" and value is another json array of objects. Each object has an `id` and `name` key for the discord role ID and name, respectively.
