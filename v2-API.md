@@ -1,5 +1,5 @@
 ## This is for pr9+
-For pr7 API, go here: https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725
+
 
 ## Using the API
 In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
@@ -9,6 +9,11 @@ In order to use the API, the API key must be verified. This is done by passing t
 where `API_KEY` is the API key used, and `action` is the specified action.
 
 All UUIDs returned by the API are without dashes. The API accepts UUIDs both with and without dashes as parameters.
+
+This documentation is for the latest development version.
+* pr7: Go [here](https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725)
+* pr8: Upgrade to pr9
+* pr9: Follow the first part of the [plugin installation instructions](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/) to update the API to the latest development version
 
 The API will also return whether there was an error or not, with the `error` field (either true or false). If `true`, there will also be a `message` field containing the error message and sometimes a `meta` field containing more information about the error.
 
