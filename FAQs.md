@@ -6,7 +6,7 @@ Here you can find a list of frequently asked questions and their answers.
 ***
 
 
-### I'm getting a 404 Not Found error whilst trying to install NamelessMC on Apache
+### 404 Not Found error whilst trying to install NamelessMC on Apache
 
 One possibility is that you've installed NamelessMC within a subdirectory. A requirement for the package to function is that the files are installed directly into your root directory, or you use a subdomain to point to the subdirectory.
 
@@ -29,20 +29,9 @@ Finally, ensure a file named `.htaccess` exists in your web server's root direct
 
 ***
 
-### I'm getting a 404 Not Found error whilst trying to install NamelessMC on nginx
+### 404 Not Found error whilst trying to install NamelessMC on nginx
 
-**v1**
-
-You need to make sure your nginx configuration file matches the [example configuration file](https://github.com/NamelessMC/Nameless/blob/master/nginx-non-ssl.example) provided by Nameless, specifically the
-```
-location / {
-	try_files $uri $uri/ /index.php?$args;
-}
-```
-block.
-
-**v2**
-https://github.com/NamelessMC/Nameless/blob/v2/nginx.example
+Use the location blocks from the example [nginx config file](https://github.com/NamelessMC/Nameless/blob/v2/nginx.example).
 
 ***
 
@@ -102,14 +91,11 @@ Setting a favicon is very simple! Keep in mind the process is different on **bot
 
 If you want to upgrade from v1, follow the instructions below. You will not be able to downgrade after you finished upgrading to the new version of Nameless so be sure to backup your site!
 
-**1 -** Backup your current v1 files and your database.
+1. Backup your current v1 files and your database.
+2. Remove all the v1 files from your web server.
+3. Upload all the v2 files from the Github using the links provided below.
+4. Run through the installer and make sure you select that this is an upgrade from v1 when installing.
 
-**2 -** Remove all the v1 files from your web server.
-
-**3 -** Upload all the v2 files from the Github using the links provided below.
-
-**4 -** Run through the installer and make sure you select that this is an upgrade from v1 when installing.
-
-Latest Pre-Release (v2 - pre7) - Click [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr7)!
+Latest Pre-Release (v2 - pre9) - Click [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr9)!
 
 Latest Development Code (Use at your own risk!) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.zip)!
