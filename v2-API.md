@@ -11,7 +11,16 @@ The API will also return whether there was an error or not, with the `error` fie
 
 ## Actions
 ### `info` GET
-Returns general information about this NamelessMC instance. No parameters required. Returns in json format:
+Returns general information about this NamelessMC instance. No parameters required. Response:
+* `namelessmc_version` - string: NamelessMC version, e.g. `2.0.0-pr8`
+* `version_update` - array:
+    * update - whether there is an update available, true or false
+    * version - the version for the available update (not present if no update available)
+    * urgent - whether the update is urgent (ie a security fix), true or false (not present if no update available)
+* `language` - Default language string
+* `modules` - array: list of names of enabled modules
+
+Example
 ```json
 {
     "nameless_version": "2.0.0-pr9",
