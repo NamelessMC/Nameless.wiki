@@ -1,3 +1,5 @@
+Also available in: [Czech](https://github.com/NamelessMC/Nameless/wiki/CZ-Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))
+
 Gmail or SMTP can be set up with Nameless if the default email configuration doesn't work.
 
 In order to do this, head into the `StaffCP -> Configuration -> Email` tab, and disable the `Use PHP mail() function` option.
