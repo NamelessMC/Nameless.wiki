@@ -4,7 +4,7 @@
 ### Setup
 [Installation](https://github.com/NamelessMC/Nameless/wiki/Installation)<br>
 [Setting up Friendly URLs, Force WWW or Force HTTPS](https://github.com/NamelessMC/Nameless/wiki/.htaccess-Files-(Force-HTTPS,-Friendly-URLs,-Force-WWW))<br>
-[Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))<br>
+[Setting up SMTP with Namelesss (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))<br>
 
 ### Troubleshooting
 [FAQs](https://github.com/NamelessMC/Nameless/wiki/FAQs)<br>
