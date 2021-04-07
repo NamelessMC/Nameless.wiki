@@ -99,3 +99,21 @@ If you want to upgrade from v1, follow the instructions below. You will not be a
 Latest Pre-Release (v2 - pre9) - Click [here](https://github.com/NamelessMC/Nameless/releases/tag/v2.0.0-pr9)!
 
 Latest Development Code (Use at your own risk!) - Click [here](https://github.com/NamelessMC/Nameless/archive/v2.zip)!
+
+***
+
+### I can't log in, my captcha settings are broken
+
+Disable captcha by editing the database
+```
+UPDATE nl2_settings SET value='false' WHERE name='recaptcha_login'
+UPDATE nl2_settings SET value='false' WHERE name='recaptcha'
+```
+
+***
+
+### I don't remember my admin password, how do I change it?
+
+In your database, find the `nl2_users` table and change `password` for your user to `$2y$13$Q1NRQCPQNhs4EihdJSidQ.31bw2CTPSH03QrXd9EOH3sYuni1fbSu` and `pass_method` to `default`.
+
+Then, you'll be able to log in using the password '123456'
