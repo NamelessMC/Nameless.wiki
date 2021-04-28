@@ -1,6 +1,6 @@
 ## Spigot->Website
 - [x] group sync code on the website was broken, fixed in [commit 5880e06](https://github.com/NamelessMC/Nameless/commit/5880e065b4d35c150e766318ebb1aa026beb8b9e)
-- [ ] `serverInfo` API response is stored in a suboptimal way, if you have even just a couple groups and online players it's too much and it breaks [issue 2179](https://github.com/NamelessMC/Nameless/issues/2179)
+- [ ] `serverInfo` API response is stored in a suboptimal way, if you have even just a couple groups and online players it's too much and it breaks. See [issue 2179](https://github.com/NamelessMC/Nameless/issues/2179)
 
 ## Discord->Website
 - [x] The bot needs to use members intent or rank events won't work
