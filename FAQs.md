@@ -117,3 +117,8 @@ UPDATE nl2_settings SET value='false' WHERE name='recaptcha'
 In your database, find the `nl2_users` table and change `password` for your user to `$2y$13$Q1NRQCPQNhs4EihdJSidQ.31bw2CTPSH03QrXd9EOH3sYuni1fbSu` and `pass_method` to `default`.
 
 Then, you'll be able to log in using the password '123456'
+
+### I enabled force https or force www, now my website is in a redirect loop
+Delete the following files
+* `cache/033f3da34ae9ec9661072ab0897ddf7ed642de3f.cache` (force HTTPS)
+* `cache/a48fdb02e34b9602632d13dd91f0536d3b9bb559.cache` (force www)
