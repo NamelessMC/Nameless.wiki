@@ -7,7 +7,7 @@
 [Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))<br>
 
 ### Troubleshooting
-[FAQs](https://github.com/NamelessMC/Nameless/wiki/FAQs)<br>
+[FAQs (moved)](https://docs.namelessmc.com/en/faq)<br>
 [Plugin Troubleshooting](https://github.com/NamelessMC/Nameless-Plugin/wiki/Troubleshooting)<br>
 
 ### Customization
