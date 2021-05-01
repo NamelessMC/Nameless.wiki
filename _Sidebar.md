@@ -4,7 +4,7 @@
 ### Setup
 [Installation 🡕](https://docs.namelessmc.com/en/installation)<br>
 [Friendly URLs 🡕](https://docs.namelessmc.com/en/friendly-urls)<br>
-[Setting up SMTP 🡕](https://docs.namelessmc.com/en/smtp)<br>
+[SMTP 🡕](https://docs.namelessmc.com/en/smtp)<br>
 
 ### Troubleshooting
 [FAQ 🡕](https://docs.namelessmc.com/en/faq)<br>
