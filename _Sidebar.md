@@ -11,8 +11,8 @@
 [Plugin Troubleshooting](https://github.com/NamelessMC/Nameless-Plugin/wiki/Troubleshooting)<br>
 
 ### Customization
-[Modules (v2)](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Modules)<br>
-[Templates (v2)](https://github.com/NamelessMC/Nameless/wiki/Nameless-Templates)<br>
+[Modules (v2) 🡕](https://docs.namelessmc.com/en/modules)<br>
+[Templates (v2) 🡕](https://docs.namelessmc.com/en/templates)<br>
 
 ### Development
 [Modules (v2)](https://github.com/NamelessMC/Nameless/wiki/Nameless-2.0-Module-Developer-Documentation)<br>
