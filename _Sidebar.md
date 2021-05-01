@@ -8,7 +8,7 @@
 
 ### Troubleshooting
 [FAQ 🡕](https://docs.namelessmc.com/en/faq)<br>
-[Plugin Troubleshooting](https://github.com/NamelessMC/Nameless-Plugin/wiki/Troubleshooting)<br>
+[Plugin Troubleshooting 🡕](https://docs.namelessmc.com/en/integrations/plugin-troubleshooting)<br>
 
 ### Customization
 [Modules (v2) 🡕](https://docs.namelessmc.com/en/modules)<br>
