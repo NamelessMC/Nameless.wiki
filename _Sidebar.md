@@ -2,12 +2,12 @@
 [Features](https://github.com/NamelessMC/Nameless/wiki/Features)<br>
 
 ### Setup
-[Installation](https://github.com/NamelessMC/Nameless/wiki/Installation)<br>
-[Friendly URLs](https://github.com/NamelessMC/Nameless/wiki/Friendly-URLs)<br>
-[Setting up SMTP with Nameless (e.g. Gmail or Outlook)](https://github.com/NamelessMC/Nameless/wiki/Setting-up-SMTP-with-Nameless-(e.g.-Gmail-or-Outlook))<br>
+[Installation 🡕](https://docs.namelessmc.com/en/installation)<br>
+[Friendly URLs 🡕](https://docs.namelessmc.com/en/friendly-urls)<br>
+[Setting up SMTP 🡕](https://docs.namelessmc.com/en/smtp)<br>
 
 ### Troubleshooting
-[FAQs (moved)](https://docs.namelessmc.com/en/faq)<br>
+[FAQ 🡕](https://docs.namelessmc.com/en/faq)<br>
 [Plugin Troubleshooting](https://github.com/NamelessMC/Nameless-Plugin/wiki/Troubleshooting)<br>
 
 ### Customization
