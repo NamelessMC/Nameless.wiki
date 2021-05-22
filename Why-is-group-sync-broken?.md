@@ -6,7 +6,7 @@
 ## Discord->Website
 - [x] The bot needs to use members intent or rank events won't work
 - [x] Several bugs in the API endpoint, fixed for pr10
-- [ ] Discord needs to approve our request for members intent (waiting since feb 14...)
+- [ ] Discord needs to approve our request for members intent (waiting since feb 14...). Self-hosting the bot will work, bots in fewer than 100 guilds don't need verification
 
 ## Website->Discord
 - [x] Various website issues, we ended up rewriting the entire thing. Fixed with [PR 2226](https://github.com/NamelessMC/Nameless/pull/2226) and latest Nameless-Link version
