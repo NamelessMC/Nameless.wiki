@@ -5,6 +5,7 @@
 
 ## Discord->Website
 - [x] The bot needs to use members intent or rank events won't work
+- [x] Several bugs in the API endpoint, fixed for pr10
 - [ ] Discord needs to approve our request for members intent (waiting since feb 14...)
 
 ## Website->Discord
