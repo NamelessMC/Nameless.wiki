@@ -9,4 +9,4 @@
 - [ ] Discord needs to approve our request for members intent (waiting since feb 14...)
 
 ## Website->Discord
-- [ ] Various website issues, we ended up rewriting the entire thing. Just need to test [PR 2226](https://github.com/NamelessMC/Nameless/pull/2226) with latest bot version.
+- [x] Various website issues, we ended up rewriting the entire thing. Fixed with [PR 2226](https://github.com/NamelessMC/Nameless/pull/2226) and latest Nameless-Link version
