@@ -264,7 +264,6 @@ The post body is a JSON object:
       "name": "Derkades",
       "groups": ["Admin", "Builder"],
       "playtime": 30 (minutes),
-      "balance": 200,
       "location": {
         "world": "world",
         "x": -80,
@@ -279,7 +278,6 @@ The post body is a JSON object:
       "ip": "127.0.0.1",
       "name": "Samerton",
       "groups": ["Developer"],
-      "balance": 56.47,
       "location": {
         "world": "world",
         "x": -541,
