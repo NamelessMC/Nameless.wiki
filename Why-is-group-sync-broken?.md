@@ -1,6 +1,6 @@
 ## Spigot->Website (mostly broken)
 - [x] group sync code on the website was broken, fixed in [commit 5880e06](https://github.com/NamelessMC/Nameless/commit/5880e065b4d35c150e766318ebb1aa026beb8b9e)
-- [ ] however reportedly the endpoint is still not fixed (source: someone in #v2-spigot-plugin)
+- [ ] however reportedly the endpoint is still not fixed. More debugging is needed. If you have time, please test and open an issue with your findings.
 - [ ] `serverInfo` API response is stored in a suboptimal way, if you have even just a couple groups and online players it's too much and it breaks. See [issue 2179](https://github.com/NamelessMC/Nameless/issues/2179)
 
 ## Discord->Website (works in pr10 only for self-hosted bots)
