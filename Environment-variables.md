@@ -3,6 +3,8 @@ These environment variables define defaults for fields in the installer
 ```
 NAMELESS_HOSTNAME
 NAMELESS_FRIENDLY_URLS
+NAMELESS_HIDE_FRIENDLY_URLS_WARNING (v2-pr11+, setting this to any value will hide the warning)
+
 
 NAMELESS_DATABASE_ADDRESS
 NAMELESS_DATABASE_PORT
