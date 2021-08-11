@@ -2,9 +2,11 @@ These environment variables define defaults for fields in the installer
 
 ```
 NAMELESS_HOSTNAME
+NAMELESS_HOSTNAME_HIDE (pr11+, set to anything to hide the option)
+NAMELESS_PATH
+NAMELESS_PATH_HIDE (pr11+, set to anything to hide the option)
 NAMELESS_FRIENDLY_URLS
-NAMELESS_HIDE_FRIENDLY_URLS_WARNING (v2-pr11+, setting this to any value will hide the warning)
-
+NAMELESS_FRIENDLY_URLS_HIDE (pr11+, set to anything to hide the option)
 
 NAMELESS_DATABASE_ADDRESS
 NAMELESS_DATABASE_PORT
