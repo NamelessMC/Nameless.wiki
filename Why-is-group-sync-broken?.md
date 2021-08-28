@@ -3,7 +3,7 @@
 - [ ] however reportedly the endpoint is still not fixed. More debugging is needed. If you have time, please test and open an issue with your findings.
 - [ ] `serverInfo` API response is stored in a suboptimal way, if you have even just a couple groups and online players it's too much and it breaks. See [issue 2179](https://github.com/NamelessMC/Nameless/issues/2179)
 
-## Discord->Website
+## Discord->Website (works in pr11, with patches!)
 - [x] The bot needs to use members intent or rank events won't work
 - [x] Several bugs in the API endpoint, fixed for pr10
 - [x] Discord needs to approve our request for members intent (waiting since feb 14...). Self-hosting the bot will work, bots in fewer than 100 guilds don't need verification. (August update: sent an application to Discord again, this time we got approved!)
