@@ -99,35 +99,28 @@ The `userInfo` action will retrieve information about a specified user. Possible
 * `uuid` - Minecraft UUID (only if Minecraft integration is enabled)
 * `discord_id` - Discord user ID
 
-The output is a JSON object:
-```json
-{
-    "id": 1,
-    "username": "Aberdeener",
-    "language_id": "1",
-    "language": "EnglishUK",
-    "displayname": "Aberdeener",
-    "uuid": "9490b898856a4aae8de32986d007269b",
-    "registered_timestamp": 1613941556,
-    "last_online_timestamp": 1614313342,
-    "banned": false,
-    "validated": true,
-    "user_title": "",
-    "discord_id": null,
-    "exists": true,
-    "groups": [
-        {
-            "id": 2,
-            "name": "Admin",
-            "staff": true,
-            "order": 1,
-            "ingame_rank_name": "admin",
-            "discord_role_id": null
-        }
-    ],
-    "error": false
-}
-```
+The output is a JSON object
+
+* `exists` - bool, if false no other values are present
+* `id`
+* `username`
+* `language_id`
+* `language`
+* `displayname` - (can this be null?)
+* `uuid`
+* `registered_timestamp`
+* `last_online_timestamp`
+* `banned` - bool
+* `validated - bool, whether the account is verified
+* `user_title` - (what is this?)
+* `discord_id` - discord user id as string if linked, otherwise null
+* `groups` - list of json objects
+    * `id`
+    * `name`
+    * `staff`
+    * `order`
+    * `ingame_rank_name` - (what happens if it's linked to multiple?)
+    * `discord_role_id` - (what happens if it's linked to multiple?)
 
 in NamelessMC v2.1.0, `validated` will be replaced by
 ```
