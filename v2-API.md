@@ -10,10 +10,9 @@ where `API_KEY` is the API key used, and `action` is the specified action.
 
 All UUIDs returned by the API are without dashes. The API accepts UUIDs both with and without dashes as parameters.
 
-This documentation is for the latest development version.
+This documentation is for pr11 only.
 * pr7: Go [here](https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725)
-* pr8: Upgrade to pr9
-* pr9: Follow the first part of the [plugin installation instructions](https://www.spigotmc.org/resources/nameless-plugin-for-v2.59032/) to update the API to the latest development version
+* pr8-pr10: Please upgrade to pr11. The API has several issues in these versions and lacks documentation.
 
 The API will also return whether there was an error or not, with the `error` field (either true or false). If `true`, there will also be a `message` field containing the error message and sometimes a `meta` field containing more information about the error.
 
