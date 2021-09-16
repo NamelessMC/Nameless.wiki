@@ -1,6 +1,3 @@
-## This is for pr9+
-
-
 ## Using the API
 In order to use the API, the API key must be verified. This is done by passing the API key within the URL, as follows:
 
