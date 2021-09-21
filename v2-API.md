@@ -11,7 +11,7 @@ This documentation is for pr11 only.
 * pr7: Go [here](https://github.com/NamelessMC/Nameless/wiki/v2-API/8af96b241e0c6a8767c98bc8d190d1847b3ae725)
 * pr8-pr10: Please upgrade to pr11. The API has several issues in these versions and lacks documentation.
 
-The API will also return whether there was an error or not, with the `error` field (either true or false). If `true`, there will also be a `message` field containing the error message and sometimes a `meta` field (any json type) containing more information about the error.
+The API will also return whether there was an error or not, with the `error` field (either true or false). If `true`, there will also be a `message` field containing the error message and sometimes a `meta` field (should be a string but due to a bug sometimes other types) containing more information about the error.
 
 ## Actions
 ### `info` GET
@@ -376,7 +376,7 @@ Error codes?
 - `roles` - discord role id. Website will not return an error if the user never had this role ID.
 
 ## Error Codes
-Whenever an error is returned, `code` and `message` fields will be returned, sometimes a `meta` (any json type) field will be added which contains more detailed error information. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
+Whenever an error is returned, `code` and `message` fields will be returned, sometimes a `meta` (should be a string but due to a bug sometimes other types) field will be added which contains more detailed error information. The message can be in a variety of languages, depending on the active translation on the website, so the code corresponds to a certain type of error. The error codes and their meaning are listed below.
 
 `0` - Unknown error
 
