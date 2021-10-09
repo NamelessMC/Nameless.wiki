@@ -190,7 +190,7 @@ The `createReport` action will create a report about a given user. The required 
 - `reported_username` - a username to display for the user being reported, if `reported` is not provided (optional)
 - `reported_uid` - a unique ID for the user being reported, if `reported` is not provided (optional)
 
-Note, if `reported` is not provided, then both `reported_username` AND `reported_uuid` must be provided
+Note, if `reported` is not provided, then both `reported_username` AND `reported_uid` must be provided
 
 Errors:
 19 - Report content too long
