@@ -187,6 +187,10 @@ The `createReport` action will create a report about a given user. The required 
 - `reporter` - NamelessMC user ID of the user creating the report
 - `reported` - NamelessMC user ID of the user being reported.
 - `content` - the reason for the report's creation (max 255 characters)
+- `reported_username` - a username to display for the user being reported, if `reported` is not provided (optional)
+- `reported_uuid` - a UUID for the user being reported, if `reported` is not provided (optional)
+
+Note, if `reported` is not provided, then both `reported_username` AND `reported_uuid` must be provided
 
 Errors:
 19 - Report content too long
