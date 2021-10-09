@@ -185,8 +185,8 @@ Always ordered by `order`, ascending
 ### `createReport` POST
 The `createReport` action will create a report about a given user. The required POST body is a JSON object with the following keys:
 - `reporter` - NamelessMC user ID of the user creating the report
-- `reported` - NamelessMC user ID of the user being reported.
 - `content` - the reason for the report's creation (max 255 characters)
+- `reported` - NamelessMC user ID of the user being reported (optional)
 - `reported_username` - a username to display for the user being reported, if `reported` is not provided (optional)
 - `reported_uuid` - a UUID for the user being reported, if `reported` is not provided (optional)
 
