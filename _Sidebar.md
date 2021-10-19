@@ -15,6 +15,6 @@
 [Templates (v2) 🡕](https://docs.namelessmc.com/en/templates)<br>
 
 ### Development
-[Modules (v2)](https://docs.namelessmc.com/en/module-documentation)<br>
-[Templates (v2)](https://docs.namelessmc.com/en/template-documentation)<br>
-[API (v2)](https://docs.namelessmc.com/en/api-documentation)<br>
+[Modules (v2) 🡕](https://docs.namelessmc.com/en/module-documentation)<br>
+[Templates (v2) 🡕](https://docs.namelessmc.com/en/template-documentation)<br>
+[API (v2) 🡕](https://docs.namelessmc.com/en/api-documentation)<br>
