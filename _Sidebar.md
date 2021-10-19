@@ -1,5 +1,5 @@
 [Home](https://github.com/NamelessMC/Nameless/wiki)<br>
-[Features](https://github.com/NamelessMC/Nameless/wiki/Features)<br>
+[Features 🡕](https://docs.namelessmc.com/en/features)<br>
 
 ### Setup
 [Installation 🡕](https://docs.namelessmc.com/en/installation)<br>
