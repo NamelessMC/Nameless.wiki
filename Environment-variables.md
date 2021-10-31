@@ -1,6 +1,8 @@
 These environment variables define defaults for fields in the installer
 
 ```
+NAMELESS_DEBUGGING (pr13+, set to anything to enable debugging)
+
 NAMELESS_HOSTNAME
 NAMELESS_HOSTNAME_HIDE (pr11+, set to anything to hide the option)
 NAMELESS_PATH
