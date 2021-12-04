@@ -1,1 +1,1 @@
-If you need further help, feel free to join [our Discord server](https://discord.gg/HYVMgN2) for support 😃 
+If you need further help, feel free to join [our Discord server](https://discord.gg/nameless) for support 😃 
