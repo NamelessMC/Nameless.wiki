@@ -25,4 +25,6 @@ NAMELESS_SITE_OUTGOING_EMAIL
 NAMELESS_ADMIN_USERNAME
 NAMELESS_ADMIN_EMAIL
 NAMELESS_ADMIN_PASSWORD (pr13+, only used in CLI installer, not web installer)
+
+NAMELESS_DEFAULT_LANGUAGE (pr13+, only used in CLI installer, PRs accepted for web installer)
 ```
