@@ -4,11 +4,11 @@ These environment variables define defaults for fields in the installer
 NAMELESS_DEBUGGING (pr13+, set to anything to enable debugging)
 
 NAMELESS_HOSTNAME
-NAMELESS_HOSTNAME_HIDE (pr11+, set to anything to hide the option)
+NAMELESS_HOSTNAME_HIDE (pr11+, set to anything to hide the option in the installer)
 NAMELESS_PATH
-NAMELESS_PATH_HIDE (pr11+, set to anything to hide the option)
+NAMELESS_PATH_HIDE (pr11+, set to anything to hide the option in the installer)
 NAMELESS_FRIENDLY_URLS
-NAMELESS_FRIENDLY_URLS_HIDE (pr11+, set to anything to hide the option)
+NAMELESS_FRIENDLY_URLS_HIDE (pr11+, set to anything to hide the option in the installer)
 
 NAMELESS_DATABASE_ADDRESS
 NAMELESS_DATABASE_PORT
