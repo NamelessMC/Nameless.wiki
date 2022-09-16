@@ -2,7 +2,7 @@
 [Features 🡕](https://docs.namelessmc.com/en/features)<br>
 
 ### Setup
-[Installation 🡕](https://iplogger.org/2APYG7)<br>
+[Installation 🡕](https://docs.namelessmc.com/en/installation)<br>
 [Friendly URLs 🡕](https://docs.namelessmc.com/en/friendly-urls)<br>
 [SMTP 🡕](https://docs.namelessmc.com/en/smtp)<br>
 [Nameless-Link 🡕](https://github.com/NamelessMC/Nameless-Link/wiki/Setup)<br>
