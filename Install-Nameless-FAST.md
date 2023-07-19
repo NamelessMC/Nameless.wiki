@@ -24,7 +24,7 @@ Other linux distributions: https://docs.docker.com/compose/install/
 ## Step 3: Download docker-compose file
 ```
 mkdir -p /opt/nameless && cd /opt/nameless
-wget https://github.com/NamelessMC/Nameless-Docker/raw/master/docker-compose.yml
+wget https://raw.githubusercontent.com/NamelessMC/Nameless-Docker/master/docker-compose.yaml
 ```
 
 ## Step 4: Start website
